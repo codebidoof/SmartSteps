@@ -1,0 +1,30 @@
+schema: spec-driven
+skillsScope: project
+
+context: |
+  모든 문서는 한국어로 쓴다. 단, OpenSpec 구조 제목과 SHALL/MUST는 영어로 둔다.
+  UI를 다루는 변경은 docs/design/brief.md(화면, 상태, 결정 로그)와
+  docs/design/tokens.json(디자인 토큰)을 기준으로 한다.
+  모든 화면은 라이트/다크, 폰 세로와 넓은 화면(600dp 초과), WCAG 2.2 AA를 지원한다.
+
+rules:
+  proposal:
+    - 해당 마일스톤(M1~M4)과 이번에 하지 않을 범위를 적는다
+  specs:
+    - 화면 명세는 brief.md의 "상태 계획"에 있는 상태를 시나리오로 다룬다
+  tasks:
+    - 아래 검증 규칙은 작업마다 검증 방법을 적고 테스트를 마지막에 모으지 말라는 기본 지침보다 우선한다
+    - 구현 섹션에는 구현 작업만 적고, 작업별 검증 방법이나 테스트 작성, 빌드, 프리뷰 확인을 넣지 않는다
+    - 테스트 작성과 실행을 포함한 모든 검증 작업은 구현 섹션 뒤, 마지막 번호의 "검증" 섹션에 모아 한 번에 수행하게 한다
+
+# Per-operation guidance (optional)
+# Add advisory guidance for how apply and archive work should be conducted.
+# This is separate from artifact rules above.
+# Example:
+#   operations:
+#     apply:
+#       guidance:
+#         - Keep test summaries concise
+#     archive:
+#       guidance:
+#         - Summarize the archive outcome before finishing
