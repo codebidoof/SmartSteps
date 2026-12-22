@@ -1,22 +1,14 @@
 plugins {
-    alias(libs.plugins.android.application)
-    alias(libs.plugins.kotlin.compose)
+    alias(libs.plugins.convention.android.application)
 }
 
 android {
     namespace = "kr.co.mky.smartsteps"
-    compileSdk {
-        version = release(37)
-    }
 
     defaultConfig {
         applicationId = "kr.co.mky.smartsteps"
-        minSdk = 26
-        targetSdk = 37
         versionCode = 1
         versionName = "1.0"
-
-        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
     buildTypes {
@@ -27,29 +19,29 @@ android {
             }
         }
     }
-    compileOptions {
-        sourceCompatibility = JavaVersion.VERSION_11
-        targetCompatibility = JavaVersion.VERSION_11
-    }
-    buildFeatures {
-        compose = true
-    }
 }
 
 dependencies {
-    implementation(platform(libs.androidx.compose.bom))
+    implementation(project(":core:data"))
+    implementation(project(":core:database"))
+    implementation(project(":core:design-system"))
+    implementation(project(":core:domain"))
+    implementation(project(":core:presentation"))
+    implementation(project(":core:tracking"))
+    implementation(project(":feature:profile:domain"))
+    implementation(project(":feature:profile:data"))
+    implementation(project(":feature:profile:presentation"))
+    implementation(project(":feature:home:domain"))
+    implementation(project(":feature:home:data"))
+    implementation(project(":feature:home:presentation"))
+    implementation(project(":feature:coach:domain"))
+    implementation(project(":feature:coach:data"))
+    implementation(project(":feature:coach:presentation"))
+    implementation(project(":feature:report:domain"))
+    implementation(project(":feature:report:data"))
+    implementation(project(":feature:report:presentation"))
+
     implementation(libs.androidx.activity.compose)
     implementation(libs.androidx.compose.material3)
-    implementation(libs.androidx.compose.ui)
-    implementation(libs.androidx.compose.ui.graphics)
-    implementation(libs.androidx.compose.ui.tooling.preview)
     implementation(libs.androidx.core.ktx)
-    implementation(libs.androidx.lifecycle.runtime.ktx)
-    testImplementation(libs.junit)
-    androidTestImplementation(platform(libs.androidx.compose.bom))
-    androidTestImplementation(libs.androidx.compose.ui.test.junit4)
-    androidTestImplementation(libs.androidx.espresso.core)
-    androidTestImplementation(libs.androidx.junit)
-    debugImplementation(libs.androidx.compose.ui.test.manifest)
-    debugImplementation(libs.androidx.compose.ui.tooling)
 }
