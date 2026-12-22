@@ -1,0 +1,39 @@
+<title>Smart Step 디자인 방향</title>
+<!-- tokens: ../option-a.tokens.json scope=.opt-a id=opt-a -->
+<!-- tokens: ../option-b.tokens.json scope=.opt-b id=opt-b -->
+<!-- tokens: ../option-c.tokens.json scope=.opt-c id=opt-c -->
+<style><!-- include: viewer.css --></style>
+<style><!-- include: components.css --></style>
+<style><!-- include: options.css --></style>
+<script>window.DESIGN = { app: "Smart Step · 방향 라운드 1", mode: "options", themes: ["light", "dark"] };</script>
+<div class="v-options">
+<section class="v-option opt-a" data-tokens="opt-a" id="opt-a">
+<header><h2>A · 아침 공원</h2><p>매일 여러 번 흘끗 보는 앱이라 여백을 넓게 두고, 채도 높은 초록으로 활기를 줬어요. 걷는 사람이 진행률 막대 끝을 따라가요. 가장 안전한 선택이에요.</p><p class="v-label">분위기: 산뜻함, 여유, 다정함 · 글꼴: Lexend / Noto Sans KR</p></header>
+<div class="v-section"><h2>대표 화면: 홈</h2><div class="v-pair"><div class="v-frame" data-viewport="phone" data-theme-panel="light"><!-- include: home.html --></div><div class="v-frame" data-viewport="phone" data-theme-panel="dark"><!-- include: home.html --></div></div></div>
+<div class="v-section"><h2>핵심 컴포넌트</h2><!-- include: parts.html --></div>
+<div class="v-section"><h2>글꼴</h2><div class="v-card" data-render="type" data-sample="오늘 4,712걸음"></div></div>
+<div class="v-section"><h2>색상</h2><div data-render="primitives"></div><div data-render="roles"></div></div>
+<div class="v-section"><h2>형태, 높이, 아이콘</h2><div data-render="radius"></div><div data-render="elevation"></div><div data-render="icons" data-names="menu,edit,pause,play_arrow,route,local_fire_department,timer,flag,person,auto_awesome,send,directions_walk"></div></div>
+<div class="v-section"><h2>대비 (WCAG 2.2 AA)</h2><details><summary>전체 표 보기</summary><div data-render="contrast"></div></details></div>
+</section>
+<section class="v-option opt-b" data-tokens="opt-b" id="opt-b">
+<header><h2>B · 레이스 빕</h2><p>마라톤 번호표처럼 숫자가 먼저 달려 나와요. 기울어진 좁은 숫자와 같은 각도의 막대로 속도감을 줘서 '스포티'에 가장 가까워요.</p><p class="v-label">분위기: 속도, 경쾌함, 또렷함 · 글꼴: Barlow Condensed Italic / IBM Plex Sans KR</p></header>
+<div class="v-section"><h2>대표 화면: 홈</h2><div class="v-pair"><div class="v-frame" data-viewport="phone" data-theme-panel="light"><!-- include: home.html --></div><div class="v-frame" data-viewport="phone" data-theme-panel="dark"><!-- include: home.html --></div></div></div>
+<div class="v-section"><h2>핵심 컴포넌트</h2><!-- include: parts.html --></div>
+<div class="v-section"><h2>글꼴</h2><div class="v-card" data-render="type" data-sample="오늘 4,712걸음"></div></div>
+<div class="v-section"><h2>색상</h2><div data-render="primitives"></div><div data-render="roles"></div></div>
+<div class="v-section"><h2>형태, 높이, 아이콘</h2><div data-render="radius"></div><div data-render="elevation"></div><div data-render="icons" data-names="menu,edit,pause,play_arrow,route,local_fire_department,timer,flag,person,auto_awesome,send,directions_walk"></div></div>
+<div class="v-section"><h2>대비 (WCAG 2.2 AA)</h2><details><summary>전체 표 보기</summary><div data-render="contrast"></div></details></div>
+</section>
+<section class="v-option opt-c" data-tokens="opt-c" id="opt-c">
+<header><h2>C · 육상 트랙</h2><p>무채색 위에 트랙의 주황 하나만 써요. 홈 상단 블록 전체가 트랙이 되어 걸은 만큼 채워져요. 가장 과감한 선택이에요.</p><p class="v-label">분위기: 대담함, 집중, 단순함 · 글꼴: Archivo Expanded / Gothic A1</p></header>
+<div class="v-section"><h2>대표 화면: 홈</h2><div class="v-pair"><div class="v-frame" data-viewport="phone" data-theme-panel="light"><!-- include: home.html --></div><div class="v-frame" data-viewport="phone" data-theme-panel="dark"><!-- include: home.html --></div></div></div>
+<div class="v-section"><h2>핵심 컴포넌트</h2><!-- include: parts.html --></div>
+<div class="v-section"><h2>글꼴</h2><div class="v-card" data-render="type" data-sample="오늘 4,712걸음"></div></div>
+<div class="v-section"><h2>색상</h2><div data-render="primitives"></div><div data-render="roles"></div></div>
+<div class="v-section"><h2>형태, 높이, 아이콘</h2><div data-render="radius"></div><div data-render="elevation"></div><div data-render="icons" data-names="menu,edit,pause,play_arrow,route,local_fire_department,timer,flag,person,auto_awesome,send,directions_walk"></div></div>
+<div class="v-section"><h2>대비 (WCAG 2.2 AA)</h2><details><summary>전체 표 보기</summary><div data-render="contrast"></div></details></div>
+</section>
+<section class="v-section" id="compare"><h2>나란히 비교</h2><p>위쪽 Theme 버튼으로 라이트와 다크를 바꿔 보세요.</p><div class="v-pair"><div class="opt-a" data-tokens="opt-a"><p class="v-label">A · 아침 공원</p><div class="v-frame" data-viewport="phone"><!-- include: home.html --></div></div><div class="opt-b" data-tokens="opt-b"><p class="v-label">B · 레이스 빕</p><div class="v-frame" data-viewport="phone"><!-- include: home.html --></div></div><div class="opt-c" data-tokens="opt-c"><p class="v-label">C · 육상 트랙</p><div class="v-frame" data-viewport="phone"><!-- include: home.html --></div></div></div></section>
+</div>
+<script><!-- include: viewer.js --></script>

@@ -1,0 +1,1075 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Smart Step 디자인 방향</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap">
+<style>/*__generated__*/
+.opt-a { --font-display: 'Lexend', 'Noto Sans KR', sans-serif; --font-body: 'Noto Sans KR', system-ui, sans-serif; --type-display: 600 84px/88px var(--font-display); --type-display-tracking: -3.5px; --type-metric: 600 24px/30px var(--font-display); --type-metric-tracking: -0.6px; --type-headline: 700 24px/32px var(--font-body); --type-headline-tracking: -0.4px; --type-title: 700 18px/26px var(--font-body); --type-title-tracking: -0.2px; --type-title-sm: 700 16px/24px var(--font-body); --type-title-sm-tracking: -0.2px; --type-body: 400 16px/25px var(--font-body); --type-body-tracking: -0.1px; --type-body-sm: 400 14px/21px var(--font-body); --type-body-sm-tracking: -0.1px; --type-label: 600 14px/20px var(--font-body); --type-label-tracking: 0px; --type-caption: 500 12px/17px var(--font-body); --type-caption-tracking: 0px; --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 20px; --space-6: 24px; --space-8: 32px; --space-10: 40px; --space-12: 48px; --radius-sm: 12px; --radius-md: 16px; --radius-lg: 24px; --radius-xl: 32px; --radius-full: 9999px; --size-control: 56px; --size-touch: 48px; --color-background: #f3f8f5; --color-on-background: #131d19; --color-surface: #ffffff; --color-on-surface: #131d19; --color-on-surface-variant: #485b52; --color-surface-container: #e6f0ea; --color-surface-container-high: #ffffff; --color-outline: #62776d; --color-outline-variant: #d0dfd7; --color-error: #b42318; --color-on-error: #ffffff; --color-error-container: #fde3e1; --color-on-error-container: #4d0f0a; --color-inverse-surface: #22302a; --color-on-inverse-surface: #f3f8f5; --color-scrim: #0c1411; --color-warning-container: #fdf0d0; --color-on-warning-container: #3d2a04; --color-success-container: #d6f5e0; --color-on-success-container: #10331c; --color-info-container: #dcebfb; --color-on-info-container: #0f2645; --color-primary: #087a49; --color-on-primary: #ffffff; --color-primary-container: #cdf5dd; --color-on-primary-container: #03301e; --color-inverse-primary: #5fd998; --color-focus-ring: #05603a; --color-progress: #0f9a5c; --color-progress-track: #e6f0ea; --elevation-1: 0 1px 2px rgba(12,48,30,.08); --elevation-2: 0 4px 14px rgba(12,48,30,.10); --elevation-3: 0 12px 32px rgba(12,48,30,.18); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .opt-a { --color-background: #0c1411; --color-on-background: #e6f0ea; --color-surface: #131d19; --color-on-surface: #e6f0ea; --color-on-surface-variant: #b5c7bd; --color-surface-container: #1a2621; --color-surface-container-high: #22302a; --color-outline: #8ba297; --color-outline-variant: #36463f; --color-error: #f4a29b; --color-on-error: #4d0f0a; --color-error-container: #7a1810; --color-on-error-container: #fde3e1; --color-inverse-surface: #e6f0ea; --color-on-inverse-surface: #131d19; --color-scrim: #0c1411; --color-warning-container: #6b4a07; --color-on-warning-container: #fdf0d0; --color-success-container: #1d5631; --color-on-success-container: #d6f5e0; --color-info-container: #1b3f73; --color-on-info-container: #dcebfb; --color-primary: #5fd998; --color-on-primary: #03301e; --color-primary-container: #0a4a30; --color-on-primary-container: #cdf5dd; --color-inverse-primary: #087a49; --color-focus-ring: #9ceabd; --color-progress: #5fd998; --color-progress-track: #22302a; --elevation-1: 0 1px 2px rgba(0,0,0,.5); --elevation-2: 0 4px 14px rgba(0,0,0,.5); --elevation-3: 0 12px 32px rgba(0,0,0,.6); } }
+:root[data-theme="dark"] .opt-a { --color-background: #0c1411; --color-on-background: #e6f0ea; --color-surface: #131d19; --color-on-surface: #e6f0ea; --color-on-surface-variant: #b5c7bd; --color-surface-container: #1a2621; --color-surface-container-high: #22302a; --color-outline: #8ba297; --color-outline-variant: #36463f; --color-error: #f4a29b; --color-on-error: #4d0f0a; --color-error-container: #7a1810; --color-on-error-container: #fde3e1; --color-inverse-surface: #e6f0ea; --color-on-inverse-surface: #131d19; --color-scrim: #0c1411; --color-warning-container: #6b4a07; --color-on-warning-container: #fdf0d0; --color-success-container: #1d5631; --color-on-success-container: #d6f5e0; --color-info-container: #1b3f73; --color-on-info-container: #dcebfb; --color-primary: #5fd998; --color-on-primary: #03301e; --color-primary-container: #0a4a30; --color-on-primary-container: #cdf5dd; --color-inverse-primary: #087a49; --color-focus-ring: #9ceabd; --color-progress: #5fd998; --color-progress-track: #22302a; --elevation-1: 0 1px 2px rgba(0,0,0,.5); --elevation-2: 0 4px 14px rgba(0,0,0,.5); --elevation-3: 0 12px 32px rgba(0,0,0,.6); }
+.opt-a [data-theme-panel="dark"]:not(#_) { color-scheme: dark; --color-background: #0c1411; --color-on-background: #e6f0ea; --color-surface: #131d19; --color-on-surface: #e6f0ea; --color-on-surface-variant: #b5c7bd; --color-surface-container: #1a2621; --color-surface-container-high: #22302a; --color-outline: #8ba297; --color-outline-variant: #36463f; --color-error: #f4a29b; --color-on-error: #4d0f0a; --color-error-container: #7a1810; --color-on-error-container: #fde3e1; --color-inverse-surface: #e6f0ea; --color-on-inverse-surface: #131d19; --color-scrim: #0c1411; --color-warning-container: #6b4a07; --color-on-warning-container: #fdf0d0; --color-success-container: #1d5631; --color-on-success-container: #d6f5e0; --color-info-container: #1b3f73; --color-on-info-container: #dcebfb; --color-primary: #5fd998; --color-on-primary: #03301e; --color-primary-container: #0a4a30; --color-on-primary-container: #cdf5dd; --color-inverse-primary: #087a49; --color-focus-ring: #9ceabd; --color-progress: #5fd998; --color-progress-track: #22302a; --elevation-1: 0 1px 2px rgba(0,0,0,.5); --elevation-2: 0 4px 14px rgba(0,0,0,.5); --elevation-3: 0 12px 32px rgba(0,0,0,.6); }
+.opt-a [data-theme-panel="light"]:not(#_) { color-scheme: light; --color-background: #f3f8f5; --color-on-background: #131d19; --color-surface: #ffffff; --color-on-surface: #131d19; --color-on-surface-variant: #485b52; --color-surface-container: #e6f0ea; --color-surface-container-high: #ffffff; --color-outline: #62776d; --color-outline-variant: #d0dfd7; --color-error: #b42318; --color-on-error: #ffffff; --color-error-container: #fde3e1; --color-on-error-container: #4d0f0a; --color-inverse-surface: #22302a; --color-on-inverse-surface: #f3f8f5; --color-scrim: #0c1411; --color-warning-container: #fdf0d0; --color-on-warning-container: #3d2a04; --color-success-container: #d6f5e0; --color-on-success-container: #10331c; --color-info-container: #dcebfb; --color-on-info-container: #0f2645; --color-primary: #087a49; --color-on-primary: #ffffff; --color-primary-container: #cdf5dd; --color-on-primary-container: #03301e; --color-inverse-primary: #5fd998; --color-focus-ring: #05603a; --color-progress: #0f9a5c; --color-progress-track: #e6f0ea; --elevation-1: 0 1px 2px rgba(12,48,30,.08); --elevation-2: 0 4px 14px rgba(12,48,30,.10); --elevation-3: 0 12px 32px rgba(12,48,30,.18); }
+.opt-a .t-display { font: var(--type-display); letter-spacing: var(--type-display-tracking); }
+.opt-a .t-metric { font: var(--type-metric); letter-spacing: var(--type-metric-tracking); }
+.opt-a .t-headline { font: var(--type-headline); letter-spacing: var(--type-headline-tracking); }
+.opt-a .t-title { font: var(--type-title); letter-spacing: var(--type-title-tracking); }
+.opt-a .t-title-sm { font: var(--type-title-sm); letter-spacing: var(--type-title-sm-tracking); }
+.opt-a .t-body { font: var(--type-body); letter-spacing: var(--type-body-tracking); }
+.opt-a .t-body-sm { font: var(--type-body-sm); letter-spacing: var(--type-body-sm-tracking); }
+.opt-a .t-label { font: var(--type-label); letter-spacing: var(--type-label-tracking); }
+.opt-a .t-caption { font: var(--type-caption); letter-spacing: var(--type-caption-tracking); }
+/*__end_generated__*/</style>
+<script type="application/json" id="opt-a">{"meta": {"name": "\uc544\uce68 \uacf5\uc6d0", "rationale": "\ub9e4\uc77c \uc5ec\ub7ec \ubc88 \ud758\ub057 \ubcf4\ub294 \uc571\uc774\ub77c \uc5ec\ubc31\uc744 \ub113\uac8c \ub450\uace0, \ucc44\ub3c4 \ub192\uc740 \ucd08\ub85d\uc73c\ub85c \ud65c\uae30\ub97c \uc900\ub2e4.", "themes": ["light", "dark"]}, "themes": ["light", "dark"], "scope": ".opt-a", "primitives": {"neutral": {"0": "#ffffff", "50": "#f3f8f5", "100": "#e6f0ea", "200": "#d0dfd7", "300": "#b5c7bd", "400": "#8ba297", "500": "#62776d", "600": "#485b52", "700": "#36463f", "800": "#22302a", "850": "#1a2621", "900": "#131d19", "950": "#0c1411"}, "leaf": {"100": "#cdf5dd", "200": "#9ceabd", "300": "#5fd998", "500": "#0f9a5c", "600": "#087a49", "700": "#05603a", "800": "#0a4a30", "900": "#03301e"}, "red": {"100": "#fde3e1", "300": "#f4a29b", "600": "#b42318", "800": "#7a1810", "900": "#4d0f0a"}, "amber": {"100": "#fdf0d0", "300": "#f2c46b", "800": "#6b4a07", "900": "#3d2a04"}, "green": {"100": "#d6f5e0", "300": "#86d19c", "800": "#1d5631", "900": "#10331c"}, "sky": {"100": "#dcebfb", "300": "#93b8ef", "800": "#1b3f73", "900": "#0f2645"}}, "roles": {"light": {"background": "{neutral.50}", "on-background": "{neutral.900}", "surface": "{neutral.0}", "on-surface": "{neutral.900}", "on-surface-variant": "{neutral.600}", "surface-container": "{neutral.100}", "surface-container-high": "{neutral.0}", "outline": "{neutral.500}", "outline-variant": "{neutral.200}", "error": "{red.600}", "on-error": "{neutral.0}", "error-container": "{red.100}", "on-error-container": "{red.900}", "inverse-surface": "{neutral.800}", "on-inverse-surface": "{neutral.50}", "scrim": "{neutral.950}", "warning-container": "{amber.100}", "on-warning-container": "{amber.900}", "success-container": "{green.100}", "on-success-container": "{green.900}", "info-container": "{sky.100}", "on-info-container": "{sky.900}", "primary": "{leaf.600}", "on-primary": "{neutral.0}", "primary-container": "{leaf.100}", "on-primary-container": "{leaf.900}", "inverse-primary": "{leaf.300}", "focus-ring": "{leaf.700}", "progress": "{leaf.500}", "progress-track": "{neutral.100}"}, "dark": {"background": "{neutral.950}", "on-background": "{neutral.100}", "surface": "{neutral.900}", "on-surface": "{neutral.100}", "on-surface-variant": "{neutral.300}", "surface-container": "{neutral.850}", "surface-container-high": "{neutral.800}", "outline": "{neutral.400}", "outline-variant": "{neutral.700}", "error": "{red.300}", "on-error": "{red.900}", "error-container": "{red.800}", "on-error-container": "{red.100}", "inverse-surface": "{neutral.100}", "on-inverse-surface": "{neutral.900}", "scrim": "{neutral.950}", "warning-container": "{amber.800}", "on-warning-container": "{amber.100}", "success-container": "{green.800}", "on-success-container": "{green.100}", "info-container": "{sky.800}", "on-info-container": "{sky.100}", "primary": "{leaf.300}", "on-primary": "{leaf.900}", "primary-container": "{leaf.800}", "on-primary-container": "{leaf.100}", "inverse-primary": "{leaf.600}", "focus-ring": "{leaf.200}", "progress": "{leaf.300}", "progress-track": "{neutral.800}"}}, "resolved": {"light": {"background": "#f3f8f5", "on-background": "#131d19", "surface": "#ffffff", "on-surface": "#131d19", "on-surface-variant": "#485b52", "surface-container": "#e6f0ea", "surface-container-high": "#ffffff", "outline": "#62776d", "outline-variant": "#d0dfd7", "error": "#b42318", "on-error": "#ffffff", "error-container": "#fde3e1", "on-error-container": "#4d0f0a", "inverse-surface": "#22302a", "on-inverse-surface": "#f3f8f5", "scrim": "#0c1411", "warning-container": "#fdf0d0", "on-warning-container": "#3d2a04", "success-container": "#d6f5e0", "on-success-container": "#10331c", "info-container": "#dcebfb", "on-info-container": "#0f2645", "primary": "#087a49", "on-primary": "#ffffff", "primary-container": "#cdf5dd", "on-primary-container": "#03301e", "inverse-primary": "#5fd998", "focus-ring": "#05603a", "progress": "#0f9a5c", "progress-track": "#e6f0ea"}, "dark": {"background": "#0c1411", "on-background": "#e6f0ea", "surface": "#131d19", "on-surface": "#e6f0ea", "on-surface-variant": "#b5c7bd", "surface-container": "#1a2621", "surface-container-high": "#22302a", "outline": "#8ba297", "outline-variant": "#36463f", "error": "#f4a29b", "on-error": "#4d0f0a", "error-container": "#7a1810", "on-error-container": "#fde3e1", "inverse-surface": "#e6f0ea", "on-inverse-surface": "#131d19", "scrim": "#0c1411", "warning-container": "#6b4a07", "on-warning-container": "#fdf0d0", "success-container": "#1d5631", "on-success-container": "#d6f5e0", "info-container": "#1b3f73", "on-info-container": "#dcebfb", "primary": "#5fd998", "on-primary": "#03301e", "primary-container": "#0a4a30", "on-primary-container": "#cdf5dd", "inverse-primary": "#087a49", "focus-ring": "#9ceabd", "progress": "#5fd998", "progress-track": "#22302a"}}, "font": {"display": {"family": "Lexend", "fallback": "'Noto Sans KR', sans-serif", "google": "Lexend:wght@500;600;700"}, "body": {"family": "Noto Sans KR", "fallback": "system-ui, sans-serif", "google": "Noto Sans KR:wght@400;500;600;700"}}, "type": {"display": {"font": "display", "size": 84, "line": 88, "weight": 600, "tracking": -3.5}, "metric": {"font": "display", "size": 24, "line": 30, "weight": 600, "tracking": -0.6}, "headline": {"font": "body", "size": 24, "line": 32, "weight": 700, "tracking": -0.4}, "title": {"font": "body", "size": 18, "line": 26, "weight": 700, "tracking": -0.2}, "title-sm": {"font": "body", "size": 16, "line": 24, "weight": 700, "tracking": -0.2}, "body": {"font": "body", "size": 16, "line": 25, "weight": 400, "tracking": -0.1}, "body-sm": {"font": "body", "size": 14, "line": 21, "weight": 400, "tracking": -0.1}, "label": {"font": "body", "size": 14, "line": 20, "weight": 600, "tracking": 0}, "caption": {"font": "body", "size": 12, "line": 17, "weight": 500, "tracking": 0}}, "space": {"1": 4, "2": 8, "3": 12, "4": 16, "5": 20, "6": 24, "8": 32, "10": 40, "12": 48}, "radius": {"sm": 12, "md": 16, "lg": 24, "xl": 32, "full": 9999}, "size": {"control": 56, "touch": 48}, "elevation": {"light": {"1": "0 1px 2px rgba(12,48,30,.08)", "2": "0 4px 14px rgba(12,48,30,.10)", "3": "0 12px 32px rgba(12,48,30,.18)"}, "dark": {"1": "0 1px 2px rgba(0,0,0,.5)", "2": "0 4px 14px rgba(0,0,0,.5)", "3": "0 12px 32px rgba(0,0,0,.6)"}}, "icons": {"set": "material-symbols-rounded"}, "contrast": [{"theme": "light", "fg": "on-surface", "bg": "background", "use": "text", "fgHex": "#131d19", "bgHex": "#f3f8f5", "ratio": 16.06, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-surface", "bg": "surface", "use": "text", "fgHex": "#131d19", "bgHex": "#ffffff", "ratio": 17.25, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-surface", "bg": "surface-container", "use": "text", "fgHex": "#131d19", "bgHex": "#e6f0ea", "ratio": 14.8, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-surface", "bg": "surface-container-high", "use": "text", "fgHex": "#131d19", "bgHex": "#ffffff", "ratio": 17.25, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-surface-variant", "bg": "background", "use": "text", "fgHex": "#485b52", "bgHex": "#f3f8f5", "ratio": 6.76, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-surface-variant", "bg": "surface", "use": "text", "fgHex": "#485b52", "bgHex": "#ffffff", "ratio": 7.26, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-surface-variant", "bg": "surface-container", "use": "text", "fgHex": "#485b52", "bgHex": "#e6f0ea", "ratio": 6.23, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-surface-variant", "bg": "surface-container-high", "use": "text", "fgHex": "#485b52", "bgHex": "#ffffff", "ratio": 7.26, "required": 4.5, "pass": true}, {"theme": "light", "fg": "primary", "bg": "background", "use": "text", "fgHex": "#087a49", "bgHex": "#f3f8f5", "ratio": 5.03, "required": 4.5, "pass": true}, {"theme": "light", "fg": "primary", "bg": "surface", "use": "text", "fgHex": "#087a49", "bgHex": "#ffffff", "ratio": 5.4, "required": 4.5, "pass": true}, {"theme": "light", "fg": "primary", "bg": "surface-container", "use": "text", "fgHex": "#087a49", "bgHex": "#e6f0ea", "ratio": 4.63, "required": 4.5, "pass": true}, {"theme": "light", "fg": "error", "bg": "background", "use": "text", "fgHex": "#b42318", "bgHex": "#f3f8f5", "ratio": 6.12, "required": 4.5, "pass": true}, {"theme": "light", "fg": "error", "bg": "surface", "use": "text", "fgHex": "#b42318", "bgHex": "#ffffff", "ratio": 6.57, "required": 4.5, "pass": true}, {"theme": "light", "fg": "error", "bg": "surface-container", "use": "text", "fgHex": "#b42318", "bgHex": "#e6f0ea", "ratio": 5.64, "required": 4.5, "pass": true}, {"theme": "light", "fg": "outline", "bg": "background", "use": "ui", "fgHex": "#62776d", "bgHex": "#f3f8f5", "ratio": 4.47, "required": 3.0, "pass": true}, {"theme": "light", "fg": "outline", "bg": "surface", "use": "ui", "fgHex": "#62776d", "bgHex": "#ffffff", "ratio": 4.8, "required": 3.0, "pass": true}, {"theme": "light", "fg": "outline", "bg": "surface-container", "use": "ui", "fgHex": "#62776d", "bgHex": "#e6f0ea", "ratio": 4.11, "required": 3.0, "pass": true}, {"theme": "light", "fg": "outline", "bg": "surface-container-high", "use": "ui", "fgHex": "#62776d", "bgHex": "#ffffff", "ratio": 4.8, "required": 3.0, "pass": true}, {"theme": "light", "fg": "focus-ring", "bg": "background", "use": "ui", "fgHex": "#05603a", "bgHex": "#f3f8f5", "ratio": 7.14, "required": 3.0, "pass": true}, {"theme": "light", "fg": "focus-ring", "bg": "surface", "use": "ui", "fgHex": "#05603a", "bgHex": "#ffffff", "ratio": 7.66, "required": 3.0, "pass": true}, {"theme": "light", "fg": "focus-ring", "bg": "surface-container", "use": "ui", "fgHex": "#05603a", "bgHex": "#e6f0ea", "ratio": 6.57, "required": 3.0, "pass": true}, {"theme": "light", "fg": "focus-ring", "bg": "surface-container-high", "use": "ui", "fgHex": "#05603a", "bgHex": "#ffffff", "ratio": 7.66, "required": 3.0, "pass": true}, {"theme": "light", "fg": "inverse-primary", "bg": "inverse-surface", "use": "text", "fgHex": "#5fd998", "bgHex": "#22302a", "ratio": 7.78, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-background", "bg": "background", "use": "text", "fgHex": "#131d19", "bgHex": "#f3f8f5", "ratio": 16.06, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-error", "bg": "error", "use": "text", "fgHex": "#ffffff", "bgHex": "#b42318", "ratio": 6.57, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-error-container", "bg": "error-container", "use": "text", "fgHex": "#4d0f0a", "bgHex": "#fde3e1", "ratio": 12.43, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-inverse-surface", "bg": "inverse-surface", "use": "text", "fgHex": "#f3f8f5", "bgHex": "#22302a", "ratio": 12.83, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-warning-container", "bg": "warning-container", "use": "text", "fgHex": "#3d2a04", "bgHex": "#fdf0d0", "ratio": 12.11, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-success-container", "bg": "success-container", "use": "text", "fgHex": "#10331c", "bgHex": "#d6f5e0", "ratio": 11.9, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-info-container", "bg": "info-container", "use": "text", "fgHex": "#0f2645", "bgHex": "#dcebfb", "ratio": 12.52, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-primary", "bg": "primary", "use": "text", "fgHex": "#ffffff", "bgHex": "#087a49", "ratio": 5.4, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-primary-container", "bg": "primary-container", "use": "text", "fgHex": "#03301e", "bgHex": "#cdf5dd", "ratio": 12.25, "required": 4.5, "pass": true}, {"theme": "light", "fg": "progress", "bg": "progress-track", "use": "ui", "fgHex": "#0f9a5c", "bgHex": "#e6f0ea", "ratio": 3.11, "required": 3.0, "pass": true}, {"theme": "light", "fg": "progress", "bg": "background", "use": "ui", "fgHex": "#0f9a5c", "bgHex": "#f3f8f5", "ratio": 3.37, "required": 3.0, "pass": true}, {"theme": "light", "fg": "progress", "bg": "surface-container", "use": "ui", "fgHex": "#0f9a5c", "bgHex": "#e6f0ea", "ratio": 3.11, "required": 3.0, "pass": true}, {"theme": "light", "fg": "progress", "bg": "surface", "use": "ui", "fgHex": "#0f9a5c", "bgHex": "#ffffff", "ratio": 3.62, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "on-surface", "bg": "background", "use": "text", "fgHex": "#e6f0ea", "bgHex": "#0c1411", "ratio": 16.03, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-surface", "bg": "surface", "use": "text", "fgHex": "#e6f0ea", "bgHex": "#131d19", "ratio": 14.8, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-surface", "bg": "surface-container", "use": "text", "fgHex": "#e6f0ea", "bgHex": "#1a2621", "ratio": 13.41, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-surface", "bg": "surface-container-high", "use": "text", "fgHex": "#e6f0ea", "bgHex": "#22302a", "ratio": 11.82, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-surface-variant", "bg": "background", "use": "text", "fgHex": "#b5c7bd", "bgHex": "#0c1411", "ratio": 10.56, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-surface-variant", "bg": "surface", "use": "text", "fgHex": "#b5c7bd", "bgHex": "#131d19", "ratio": 9.75, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-surface-variant", "bg": "surface-container", "use": "text", "fgHex": "#b5c7bd", "bgHex": "#1a2621", "ratio": 8.84, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-surface-variant", "bg": "surface-container-high", "use": "text", "fgHex": "#b5c7bd", "bgHex": "#22302a", "ratio": 7.79, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "primary", "bg": "background", "use": "text", "fgHex": "#5fd998", "bgHex": "#0c1411", "ratio": 10.56, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "primary", "bg": "surface", "use": "text", "fgHex": "#5fd998", "bgHex": "#131d19", "ratio": 9.75, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "primary", "bg": "surface-container", "use": "text", "fgHex": "#5fd998", "bgHex": "#1a2621", "ratio": 8.83, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "error", "bg": "background", "use": "text", "fgHex": "#f4a29b", "bgHex": "#0c1411", "ratio": 9.33, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "error", "bg": "surface", "use": "text", "fgHex": "#f4a29b", "bgHex": "#131d19", "ratio": 8.61, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "error", "bg": "surface-container", "use": "text", "fgHex": "#f4a29b", "bgHex": "#1a2621", "ratio": 7.81, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "outline", "bg": "background", "use": "ui", "fgHex": "#8ba297", "bgHex": "#0c1411", "ratio": 6.86, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "outline", "bg": "surface", "use": "ui", "fgHex": "#8ba297", "bgHex": "#131d19", "ratio": 6.34, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "outline", "bg": "surface-container", "use": "ui", "fgHex": "#8ba297", "bgHex": "#1a2621", "ratio": 5.74, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "outline", "bg": "surface-container-high", "use": "ui", "fgHex": "#8ba297", "bgHex": "#22302a", "ratio": 5.06, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "focus-ring", "bg": "background", "use": "ui", "fgHex": "#9ceabd", "bgHex": "#0c1411", "ratio": 13.27, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "focus-ring", "bg": "surface", "use": "ui", "fgHex": "#9ceabd", "bgHex": "#131d19", "ratio": 12.25, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "focus-ring", "bg": "surface-container", "use": "ui", "fgHex": "#9ceabd", "bgHex": "#1a2621", "ratio": 11.11, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "focus-ring", "bg": "surface-container-high", "use": "ui", "fgHex": "#9ceabd", "bgHex": "#22302a", "ratio": 9.79, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "inverse-primary", "bg": "inverse-surface", "use": "text", "fgHex": "#087a49", "bgHex": "#e6f0ea", "ratio": 4.63, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-background", "bg": "background", "use": "text", "fgHex": "#e6f0ea", "bgHex": "#0c1411", "ratio": 16.03, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-error", "bg": "error", "use": "text", "fgHex": "#4d0f0a", "bgHex": "#f4a29b", "ratio": 7.55, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-error-container", "bg": "error-container", "use": "text", "fgHex": "#fde3e1", "bgHex": "#7a1810", "ratio": 8.78, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-inverse-surface", "bg": "inverse-surface", "use": "text", "fgHex": "#131d19", "bgHex": "#e6f0ea", "ratio": 14.8, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-warning-container", "bg": "warning-container", "use": "text", "fgHex": "#fdf0d0", "bgHex": "#6b4a07", "ratio": 7.11, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-success-container", "bg": "success-container", "use": "text", "fgHex": "#d6f5e0", "bgHex": "#1d5631", "ratio": 7.41, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-info-container", "bg": "info-container", "use": "text", "fgHex": "#dcebfb", "bgHex": "#1b3f73", "ratio": 8.64, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-primary", "bg": "primary", "use": "text", "fgHex": "#03301e", "bgHex": "#5fd998", "ratio": 8.21, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-primary-container", "bg": "primary-container", "use": "text", "fgHex": "#cdf5dd", "bgHex": "#0a4a30", "ratio": 8.7, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "progress", "bg": "progress-track", "use": "ui", "fgHex": "#5fd998", "bgHex": "#22302a", "ratio": 7.78, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "progress", "bg": "background", "use": "ui", "fgHex": "#5fd998", "bgHex": "#0c1411", "ratio": 10.56, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "progress", "bg": "surface-container", "use": "ui", "fgHex": "#5fd998", "bgHex": "#1a2621", "ratio": 8.83, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "progress", "bg": "surface", "use": "ui", "fgHex": "#5fd998", "bgHex": "#131d19", "ratio": 9.75, "required": 3.0, "pass": true}]}</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;1,700;1,800&family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=Material+Symbols+Sharp:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap">
+<style>/*__generated__*/
+.opt-b { --font-display: 'Barlow Condensed', 'IBM Plex Sans KR', sans-serif; --font-body: 'IBM Plex Sans KR', system-ui, sans-serif; --type-display: 800 106px/96px var(--font-display); --type-display-tracking: -3px; --type-metric: 700 32px/34px var(--font-display); --type-metric-tracking: -0.4px; --type-headline: 700 24px/32px var(--font-body); --type-headline-tracking: -0.4px; --type-title: 700 18px/26px var(--font-body); --type-title-tracking: -0.2px; --type-title-sm: 700 16px/24px var(--font-body); --type-title-sm-tracking: -0.2px; --type-body: 400 16px/25px var(--font-body); --type-body-tracking: -0.1px; --type-body-sm: 400 14px/21px var(--font-body); --type-body-sm-tracking: -0.1px; --type-label: 600 14px/20px var(--font-body); --type-label-tracking: 0px; --type-caption: 500 12px/17px var(--font-body); --type-caption-tracking: 0px; --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 20px; --space-6: 24px; --space-8: 32px; --space-10: 40px; --space-12: 48px; --radius-sm: 4px; --radius-md: 6px; --radius-lg: 8px; --radius-xl: 12px; --radius-full: 9999px; --size-control: 52px; --size-touch: 48px; --color-background: #f3f5fb; --color-on-background: #121828; --color-surface: #ffffff; --color-on-surface: #121828; --color-on-surface-variant: #465069; --color-surface-container: #e6eaf5; --color-surface-container-high: #ffffff; --color-outline: #5f6a86; --color-outline-variant: #d0d7e8; --color-error: #b42318; --color-on-error: #ffffff; --color-error-container: #fde3e1; --color-on-error-container: #4d0f0a; --color-inverse-surface: #212940; --color-on-inverse-surface: #f3f5fb; --color-scrim: #0b0f1b; --color-warning-container: #fdf0d0; --color-on-warning-container: #3d2a04; --color-success-container: #d6f5e0; --color-on-success-container: #10331c; --color-info-container: #dcebfb; --color-on-info-container: #0f2645; --color-primary: #1f4fe0; --color-on-primary: #ffffff; --color-primary-container: #dbe6ff; --color-on-primary-container: #0c1f5c; --color-inverse-primary: #86a8ff; --color-focus-ring: #153bb3; --color-progress: #1f4fe0; --color-progress-track: #d0d7e8; --color-field: #1f4fe0; --color-on-field: #ffffff; --elevation-1: 0 1px 2px rgba(12,24,72,.08); --elevation-2: 0 4px 14px rgba(12,24,72,.10); --elevation-3: 0 12px 32px rgba(12,24,72,.18); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .opt-b { --color-background: #0b0f1b; --color-on-background: #e6eaf5; --color-surface: #121828; --color-on-surface: #e6eaf5; --color-on-surface-variant: #b3bdd3; --color-surface-container: #192034; --color-surface-container-high: #212940; --color-outline: #8792ad; --color-outline-variant: #343d54; --color-error: #f4a29b; --color-on-error: #4d0f0a; --color-error-container: #7a1810; --color-on-error-container: #fde3e1; --color-inverse-surface: #e6eaf5; --color-on-inverse-surface: #121828; --color-scrim: #0b0f1b; --color-warning-container: #6b4a07; --color-on-warning-container: #fdf0d0; --color-success-container: #1d5631; --color-on-success-container: #d6f5e0; --color-info-container: #1b3f73; --color-on-info-container: #dcebfb; --color-primary: #86a8ff; --color-on-primary: #0c1f5c; --color-primary-container: #143294; --color-on-primary-container: #dbe6ff; --color-inverse-primary: #1f4fe0; --color-focus-ring: #b5caff; --color-progress: #86a8ff; --color-progress-track: #343d54; --color-field: #143294; --color-on-field: #ffffff; --elevation-1: 0 1px 2px rgba(0,0,0,.5); --elevation-2: 0 4px 14px rgba(0,0,0,.5); --elevation-3: 0 12px 32px rgba(0,0,0,.6); } }
+:root[data-theme="dark"] .opt-b { --color-background: #0b0f1b; --color-on-background: #e6eaf5; --color-surface: #121828; --color-on-surface: #e6eaf5; --color-on-surface-variant: #b3bdd3; --color-surface-container: #192034; --color-surface-container-high: #212940; --color-outline: #8792ad; --color-outline-variant: #343d54; --color-error: #f4a29b; --color-on-error: #4d0f0a; --color-error-container: #7a1810; --color-on-error-container: #fde3e1; --color-inverse-surface: #e6eaf5; --color-on-inverse-surface: #121828; --color-scrim: #0b0f1b; --color-warning-container: #6b4a07; --color-on-warning-container: #fdf0d0; --color-success-container: #1d5631; --color-on-success-container: #d6f5e0; --color-info-container: #1b3f73; --color-on-info-container: #dcebfb; --color-primary: #86a8ff; --color-on-primary: #0c1f5c; --color-primary-container: #143294; --color-on-primary-container: #dbe6ff; --color-inverse-primary: #1f4fe0; --color-focus-ring: #b5caff; --color-progress: #86a8ff; --color-progress-track: #343d54; --color-field: #143294; --color-on-field: #ffffff; --elevation-1: 0 1px 2px rgba(0,0,0,.5); --elevation-2: 0 4px 14px rgba(0,0,0,.5); --elevation-3: 0 12px 32px rgba(0,0,0,.6); }
+.opt-b [data-theme-panel="dark"]:not(#_) { color-scheme: dark; --color-background: #0b0f1b; --color-on-background: #e6eaf5; --color-surface: #121828; --color-on-surface: #e6eaf5; --color-on-surface-variant: #b3bdd3; --color-surface-container: #192034; --color-surface-container-high: #212940; --color-outline: #8792ad; --color-outline-variant: #343d54; --color-error: #f4a29b; --color-on-error: #4d0f0a; --color-error-container: #7a1810; --color-on-error-container: #fde3e1; --color-inverse-surface: #e6eaf5; --color-on-inverse-surface: #121828; --color-scrim: #0b0f1b; --color-warning-container: #6b4a07; --color-on-warning-container: #fdf0d0; --color-success-container: #1d5631; --color-on-success-container: #d6f5e0; --color-info-container: #1b3f73; --color-on-info-container: #dcebfb; --color-primary: #86a8ff; --color-on-primary: #0c1f5c; --color-primary-container: #143294; --color-on-primary-container: #dbe6ff; --color-inverse-primary: #1f4fe0; --color-focus-ring: #b5caff; --color-progress: #86a8ff; --color-progress-track: #343d54; --color-field: #143294; --color-on-field: #ffffff; --elevation-1: 0 1px 2px rgba(0,0,0,.5); --elevation-2: 0 4px 14px rgba(0,0,0,.5); --elevation-3: 0 12px 32px rgba(0,0,0,.6); }
+.opt-b [data-theme-panel="light"]:not(#_) { color-scheme: light; --color-background: #f3f5fb; --color-on-background: #121828; --color-surface: #ffffff; --color-on-surface: #121828; --color-on-surface-variant: #465069; --color-surface-container: #e6eaf5; --color-surface-container-high: #ffffff; --color-outline: #5f6a86; --color-outline-variant: #d0d7e8; --color-error: #b42318; --color-on-error: #ffffff; --color-error-container: #fde3e1; --color-on-error-container: #4d0f0a; --color-inverse-surface: #212940; --color-on-inverse-surface: #f3f5fb; --color-scrim: #0b0f1b; --color-warning-container: #fdf0d0; --color-on-warning-container: #3d2a04; --color-success-container: #d6f5e0; --color-on-success-container: #10331c; --color-info-container: #dcebfb; --color-on-info-container: #0f2645; --color-primary: #1f4fe0; --color-on-primary: #ffffff; --color-primary-container: #dbe6ff; --color-on-primary-container: #0c1f5c; --color-inverse-primary: #86a8ff; --color-focus-ring: #153bb3; --color-progress: #1f4fe0; --color-progress-track: #d0d7e8; --color-field: #1f4fe0; --color-on-field: #ffffff; --elevation-1: 0 1px 2px rgba(12,24,72,.08); --elevation-2: 0 4px 14px rgba(12,24,72,.10); --elevation-3: 0 12px 32px rgba(12,24,72,.18); }
+.opt-b .t-display { font: var(--type-display); letter-spacing: var(--type-display-tracking); }
+.opt-b .t-metric { font: var(--type-metric); letter-spacing: var(--type-metric-tracking); }
+.opt-b .t-headline { font: var(--type-headline); letter-spacing: var(--type-headline-tracking); }
+.opt-b .t-title { font: var(--type-title); letter-spacing: var(--type-title-tracking); }
+.opt-b .t-title-sm { font: var(--type-title-sm); letter-spacing: var(--type-title-sm-tracking); }
+.opt-b .t-body { font: var(--type-body); letter-spacing: var(--type-body-tracking); }
+.opt-b .t-body-sm { font: var(--type-body-sm); letter-spacing: var(--type-body-sm-tracking); }
+.opt-b .t-label { font: var(--type-label); letter-spacing: var(--type-label-tracking); }
+.opt-b .t-caption { font: var(--type-caption); letter-spacing: var(--type-caption-tracking); }
+/*__end_generated__*/</style>
+<script type="application/json" id="opt-b">{"meta": {"name": "\ub808\uc774\uc2a4 \ube55", "rationale": "\ub9c8\ub77c\ud1a4 \ubc88\ud638\ud45c\ucc98\ub7fc \uc22b\uc790\uac00 \uba3c\uc800 \ub2ec\ub824 \ub098\uc628\ub2e4. \uae30\uc6b8\uc5b4\uc9c4 \uc881\uc740 \uc22b\uc790\uc640 \ucf54\ubc1c\ud2b8\ub85c \uc18d\ub3c4\uac10\uc744 \uc900\ub2e4.", "themes": ["light", "dark"]}, "themes": ["light", "dark"], "scope": ".opt-b", "primitives": {"neutral": {"0": "#ffffff", "50": "#f3f5fb", "100": "#e6eaf5", "200": "#d0d7e8", "300": "#b3bdd3", "400": "#8792ad", "500": "#5f6a86", "600": "#465069", "700": "#343d54", "800": "#212940", "850": "#192034", "900": "#121828", "950": "#0b0f1b"}, "cobalt": {"100": "#dbe6ff", "200": "#b5caff", "300": "#86a8ff", "400": "#5b85ff", "600": "#1f4fe0", "700": "#153bb3", "800": "#143294", "900": "#0c1f5c"}, "red": {"100": "#fde3e1", "300": "#f4a29b", "600": "#b42318", "800": "#7a1810", "900": "#4d0f0a"}, "amber": {"100": "#fdf0d0", "300": "#f2c46b", "800": "#6b4a07", "900": "#3d2a04"}, "green": {"100": "#d6f5e0", "300": "#86d19c", "800": "#1d5631", "900": "#10331c"}, "sky": {"100": "#dcebfb", "300": "#93b8ef", "800": "#1b3f73", "900": "#0f2645"}}, "roles": {"light": {"background": "{neutral.50}", "on-background": "{neutral.900}", "surface": "{neutral.0}", "on-surface": "{neutral.900}", "on-surface-variant": "{neutral.600}", "surface-container": "{neutral.100}", "surface-container-high": "{neutral.0}", "outline": "{neutral.500}", "outline-variant": "{neutral.200}", "error": "{red.600}", "on-error": "{neutral.0}", "error-container": "{red.100}", "on-error-container": "{red.900}", "inverse-surface": "{neutral.800}", "on-inverse-surface": "{neutral.50}", "scrim": "{neutral.950}", "warning-container": "{amber.100}", "on-warning-container": "{amber.900}", "success-container": "{green.100}", "on-success-container": "{green.900}", "info-container": "{sky.100}", "on-info-container": "{sky.900}", "primary": "{cobalt.600}", "on-primary": "{neutral.0}", "primary-container": "{cobalt.100}", "on-primary-container": "{cobalt.900}", "inverse-primary": "{cobalt.300}", "focus-ring": "{cobalt.700}", "progress": "{cobalt.600}", "progress-track": "{neutral.200}", "field": "{cobalt.600}", "on-field": "{neutral.0}"}, "dark": {"background": "{neutral.950}", "on-background": "{neutral.100}", "surface": "{neutral.900}", "on-surface": "{neutral.100}", "on-surface-variant": "{neutral.300}", "surface-container": "{neutral.850}", "surface-container-high": "{neutral.800}", "outline": "{neutral.400}", "outline-variant": "{neutral.700}", "error": "{red.300}", "on-error": "{red.900}", "error-container": "{red.800}", "on-error-container": "{red.100}", "inverse-surface": "{neutral.100}", "on-inverse-surface": "{neutral.900}", "scrim": "{neutral.950}", "warning-container": "{amber.800}", "on-warning-container": "{amber.100}", "success-container": "{green.800}", "on-success-container": "{green.100}", "info-container": "{sky.800}", "on-info-container": "{sky.100}", "primary": "{cobalt.300}", "on-primary": "{cobalt.900}", "primary-container": "{cobalt.800}", "on-primary-container": "{cobalt.100}", "inverse-primary": "{cobalt.600}", "focus-ring": "{cobalt.200}", "progress": "{cobalt.300}", "progress-track": "{neutral.700}", "field": "{cobalt.800}", "on-field": "{neutral.0}"}}, "resolved": {"light": {"background": "#f3f5fb", "on-background": "#121828", "surface": "#ffffff", "on-surface": "#121828", "on-surface-variant": "#465069", "surface-container": "#e6eaf5", "surface-container-high": "#ffffff", "outline": "#5f6a86", "outline-variant": "#d0d7e8", "error": "#b42318", "on-error": "#ffffff", "error-container": "#fde3e1", "on-error-container": "#4d0f0a", "inverse-surface": "#212940", "on-inverse-surface": "#f3f5fb", "scrim": "#0b0f1b", "warning-container": "#fdf0d0", "on-warning-container": "#3d2a04", "success-container": "#d6f5e0", "on-success-container": "#10331c", "info-container": "#dcebfb", "on-info-container": "#0f2645", "primary": "#1f4fe0", "on-primary": "#ffffff", "primary-container": "#dbe6ff", "on-primary-container": "#0c1f5c", "inverse-primary": "#86a8ff", "focus-ring": "#153bb3", "progress": "#1f4fe0", "progress-track": "#d0d7e8", "field": "#1f4fe0", "on-field": "#ffffff"}, "dark": {"background": "#0b0f1b", "on-background": "#e6eaf5", "surface": "#121828", "on-surface": "#e6eaf5", "on-surface-variant": "#b3bdd3", "surface-container": "#192034", "surface-container-high": "#212940", "outline": "#8792ad", "outline-variant": "#343d54", "error": "#f4a29b", "on-error": "#4d0f0a", "error-container": "#7a1810", "on-error-container": "#fde3e1", "inverse-surface": "#e6eaf5", "on-inverse-surface": "#121828", "scrim": "#0b0f1b", "warning-container": "#6b4a07", "on-warning-container": "#fdf0d0", "success-container": "#1d5631", "on-success-container": "#d6f5e0", "info-container": "#1b3f73", "on-info-container": "#dcebfb", "primary": "#86a8ff", "on-primary": "#0c1f5c", "primary-container": "#143294", "on-primary-container": "#dbe6ff", "inverse-primary": "#1f4fe0", "focus-ring": "#b5caff", "progress": "#86a8ff", "progress-track": "#343d54", "field": "#143294", "on-field": "#ffffff"}}, "font": {"display": {"family": "Barlow Condensed", "fallback": "'IBM Plex Sans KR', sans-serif", "google": "Barlow Condensed:ital,wght@0,600;0,700;1,700;1,800"}, "body": {"family": "IBM Plex Sans KR", "fallback": "system-ui, sans-serif", "google": "IBM Plex Sans KR:wght@400;500;600;700"}}, "type": {"display": {"font": "display", "size": 106, "line": 96, "weight": 800, "tracking": -3}, "metric": {"font": "display", "size": 32, "line": 34, "weight": 700, "tracking": -0.4}, "headline": {"font": "body", "size": 24, "line": 32, "weight": 700, "tracking": -0.4}, "title": {"font": "body", "size": 18, "line": 26, "weight": 700, "tracking": -0.2}, "title-sm": {"font": "body", "size": 16, "line": 24, "weight": 700, "tracking": -0.2}, "body": {"font": "body", "size": 16, "line": 25, "weight": 400, "tracking": -0.1}, "body-sm": {"font": "body", "size": 14, "line": 21, "weight": 400, "tracking": -0.1}, "label": {"font": "body", "size": 14, "line": 20, "weight": 600, "tracking": 0}, "caption": {"font": "body", "size": 12, "line": 17, "weight": 500, "tracking": 0}}, "space": {"1": 4, "2": 8, "3": 12, "4": 16, "5": 20, "6": 24, "8": 32, "10": 40, "12": 48}, "radius": {"sm": 4, "md": 6, "lg": 8, "xl": 12, "full": 9999}, "size": {"control": 52, "touch": 48}, "elevation": {"light": {"1": "0 1px 2px rgba(12,24,72,.08)", "2": "0 4px 14px rgba(12,24,72,.10)", "3": "0 12px 32px rgba(12,24,72,.18)"}, "dark": {"1": "0 1px 2px rgba(0,0,0,.5)", "2": "0 4px 14px rgba(0,0,0,.5)", "3": "0 12px 32px rgba(0,0,0,.6)"}}, "icons": {"set": "material-symbols-sharp"}, "contrast": [{"theme": "light", "fg": "on-surface", "bg": "background", "use": "text", "fgHex": "#121828", "bgHex": "#f3f5fb", "ratio": 16.23, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-surface", "bg": "surface", "use": "text", "fgHex": "#121828", "bgHex": "#ffffff", "ratio": 17.69, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-surface", "bg": "surface-container", "use": "text", "fgHex": "#121828", "bgHex": "#e6eaf5", "ratio": 14.7, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-surface", "bg": "surface-container-high", "use": "text", "fgHex": "#121828", "bgHex": "#ffffff", "ratio": 17.69, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-surface-variant", "bg": "background", "use": "text", "fgHex": "#465069", "bgHex": "#f3f5fb", "ratio": 7.38, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-surface-variant", "bg": "surface", "use": "text", "fgHex": "#465069", "bgHex": "#ffffff", "ratio": 8.04, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-surface-variant", "bg": "surface-container", "use": "text", "fgHex": "#465069", "bgHex": "#e6eaf5", "ratio": 6.68, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-surface-variant", "bg": "surface-container-high", "use": "text", "fgHex": "#465069", "bgHex": "#ffffff", "ratio": 8.04, "required": 4.5, "pass": true}, {"theme": "light", "fg": "primary", "bg": "background", "use": "text", "fgHex": "#1f4fe0", "bgHex": "#f3f5fb", "ratio": 5.92, "required": 4.5, "pass": true}, {"theme": "light", "fg": "primary", "bg": "surface", "use": "text", "fgHex": "#1f4fe0", "bgHex": "#ffffff", "ratio": 6.46, "required": 4.5, "pass": true}, {"theme": "light", "fg": "primary", "bg": "surface-container", "use": "text", "fgHex": "#1f4fe0", "bgHex": "#e6eaf5", "ratio": 5.36, "required": 4.5, "pass": true}, {"theme": "light", "fg": "error", "bg": "background", "use": "text", "fgHex": "#b42318", "bgHex": "#f3f5fb", "ratio": 6.03, "required": 4.5, "pass": true}, {"theme": "light", "fg": "error", "bg": "surface", "use": "text", "fgHex": "#b42318", "bgHex": "#ffffff", "ratio": 6.57, "required": 4.5, "pass": true}, {"theme": "light", "fg": "error", "bg": "surface-container", "use": "text", "fgHex": "#b42318", "bgHex": "#e6eaf5", "ratio": 5.46, "required": 4.5, "pass": true}, {"theme": "light", "fg": "outline", "bg": "background", "use": "ui", "fgHex": "#5f6a86", "bgHex": "#f3f5fb", "ratio": 4.95, "required": 3.0, "pass": true}, {"theme": "light", "fg": "outline", "bg": "surface", "use": "ui", "fgHex": "#5f6a86", "bgHex": "#ffffff", "ratio": 5.4, "required": 3.0, "pass": true}, {"theme": "light", "fg": "outline", "bg": "surface-container", "use": "ui", "fgHex": "#5f6a86", "bgHex": "#e6eaf5", "ratio": 4.48, "required": 3.0, "pass": true}, {"theme": "light", "fg": "outline", "bg": "surface-container-high", "use": "ui", "fgHex": "#5f6a86", "bgHex": "#ffffff", "ratio": 5.4, "required": 3.0, "pass": true}, {"theme": "light", "fg": "focus-ring", "bg": "background", "use": "ui", "fgHex": "#153bb3", "bgHex": "#f3f5fb", "ratio": 8.35, "required": 3.0, "pass": true}, {"theme": "light", "fg": "focus-ring", "bg": "surface", "use": "ui", "fgHex": "#153bb3", "bgHex": "#ffffff", "ratio": 9.1, "required": 3.0, "pass": true}, {"theme": "light", "fg": "focus-ring", "bg": "surface-container", "use": "ui", "fgHex": "#153bb3", "bgHex": "#e6eaf5", "ratio": 7.56, "required": 3.0, "pass": true}, {"theme": "light", "fg": "focus-ring", "bg": "surface-container-high", "use": "ui", "fgHex": "#153bb3", "bgHex": "#ffffff", "ratio": 9.1, "required": 3.0, "pass": true}, {"theme": "light", "fg": "inverse-primary", "bg": "inverse-surface", "use": "text", "fgHex": "#86a8ff", "bgHex": "#212940", "ratio": 6.22, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-background", "bg": "background", "use": "text", "fgHex": "#121828", "bgHex": "#f3f5fb", "ratio": 16.23, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-error", "bg": "error", "use": "text", "fgHex": "#ffffff", "bgHex": "#b42318", "ratio": 6.57, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-error-container", "bg": "error-container", "use": "text", "fgHex": "#4d0f0a", "bgHex": "#fde3e1", "ratio": 12.43, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-inverse-surface", "bg": "inverse-surface", "use": "text", "fgHex": "#f3f5fb", "bgHex": "#212940", "ratio": 13.23, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-warning-container", "bg": "warning-container", "use": "text", "fgHex": "#3d2a04", "bgHex": "#fdf0d0", "ratio": 12.11, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-success-container", "bg": "success-container", "use": "text", "fgHex": "#10331c", "bgHex": "#d6f5e0", "ratio": 11.9, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-info-container", "bg": "info-container", "use": "text", "fgHex": "#0f2645", "bgHex": "#dcebfb", "ratio": 12.52, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-primary", "bg": "primary", "use": "text", "fgHex": "#ffffff", "bgHex": "#1f4fe0", "ratio": 6.46, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-primary-container", "bg": "primary-container", "use": "text", "fgHex": "#0c1f5c", "bgHex": "#dbe6ff", "ratio": 12.28, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-field", "bg": "field", "use": "text", "fgHex": "#ffffff", "bgHex": "#1f4fe0", "ratio": 6.46, "required": 4.5, "pass": true}, {"theme": "light", "fg": "progress", "bg": "progress-track", "use": "ui", "fgHex": "#1f4fe0", "bgHex": "#d0d7e8", "ratio": 4.48, "required": 3.0, "pass": true}, {"theme": "light", "fg": "progress", "bg": "surface", "use": "ui", "fgHex": "#1f4fe0", "bgHex": "#ffffff", "ratio": 6.46, "required": 3.0, "pass": true}, {"theme": "light", "fg": "progress", "bg": "surface-container", "use": "ui", "fgHex": "#1f4fe0", "bgHex": "#e6eaf5", "ratio": 5.36, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "on-surface", "bg": "background", "use": "text", "fgHex": "#e6eaf5", "bgHex": "#0b0f1b", "ratio": 15.89, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-surface", "bg": "surface", "use": "text", "fgHex": "#e6eaf5", "bgHex": "#121828", "ratio": 14.7, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-surface", "bg": "surface-container", "use": "text", "fgHex": "#e6eaf5", "bgHex": "#192034", "ratio": 13.45, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-surface", "bg": "surface-container-high", "use": "text", "fgHex": "#e6eaf5", "bgHex": "#212940", "ratio": 11.99, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-surface-variant", "bg": "background", "use": "text", "fgHex": "#b3bdd3", "bgHex": "#0b0f1b", "ratio": 10.14, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-surface-variant", "bg": "surface", "use": "text", "fgHex": "#b3bdd3", "bgHex": "#121828", "ratio": 9.38, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-surface-variant", "bg": "surface-container", "use": "text", "fgHex": "#b3bdd3", "bgHex": "#192034", "ratio": 8.58, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-surface-variant", "bg": "surface-container-high", "use": "text", "fgHex": "#b3bdd3", "bgHex": "#212940", "ratio": 7.65, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "primary", "bg": "background", "use": "text", "fgHex": "#86a8ff", "bgHex": "#0b0f1b", "ratio": 8.25, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "primary", "bg": "surface", "use": "text", "fgHex": "#86a8ff", "bgHex": "#121828", "ratio": 7.63, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "primary", "bg": "surface-container", "use": "text", "fgHex": "#86a8ff", "bgHex": "#192034", "ratio": 6.98, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "error", "bg": "background", "use": "text", "fgHex": "#f4a29b", "bgHex": "#0b0f1b", "ratio": 9.55, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "error", "bg": "surface", "use": "text", "fgHex": "#f4a29b", "bgHex": "#121828", "ratio": 8.84, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "error", "bg": "surface-container", "use": "text", "fgHex": "#f4a29b", "bgHex": "#192034", "ratio": 8.08, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "outline", "bg": "background", "use": "ui", "fgHex": "#8792ad", "bgHex": "#0b0f1b", "ratio": 6.14, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "outline", "bg": "surface", "use": "ui", "fgHex": "#8792ad", "bgHex": "#121828", "ratio": 5.68, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "outline", "bg": "surface-container", "use": "ui", "fgHex": "#8792ad", "bgHex": "#192034", "ratio": 5.2, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "outline", "bg": "surface-container-high", "use": "ui", "fgHex": "#8792ad", "bgHex": "#212940", "ratio": 4.63, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "focus-ring", "bg": "background", "use": "ui", "fgHex": "#b5caff", "bgHex": "#0b0f1b", "ratio": 11.71, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "focus-ring", "bg": "surface", "use": "ui", "fgHex": "#b5caff", "bgHex": "#121828", "ratio": 10.83, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "focus-ring", "bg": "surface-container", "use": "ui", "fgHex": "#b5caff", "bgHex": "#192034", "ratio": 9.91, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "focus-ring", "bg": "surface-container-high", "use": "ui", "fgHex": "#b5caff", "bgHex": "#212940", "ratio": 8.83, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "inverse-primary", "bg": "inverse-surface", "use": "text", "fgHex": "#1f4fe0", "bgHex": "#e6eaf5", "ratio": 5.36, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-background", "bg": "background", "use": "text", "fgHex": "#e6eaf5", "bgHex": "#0b0f1b", "ratio": 15.89, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-error", "bg": "error", "use": "text", "fgHex": "#4d0f0a", "bgHex": "#f4a29b", "ratio": 7.55, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-error-container", "bg": "error-container", "use": "text", "fgHex": "#fde3e1", "bgHex": "#7a1810", "ratio": 8.78, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-inverse-surface", "bg": "inverse-surface", "use": "text", "fgHex": "#121828", "bgHex": "#e6eaf5", "ratio": 14.7, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-warning-container", "bg": "warning-container", "use": "text", "fgHex": "#fdf0d0", "bgHex": "#6b4a07", "ratio": 7.11, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-success-container", "bg": "success-container", "use": "text", "fgHex": "#d6f5e0", "bgHex": "#1d5631", "ratio": 7.41, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-info-container", "bg": "info-container", "use": "text", "fgHex": "#dcebfb", "bgHex": "#1b3f73", "ratio": 8.64, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-primary", "bg": "primary", "use": "text", "fgHex": "#0c1f5c", "bgHex": "#86a8ff", "ratio": 6.63, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-primary-container", "bg": "primary-container", "use": "text", "fgHex": "#dbe6ff", "bgHex": "#143294", "ratio": 8.77, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-field", "bg": "field", "use": "text", "fgHex": "#ffffff", "bgHex": "#143294", "ratio": 10.97, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "progress", "bg": "progress-track", "use": "ui", "fgHex": "#86a8ff", "bgHex": "#343d54", "ratio": 4.67, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "progress", "bg": "surface", "use": "ui", "fgHex": "#86a8ff", "bgHex": "#121828", "ratio": 7.63, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "progress", "bg": "surface-container", "use": "ui", "fgHex": "#86a8ff", "bgHex": "#192034", "ratio": 6.98, "required": 3.0, "pass": true}]}</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&family=Gothic+A1:wght@400;500;600;700;800&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap">
+<style>/*__generated__*/
+.opt-c { --font-display: 'Archivo', 'Gothic A1', sans-serif; --font-body: 'Gothic A1', system-ui, sans-serif; --type-display: 800 72px/72px var(--font-display); --type-display-tracking: -3.5px; --type-metric: 700 22px/28px var(--font-display); --type-metric-tracking: -0.6px; --type-headline: 800 24px/32px var(--font-body); --type-headline-tracking: -0.4px; --type-title: 800 18px/26px var(--font-body); --type-title-tracking: -0.2px; --type-title-sm: 800 16px/24px var(--font-body); --type-title-sm-tracking: -0.2px; --type-body: 400 16px/25px var(--font-body); --type-body-tracking: -0.1px; --type-body-sm: 400 14px/21px var(--font-body); --type-body-sm-tracking: -0.1px; --type-label: 600 14px/20px var(--font-body); --type-label-tracking: 0px; --type-caption: 500 12px/17px var(--font-body); --type-caption-tracking: 0px; --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 20px; --space-6: 24px; --space-8: 32px; --space-10: 40px; --space-12: 48px; --radius-sm: 8px; --radius-md: 12px; --radius-lg: 20px; --radius-xl: 28px; --radius-full: 9999px; --size-control: 48px; --size-touch: 48px; --color-background: #f8f6f3; --color-on-background: #1a1714; --color-surface: #ffffff; --color-on-surface: #1a1714; --color-on-surface-variant: #544d44; --color-surface-container: #eeeae4; --color-surface-container-high: #ffffff; --color-outline: #6f665b; --color-outline-variant: #dcd5cc; --color-error: #b3123f; --color-on-error: #ffffff; --color-error-container: #ffe0e6; --color-on-error-container: #4d071b; --color-inverse-surface: #2b2722; --color-on-inverse-surface: #f8f6f3; --color-scrim: #12100e; --color-warning-container: #fdf0d0; --color-on-warning-container: #3d2a04; --color-success-container: #d6f5e0; --color-on-success-container: #10331c; --color-info-container: #dcebfb; --color-on-info-container: #0f2645; --color-primary: #1a1714; --color-on-primary: #f8f6f3; --color-primary-container: #ffe3d6; --color-on-primary-container: #421403; --color-inverse-primary: #ff9d75; --color-focus-ring: #b83a0b; --color-progress: #b83a0b; --color-progress-track: #dcd5cc; --color-hero-fill: #ff6f38; --color-hero-rest: #ffc9b1; --color-on-hero: #12100e; --elevation-1: 0 1px 2px rgba(60,40,20,.08); --elevation-2: 0 4px 14px rgba(60,40,20,.10); --elevation-3: 0 12px 32px rgba(60,40,20,.18); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .opt-c { --color-background: #12100e; --color-on-background: #eeeae4; --color-surface: #1a1714; --color-on-surface: #eeeae4; --color-on-surface-variant: #c4bcb1; --color-surface-container: #221f1b; --color-surface-container-high: #2b2722; --color-outline: #978e82; --color-outline-variant: #413b34; --color-error: #ff9db0; --color-on-error: #4d071b; --color-error-container: #7a0c2b; --color-on-error-container: #ffe0e6; --color-inverse-surface: #eeeae4; --color-on-inverse-surface: #1a1714; --color-scrim: #12100e; --color-warning-container: #6b4a07; --color-on-warning-container: #fdf0d0; --color-success-container: #1d5631; --color-on-success-container: #d6f5e0; --color-info-container: #1b3f73; --color-on-info-container: #dcebfb; --color-primary: #eeeae4; --color-on-primary: #1a1714; --color-primary-container: #6b2409; --color-on-primary-container: #ffe3d6; --color-inverse-primary: #b83a0b; --color-focus-ring: #ff9d75; --color-progress: #ff6f38; --color-progress-track: #413b34; --color-hero-fill: #ff6f38; --color-hero-rest: #c9673f; --color-on-hero: #12100e; --elevation-1: 0 1px 2px rgba(0,0,0,.5); --elevation-2: 0 4px 14px rgba(0,0,0,.5); --elevation-3: 0 12px 32px rgba(0,0,0,.6); } }
+:root[data-theme="dark"] .opt-c { --color-background: #12100e; --color-on-background: #eeeae4; --color-surface: #1a1714; --color-on-surface: #eeeae4; --color-on-surface-variant: #c4bcb1; --color-surface-container: #221f1b; --color-surface-container-high: #2b2722; --color-outline: #978e82; --color-outline-variant: #413b34; --color-error: #ff9db0; --color-on-error: #4d071b; --color-error-container: #7a0c2b; --color-on-error-container: #ffe0e6; --color-inverse-surface: #eeeae4; --color-on-inverse-surface: #1a1714; --color-scrim: #12100e; --color-warning-container: #6b4a07; --color-on-warning-container: #fdf0d0; --color-success-container: #1d5631; --color-on-success-container: #d6f5e0; --color-info-container: #1b3f73; --color-on-info-container: #dcebfb; --color-primary: #eeeae4; --color-on-primary: #1a1714; --color-primary-container: #6b2409; --color-on-primary-container: #ffe3d6; --color-inverse-primary: #b83a0b; --color-focus-ring: #ff9d75; --color-progress: #ff6f38; --color-progress-track: #413b34; --color-hero-fill: #ff6f38; --color-hero-rest: #c9673f; --color-on-hero: #12100e; --elevation-1: 0 1px 2px rgba(0,0,0,.5); --elevation-2: 0 4px 14px rgba(0,0,0,.5); --elevation-3: 0 12px 32px rgba(0,0,0,.6); }
+.opt-c [data-theme-panel="dark"]:not(#_) { color-scheme: dark; --color-background: #12100e; --color-on-background: #eeeae4; --color-surface: #1a1714; --color-on-surface: #eeeae4; --color-on-surface-variant: #c4bcb1; --color-surface-container: #221f1b; --color-surface-container-high: #2b2722; --color-outline: #978e82; --color-outline-variant: #413b34; --color-error: #ff9db0; --color-on-error: #4d071b; --color-error-container: #7a0c2b; --color-on-error-container: #ffe0e6; --color-inverse-surface: #eeeae4; --color-on-inverse-surface: #1a1714; --color-scrim: #12100e; --color-warning-container: #6b4a07; --color-on-warning-container: #fdf0d0; --color-success-container: #1d5631; --color-on-success-container: #d6f5e0; --color-info-container: #1b3f73; --color-on-info-container: #dcebfb; --color-primary: #eeeae4; --color-on-primary: #1a1714; --color-primary-container: #6b2409; --color-on-primary-container: #ffe3d6; --color-inverse-primary: #b83a0b; --color-focus-ring: #ff9d75; --color-progress: #ff6f38; --color-progress-track: #413b34; --color-hero-fill: #ff6f38; --color-hero-rest: #c9673f; --color-on-hero: #12100e; --elevation-1: 0 1px 2px rgba(0,0,0,.5); --elevation-2: 0 4px 14px rgba(0,0,0,.5); --elevation-3: 0 12px 32px rgba(0,0,0,.6); }
+.opt-c [data-theme-panel="light"]:not(#_) { color-scheme: light; --color-background: #f8f6f3; --color-on-background: #1a1714; --color-surface: #ffffff; --color-on-surface: #1a1714; --color-on-surface-variant: #544d44; --color-surface-container: #eeeae4; --color-surface-container-high: #ffffff; --color-outline: #6f665b; --color-outline-variant: #dcd5cc; --color-error: #b3123f; --color-on-error: #ffffff; --color-error-container: #ffe0e6; --color-on-error-container: #4d071b; --color-inverse-surface: #2b2722; --color-on-inverse-surface: #f8f6f3; --color-scrim: #12100e; --color-warning-container: #fdf0d0; --color-on-warning-container: #3d2a04; --color-success-container: #d6f5e0; --color-on-success-container: #10331c; --color-info-container: #dcebfb; --color-on-info-container: #0f2645; --color-primary: #1a1714; --color-on-primary: #f8f6f3; --color-primary-container: #ffe3d6; --color-on-primary-container: #421403; --color-inverse-primary: #ff9d75; --color-focus-ring: #b83a0b; --color-progress: #b83a0b; --color-progress-track: #dcd5cc; --color-hero-fill: #ff6f38; --color-hero-rest: #ffc9b1; --color-on-hero: #12100e; --elevation-1: 0 1px 2px rgba(60,40,20,.08); --elevation-2: 0 4px 14px rgba(60,40,20,.10); --elevation-3: 0 12px 32px rgba(60,40,20,.18); }
+.opt-c .t-display { font: var(--type-display); letter-spacing: var(--type-display-tracking); }
+.opt-c .t-metric { font: var(--type-metric); letter-spacing: var(--type-metric-tracking); }
+.opt-c .t-headline { font: var(--type-headline); letter-spacing: var(--type-headline-tracking); }
+.opt-c .t-title { font: var(--type-title); letter-spacing: var(--type-title-tracking); }
+.opt-c .t-title-sm { font: var(--type-title-sm); letter-spacing: var(--type-title-sm-tracking); }
+.opt-c .t-body { font: var(--type-body); letter-spacing: var(--type-body-tracking); }
+.opt-c .t-body-sm { font: var(--type-body-sm); letter-spacing: var(--type-body-sm-tracking); }
+.opt-c .t-label { font: var(--type-label); letter-spacing: var(--type-label-tracking); }
+.opt-c .t-caption { font: var(--type-caption); letter-spacing: var(--type-caption-tracking); }
+/*__end_generated__*/</style>
+<script type="application/json" id="opt-c">{"meta": {"name": "\uc721\uc0c1 \ud2b8\ub799", "rationale": "\ubb34\ucc44\uc0c9 \uc704\uc5d0 \uc721\uc0c1 \ud2b8\ub799\uc758 \uc8fc\ud669 \ud558\ub098\ub9cc \uc4f4\ub2e4. \ud648 \uc0c1\ub2e8 \ube14\ub85d \uc804\uccb4\uac00 \ud2b8\ub799\uc774 \ub418\uc5b4 \uac78\uc740 \ub9cc\ud07c \ucc44\uc6cc\uc9c4\ub2e4.", "themes": ["light", "dark"]}, "themes": ["light", "dark"], "scope": ".opt-c", "primitives": {"neutral": {"0": "#ffffff", "50": "#f8f6f3", "100": "#eeeae4", "200": "#dcd5cc", "300": "#c4bcb1", "400": "#978e82", "500": "#6f665b", "600": "#544d44", "700": "#413b34", "800": "#2b2722", "850": "#221f1b", "900": "#1a1714", "950": "#12100e"}, "tartan": {"100": "#ffe3d6", "200": "#ffc9b1", "300": "#ff9d75", "500": "#ff6f38", "550": "#c9673f", "600": "#b83a0b", "700": "#9c300a", "800": "#6b2409", "900": "#421403"}, "crimson": {"100": "#ffe0e6", "300": "#ff9db0", "600": "#b3123f", "800": "#7a0c2b", "900": "#4d071b"}, "amber": {"100": "#fdf0d0", "300": "#f2c46b", "800": "#6b4a07", "900": "#3d2a04"}, "green": {"100": "#d6f5e0", "300": "#86d19c", "800": "#1d5631", "900": "#10331c"}, "sky": {"100": "#dcebfb", "300": "#93b8ef", "800": "#1b3f73", "900": "#0f2645"}}, "roles": {"light": {"background": "{neutral.50}", "on-background": "{neutral.900}", "surface": "{neutral.0}", "on-surface": "{neutral.900}", "on-surface-variant": "{neutral.600}", "surface-container": "{neutral.100}", "surface-container-high": "{neutral.0}", "outline": "{neutral.500}", "outline-variant": "{neutral.200}", "error": "{crimson.600}", "on-error": "{neutral.0}", "error-container": "{crimson.100}", "on-error-container": "{crimson.900}", "inverse-surface": "{neutral.800}", "on-inverse-surface": "{neutral.50}", "scrim": "{neutral.950}", "warning-container": "{amber.100}", "on-warning-container": "{amber.900}", "success-container": "{green.100}", "on-success-container": "{green.900}", "info-container": "{sky.100}", "on-info-container": "{sky.900}", "primary": "{neutral.900}", "on-primary": "{neutral.50}", "primary-container": "{tartan.100}", "on-primary-container": "{tartan.900}", "inverse-primary": "{tartan.300}", "focus-ring": "{tartan.600}", "progress": "{tartan.600}", "progress-track": "{neutral.200}", "hero-fill": "{tartan.500}", "hero-rest": "{tartan.200}", "on-hero": "{neutral.950}"}, "dark": {"background": "{neutral.950}", "on-background": "{neutral.100}", "surface": "{neutral.900}", "on-surface": "{neutral.100}", "on-surface-variant": "{neutral.300}", "surface-container": "{neutral.850}", "surface-container-high": "{neutral.800}", "outline": "{neutral.400}", "outline-variant": "{neutral.700}", "error": "{crimson.300}", "on-error": "{crimson.900}", "error-container": "{crimson.800}", "on-error-container": "{crimson.100}", "inverse-surface": "{neutral.100}", "on-inverse-surface": "{neutral.900}", "scrim": "{neutral.950}", "warning-container": "{amber.800}", "on-warning-container": "{amber.100}", "success-container": "{green.800}", "on-success-container": "{green.100}", "info-container": "{sky.800}", "on-info-container": "{sky.100}", "primary": "{neutral.100}", "on-primary": "{neutral.900}", "primary-container": "{tartan.800}", "on-primary-container": "{tartan.100}", "inverse-primary": "{tartan.600}", "focus-ring": "{tartan.300}", "progress": "{tartan.500}", "progress-track": "{neutral.700}", "hero-fill": "{tartan.500}", "hero-rest": "{tartan.550}", "on-hero": "{neutral.950}"}}, "resolved": {"light": {"background": "#f8f6f3", "on-background": "#1a1714", "surface": "#ffffff", "on-surface": "#1a1714", "on-surface-variant": "#544d44", "surface-container": "#eeeae4", "surface-container-high": "#ffffff", "outline": "#6f665b", "outline-variant": "#dcd5cc", "error": "#b3123f", "on-error": "#ffffff", "error-container": "#ffe0e6", "on-error-container": "#4d071b", "inverse-surface": "#2b2722", "on-inverse-surface": "#f8f6f3", "scrim": "#12100e", "warning-container": "#fdf0d0", "on-warning-container": "#3d2a04", "success-container": "#d6f5e0", "on-success-container": "#10331c", "info-container": "#dcebfb", "on-info-container": "#0f2645", "primary": "#1a1714", "on-primary": "#f8f6f3", "primary-container": "#ffe3d6", "on-primary-container": "#421403", "inverse-primary": "#ff9d75", "focus-ring": "#b83a0b", "progress": "#b83a0b", "progress-track": "#dcd5cc", "hero-fill": "#ff6f38", "hero-rest": "#ffc9b1", "on-hero": "#12100e"}, "dark": {"background": "#12100e", "on-background": "#eeeae4", "surface": "#1a1714", "on-surface": "#eeeae4", "on-surface-variant": "#c4bcb1", "surface-container": "#221f1b", "surface-container-high": "#2b2722", "outline": "#978e82", "outline-variant": "#413b34", "error": "#ff9db0", "on-error": "#4d071b", "error-container": "#7a0c2b", "on-error-container": "#ffe0e6", "inverse-surface": "#eeeae4", "on-inverse-surface": "#1a1714", "scrim": "#12100e", "warning-container": "#6b4a07", "on-warning-container": "#fdf0d0", "success-container": "#1d5631", "on-success-container": "#d6f5e0", "info-container": "#1b3f73", "on-info-container": "#dcebfb", "primary": "#eeeae4", "on-primary": "#1a1714", "primary-container": "#6b2409", "on-primary-container": "#ffe3d6", "inverse-primary": "#b83a0b", "focus-ring": "#ff9d75", "progress": "#ff6f38", "progress-track": "#413b34", "hero-fill": "#ff6f38", "hero-rest": "#c9673f", "on-hero": "#12100e"}}, "font": {"display": {"family": "Archivo", "fallback": "'Gothic A1', sans-serif", "google": "Archivo:wdth,wght@100..125,500..900"}, "body": {"family": "Gothic A1", "fallback": "system-ui, sans-serif", "google": "Gothic A1:wght@400;500;600;700;800"}}, "type": {"display": {"font": "display", "size": 72, "line": 72, "weight": 800, "tracking": -3.5}, "metric": {"font": "display", "size": 22, "line": 28, "weight": 700, "tracking": -0.6}, "headline": {"font": "body", "size": 24, "line": 32, "weight": 800, "tracking": -0.4}, "title": {"font": "body", "size": 18, "line": 26, "weight": 800, "tracking": -0.2}, "title-sm": {"font": "body", "size": 16, "line": 24, "weight": 800, "tracking": -0.2}, "body": {"font": "body", "size": 16, "line": 25, "weight": 400, "tracking": -0.1}, "body-sm": {"font": "body", "size": 14, "line": 21, "weight": 400, "tracking": -0.1}, "label": {"font": "body", "size": 14, "line": 20, "weight": 600, "tracking": 0}, "caption": {"font": "body", "size": 12, "line": 17, "weight": 500, "tracking": 0}}, "space": {"1": 4, "2": 8, "3": 12, "4": 16, "5": 20, "6": 24, "8": 32, "10": 40, "12": 48}, "radius": {"sm": 8, "md": 12, "lg": 20, "xl": 28, "full": 9999}, "size": {"control": 48, "touch": 48}, "elevation": {"light": {"1": "0 1px 2px rgba(60,40,20,.08)", "2": "0 4px 14px rgba(60,40,20,.10)", "3": "0 12px 32px rgba(60,40,20,.18)"}, "dark": {"1": "0 1px 2px rgba(0,0,0,.5)", "2": "0 4px 14px rgba(0,0,0,.5)", "3": "0 12px 32px rgba(0,0,0,.6)"}}, "icons": {"set": "material-symbols-outlined"}, "contrast": [{"theme": "light", "fg": "on-surface", "bg": "background", "use": "text", "fgHex": "#1a1714", "bgHex": "#f8f6f3", "ratio": 16.55, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-surface", "bg": "surface", "use": "text", "fgHex": "#1a1714", "bgHex": "#ffffff", "ratio": 17.85, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-surface", "bg": "surface-container", "use": "text", "fgHex": "#1a1714", "bgHex": "#eeeae4", "ratio": 14.89, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-surface", "bg": "surface-container-high", "use": "text", "fgHex": "#1a1714", "bgHex": "#ffffff", "ratio": 17.85, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-surface-variant", "bg": "background", "use": "text", "fgHex": "#544d44", "bgHex": "#f8f6f3", "ratio": 7.72, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-surface-variant", "bg": "surface", "use": "text", "fgHex": "#544d44", "bgHex": "#ffffff", "ratio": 8.33, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-surface-variant", "bg": "surface-container", "use": "text", "fgHex": "#544d44", "bgHex": "#eeeae4", "ratio": 6.95, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-surface-variant", "bg": "surface-container-high", "use": "text", "fgHex": "#544d44", "bgHex": "#ffffff", "ratio": 8.33, "required": 4.5, "pass": true}, {"theme": "light", "fg": "primary", "bg": "background", "use": "text", "fgHex": "#1a1714", "bgHex": "#f8f6f3", "ratio": 16.55, "required": 4.5, "pass": true}, {"theme": "light", "fg": "primary", "bg": "surface", "use": "text", "fgHex": "#1a1714", "bgHex": "#ffffff", "ratio": 17.85, "required": 4.5, "pass": true}, {"theme": "light", "fg": "primary", "bg": "surface-container", "use": "text", "fgHex": "#1a1714", "bgHex": "#eeeae4", "ratio": 14.89, "required": 4.5, "pass": true}, {"theme": "light", "fg": "error", "bg": "background", "use": "text", "fgHex": "#b3123f", "bgHex": "#f8f6f3", "ratio": 6.33, "required": 4.5, "pass": true}, {"theme": "light", "fg": "error", "bg": "surface", "use": "text", "fgHex": "#b3123f", "bgHex": "#ffffff", "ratio": 6.83, "required": 4.5, "pass": true}, {"theme": "light", "fg": "error", "bg": "surface-container", "use": "text", "fgHex": "#b3123f", "bgHex": "#eeeae4", "ratio": 5.7, "required": 4.5, "pass": true}, {"theme": "light", "fg": "outline", "bg": "background", "use": "ui", "fgHex": "#6f665b", "bgHex": "#f8f6f3", "ratio": 5.22, "required": 3.0, "pass": true}, {"theme": "light", "fg": "outline", "bg": "surface", "use": "ui", "fgHex": "#6f665b", "bgHex": "#ffffff", "ratio": 5.63, "required": 3.0, "pass": true}, {"theme": "light", "fg": "outline", "bg": "surface-container", "use": "ui", "fgHex": "#6f665b", "bgHex": "#eeeae4", "ratio": 4.7, "required": 3.0, "pass": true}, {"theme": "light", "fg": "outline", "bg": "surface-container-high", "use": "ui", "fgHex": "#6f665b", "bgHex": "#ffffff", "ratio": 5.63, "required": 3.0, "pass": true}, {"theme": "light", "fg": "focus-ring", "bg": "background", "use": "ui", "fgHex": "#b83a0b", "bgHex": "#f8f6f3", "ratio": 5.34, "required": 3.0, "pass": true}, {"theme": "light", "fg": "focus-ring", "bg": "surface", "use": "ui", "fgHex": "#b83a0b", "bgHex": "#ffffff", "ratio": 5.76, "required": 3.0, "pass": true}, {"theme": "light", "fg": "focus-ring", "bg": "surface-container", "use": "ui", "fgHex": "#b83a0b", "bgHex": "#eeeae4", "ratio": 4.8, "required": 3.0, "pass": true}, {"theme": "light", "fg": "focus-ring", "bg": "surface-container-high", "use": "ui", "fgHex": "#b83a0b", "bgHex": "#ffffff", "ratio": 5.76, "required": 3.0, "pass": true}, {"theme": "light", "fg": "inverse-primary", "bg": "inverse-surface", "use": "text", "fgHex": "#ff9d75", "bgHex": "#2b2722", "ratio": 7.3, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-background", "bg": "background", "use": "text", "fgHex": "#1a1714", "bgHex": "#f8f6f3", "ratio": 16.55, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-error", "bg": "error", "use": "text", "fgHex": "#ffffff", "bgHex": "#b3123f", "ratio": 6.83, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-error-container", "bg": "error-container", "use": "text", "fgHex": "#4d071b", "bgHex": "#ffe0e6", "ratio": 12.53, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-inverse-surface", "bg": "inverse-surface", "use": "text", "fgHex": "#f8f6f3", "bgHex": "#2b2722", "ratio": 13.75, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-warning-container", "bg": "warning-container", "use": "text", "fgHex": "#3d2a04", "bgHex": "#fdf0d0", "ratio": 12.11, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-success-container", "bg": "success-container", "use": "text", "fgHex": "#10331c", "bgHex": "#d6f5e0", "ratio": 11.9, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-info-container", "bg": "info-container", "use": "text", "fgHex": "#0f2645", "bgHex": "#dcebfb", "ratio": 12.52, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-primary", "bg": "primary", "use": "text", "fgHex": "#f8f6f3", "bgHex": "#1a1714", "ratio": 16.55, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-primary-container", "bg": "primary-container", "use": "text", "fgHex": "#421403", "bgHex": "#ffe3d6", "ratio": 12.91, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-hero", "bg": "hero-fill", "use": "text", "fgHex": "#12100e", "bgHex": "#ff6f38", "ratio": 6.86, "required": 4.5, "pass": true}, {"theme": "light", "fg": "on-hero", "bg": "hero-rest", "use": "text", "fgHex": "#12100e", "bgHex": "#ffc9b1", "ratio": 12.87, "required": 4.5, "pass": true}, {"theme": "light", "fg": "progress", "bg": "progress-track", "use": "ui", "fgHex": "#b83a0b", "bgHex": "#dcd5cc", "ratio": 3.96, "required": 3.0, "pass": true}, {"theme": "light", "fg": "progress", "bg": "surface", "use": "ui", "fgHex": "#b83a0b", "bgHex": "#ffffff", "ratio": 5.76, "required": 3.0, "pass": true}, {"theme": "light", "fg": "progress", "bg": "surface-container", "use": "ui", "fgHex": "#b83a0b", "bgHex": "#eeeae4", "ratio": 4.8, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "on-surface", "bg": "background", "use": "text", "fgHex": "#eeeae4", "bgHex": "#12100e", "ratio": 15.84, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-surface", "bg": "surface", "use": "text", "fgHex": "#eeeae4", "bgHex": "#1a1714", "ratio": 14.89, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-surface", "bg": "surface-container", "use": "text", "fgHex": "#eeeae4", "bgHex": "#221f1b", "ratio": 13.69, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-surface", "bg": "surface-container-high", "use": "text", "fgHex": "#eeeae4", "bgHex": "#2b2722", "ratio": 12.38, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-surface-variant", "bg": "background", "use": "text", "fgHex": "#c4bcb1", "bgHex": "#12100e", "ratio": 10.1, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-surface-variant", "bg": "surface", "use": "text", "fgHex": "#c4bcb1", "bgHex": "#1a1714", "ratio": 9.5, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-surface-variant", "bg": "surface-container", "use": "text", "fgHex": "#c4bcb1", "bgHex": "#221f1b", "ratio": 8.73, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-surface-variant", "bg": "surface-container-high", "use": "text", "fgHex": "#c4bcb1", "bgHex": "#2b2722", "ratio": 7.89, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "primary", "bg": "background", "use": "text", "fgHex": "#eeeae4", "bgHex": "#12100e", "ratio": 15.84, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "primary", "bg": "surface", "use": "text", "fgHex": "#eeeae4", "bgHex": "#1a1714", "ratio": 14.89, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "primary", "bg": "surface-container", "use": "text", "fgHex": "#eeeae4", "bgHex": "#221f1b", "ratio": 13.69, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "error", "bg": "background", "use": "text", "fgHex": "#ff9db0", "bgHex": "#12100e", "ratio": 9.67, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "error", "bg": "surface", "use": "text", "fgHex": "#ff9db0", "bgHex": "#1a1714", "ratio": 9.1, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "error", "bg": "surface-container", "use": "text", "fgHex": "#ff9db0", "bgHex": "#221f1b", "ratio": 8.36, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "outline", "bg": "background", "use": "ui", "fgHex": "#978e82", "bgHex": "#12100e", "ratio": 5.88, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "outline", "bg": "surface", "use": "ui", "fgHex": "#978e82", "bgHex": "#1a1714", "ratio": 5.53, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "outline", "bg": "surface-container", "use": "ui", "fgHex": "#978e82", "bgHex": "#221f1b", "ratio": 5.08, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "outline", "bg": "surface-container-high", "use": "ui", "fgHex": "#978e82", "bgHex": "#2b2722", "ratio": 4.6, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "focus-ring", "bg": "background", "use": "ui", "fgHex": "#ff9d75", "bgHex": "#12100e", "ratio": 9.34, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "focus-ring", "bg": "surface", "use": "ui", "fgHex": "#ff9d75", "bgHex": "#1a1714", "ratio": 8.78, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "focus-ring", "bg": "surface-container", "use": "ui", "fgHex": "#ff9d75", "bgHex": "#221f1b", "ratio": 8.07, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "focus-ring", "bg": "surface-container-high", "use": "ui", "fgHex": "#ff9d75", "bgHex": "#2b2722", "ratio": 7.3, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "inverse-primary", "bg": "inverse-surface", "use": "text", "fgHex": "#b83a0b", "bgHex": "#eeeae4", "ratio": 4.8, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-background", "bg": "background", "use": "text", "fgHex": "#eeeae4", "bgHex": "#12100e", "ratio": 15.84, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-error", "bg": "error", "use": "text", "fgHex": "#4d071b", "bgHex": "#ff9db0", "ratio": 7.86, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-error-container", "bg": "error-container", "use": "text", "fgHex": "#ffe0e6", "bgHex": "#7a0c2b", "ratio": 8.91, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-inverse-surface", "bg": "inverse-surface", "use": "text", "fgHex": "#1a1714", "bgHex": "#eeeae4", "ratio": 14.89, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-warning-container", "bg": "warning-container", "use": "text", "fgHex": "#fdf0d0", "bgHex": "#6b4a07", "ratio": 7.11, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-success-container", "bg": "success-container", "use": "text", "fgHex": "#d6f5e0", "bgHex": "#1d5631", "ratio": 7.41, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-info-container", "bg": "info-container", "use": "text", "fgHex": "#dcebfb", "bgHex": "#1b3f73", "ratio": 8.64, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-primary", "bg": "primary", "use": "text", "fgHex": "#1a1714", "bgHex": "#eeeae4", "ratio": 14.89, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-primary-container", "bg": "primary-container", "use": "text", "fgHex": "#ffe3d6", "bgHex": "#6b2409", "ratio": 9.15, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-hero", "bg": "hero-fill", "use": "text", "fgHex": "#12100e", "bgHex": "#ff6f38", "ratio": 6.86, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "on-hero", "bg": "hero-rest", "use": "text", "fgHex": "#12100e", "bgHex": "#c9673f", "ratio": 4.97, "required": 4.5, "pass": true}, {"theme": "dark", "fg": "progress", "bg": "progress-track", "use": "ui", "fgHex": "#ff6f38", "bgHex": "#413b34", "ratio": 3.99, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "progress", "bg": "surface", "use": "ui", "fgHex": "#ff6f38", "bgHex": "#1a1714", "ratio": 6.44, "required": 3.0, "pass": true}, {"theme": "dark", "fg": "progress", "bg": "surface-container", "use": "ui", "fgHex": "#ff6f38", "bgHex": "#221f1b", "ratio": 5.92, "required": 3.0, "pass": true}]}</script>
+<style>/* Viewer chrome. Deliberately neutral and separate from the app's tokens so it never competes with the design. */
+:root {
+  --v-bg: #f4f4f5; --v-panel: #ffffff; --v-text: #18181b; --v-muted: #52525b; --v-line: #d4d4d8;
+  --v-accent: #1d4ed8; --v-on-accent: #ffffff; --v-pass: #166534; --v-pass-bg: #dcfce7; --v-fail: #991b1b; --v-fail-bg: #fee2e2;
+  --v-font: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --v-mono: ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --v-bg: #0f0f11; --v-panel: #18181b; --v-text: #f4f4f5; --v-muted: #a1a1aa; --v-line: #3f3f46; --v-accent: #93c5fd; --v-on-accent: #0b1220; --v-pass: #86efac; --v-pass-bg: #14532d; --v-fail: #fca5a5; --v-fail-bg: #7f1d1d; }
+}
+:root[data-theme="dark"] { --v-bg: #0f0f11; --v-panel: #18181b; --v-text: #f4f4f5; --v-muted: #a1a1aa; --v-line: #3f3f46; --v-accent: #93c5fd; --v-on-accent: #0b1220; --v-pass: #86efac; --v-pass-bg: #14532d; --v-fail: #fca5a5; --v-fail-bg: #7f1d1d; }
+
+[hidden] { display: none !important; }
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--v-bg); color: var(--v-text); font: 14px/1.5 var(--v-font); }
+
+.v-app { display: grid; grid-template-columns: 248px minmax(0, 1fr); min-height: 100vh; }
+.v-nav { position: sticky; top: 0; height: 100vh; overflow: auto; border-right: 1px solid var(--v-line); background: var(--v-panel); padding: 20px 12px; }
+.v-nav h1 { font-size: 15px; margin: 0 8px 16px; }
+.v-nav .v-group { font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--v-muted); margin: 16px 8px 4px; }
+.v-nav a { display: block; padding: 6px 8px; border-radius: 6px; color: var(--v-text); text-decoration: none; }
+.v-nav a:hover { background: var(--v-bg); }
+.v-nav a[aria-current="page"] { background: var(--v-accent); color: var(--v-on-accent); }
+.v-main { min-width: 0; padding: 0 32px 64px; }
+.v-toolbar { position: sticky; top: 0; z-index: 50; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: flex-end; padding: 12px 0; background: var(--v-bg); border-bottom: 1px solid var(--v-line); margin-bottom: 24px; }
+.v-toolbar .v-title { margin-right: auto; font-weight: 600; }
+.v-seg { display: inline-flex; border: 1px solid var(--v-line); border-radius: 8px; overflow: hidden; background: var(--v-panel); }
+.v-seg button { font: inherit; border: 0; background: none; color: var(--v-text); padding: 6px 12px; min-height: 32px; cursor: pointer; }
+.v-seg button[aria-pressed="true"] { background: var(--v-accent); color: var(--v-on-accent); }
+.v-seg button:focus-visible, .v-nav a:focus-visible { outline: 2px solid var(--v-accent); outline-offset: 2px; }
+
+.v-page > h1 { font-size: 28px; margin: 8px 0 4px; }
+.v-page > .v-lead { color: var(--v-muted); max-width: 70ch; margin: 0 0 32px; }
+.v-section { margin: 40px 0; }
+.v-section > h2 { font-size: 20px; margin: 0 0 4px; }
+.v-section > p { color: var(--v-muted); max-width: 72ch; margin: 0 0 16px; }
+.v-card { background: var(--v-panel); border: 1px solid var(--v-line); border-radius: 12px; padding: 20px; }
+.v-grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+.v-label { font-size: 12px; color: var(--v-muted); font-family: var(--v-mono); }
+.v-specimen { display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start; padding: 20px; border-radius: 12px; border: 1px solid var(--v-line); background: var(--color-background); color: var(--color-on-background); }
+.v-specimen > figure { margin: 0; display: grid; gap: 8px; justify-items: start; }
+.v-specimen figcaption { font: 12px/1.4 var(--v-mono); color: var(--color-on-surface-variant); }
+.v-note { font-size: 13px; color: var(--v-muted); border-left: 3px solid var(--v-line); padding: 4px 12px; margin: 8px 0; max-width: 80ch; }
+
+/* Screens and device frames */
+.v-screen { margin: 48px 0; }
+.v-screen > h2 { font-size: 20px; margin: 0; }
+.v-screen > .v-purpose { color: var(--v-muted); margin: 2px 0 12px; max-width: 72ch; }
+.v-stage { overflow-x: auto; padding-bottom: 8px; }
+.v-frame { position: relative; container-type: inline-size; overflow: auto; border: 1px solid var(--v-line); border-radius: 20px; background: var(--color-background); color: var(--color-on-background); width: 390px; height: 844px; flex: none; }
+.v-frame[data-viewport="phone-landscape"] { width: 844px; height: 390px; }
+.v-frame[data-viewport="tablet"] { width: 820px; height: 1180px; border-radius: 16px; }
+.v-frame[data-viewport="desktop"] { width: 1280px; height: 800px; border-radius: 10px; }
+.v-frame[data-viewport="auto"] { width: 100%; height: auto; }
+.v-frame > .v-state { min-height: 100%; }
+.v-states { display: flex; flex-wrap: wrap; gap: 32px 24px; align-items: flex-start; }
+.v-cell { margin: 0; display: grid; grid-template-columns: min-content; gap: 8px; border-radius: 24px; scroll-margin: 80px; }
+.v-cell:has(> .v-frame[data-viewport="auto"]) { grid-template-columns: minmax(0, 1fr); width: 100%; }
+.v-cell.is-target > .v-frame { outline: 3px solid var(--v-accent); outline-offset: 4px; }
+.v-cell > figcaption { font-size: 12px; line-height: 1.45; color: var(--v-muted); overflow-wrap: anywhere; }
+.v-cell > figcaption strong { font-size: 13px; color: var(--v-text); }
+.v-pair { display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start; }
+
+/* Foundation renderers */
+.v-ramp { display: grid; grid-template-columns: 120px repeat(auto-fit, minmax(56px, 1fr)); gap: 4px; align-items: stretch; margin-bottom: 6px; }
+.v-ramp > span:first-child { font-family: var(--v-mono); font-size: 12px; align-self: center; }
+.v-sw { border-radius: 6px; min-height: 48px; padding: 4px; font: 10px/1.2 var(--v-mono); display: flex; flex-direction: column; justify-content: flex-end; }
+.v-roles { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+.v-role { border: 1px solid var(--v-line); border-radius: 10px; overflow: hidden; background: var(--v-panel); }
+.v-role > div:first-child { height: 56px; display: flex; align-items: center; padding: 0 12px; font-weight: 600; }
+.v-role > div:last-child { padding: 8px 12px; font: 12px/1.5 var(--v-mono); }
+.v-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.v-table th, .v-table td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--v-line); vertical-align: middle; }
+.v-table th { color: var(--v-muted); font-weight: 500; }
+.v-badge { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 12px; font-weight: 600; }
+.v-badge.pass { background: var(--v-pass-bg); color: var(--v-pass); }
+.v-badge.fail { background: var(--v-fail-bg); color: var(--v-fail); }
+.v-sample { display: inline-block; padding: 4px 10px; border-radius: 6px; font-weight: 600; }
+.v-type-row { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--v-line); align-items: baseline; }
+.v-type-row .v-label { line-height: 1.4; }
+.v-type-row > div:last-child { overflow-wrap: anywhere; color: var(--color-on-surface); }
+.v-bar { height: 16px; background: var(--v-accent); border-radius: 3px; }
+.v-box { width: 88px; height: 64px; background: var(--color-primary-container); border: 1px solid var(--color-outline); }
+.v-elev { width: 140px; height: 88px; border-radius: 12px; background: var(--color-surface-container-high); display: grid; place-items: center; color: var(--color-on-surface); }
+.v-icons { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 8px; color: var(--color-on-surface); }
+.v-icons > div { display: grid; justify-items: center; gap: 6px; padding: 12px 4px; border-radius: 8px; background: var(--color-surface); font: 11px var(--v-mono); color: var(--color-on-surface-variant); }
+
+/* Icons from either supported set */
+svg.lucide { width: 1.25em; height: 1.25em; stroke-width: var(--icon-stroke, 2); flex: none; vertical-align: middle; }
+[class^="material-symbols-"] { font-size: 1.25em; line-height: 1; vertical-align: middle; flex: none; }
+
+/* Options mode */
+.v-options { max-width: 1440px; margin: 0 auto; padding: 0 32px 64px; }
+.v-option { padding: 32px 0; border-bottom: 1px solid var(--v-line); }
+.v-option > header h2 { font-size: 26px; margin: 0; }
+.v-option > header p { color: var(--v-muted); max-width: 75ch; margin: 4px 0 0; }
+
+@media (max-width: 760px) {
+  .v-app { grid-template-columns: 1fr; }
+  .v-nav { position: static; height: auto; border-right: 0; border-bottom: 1px solid var(--v-line); }
+  .v-main, .v-options { padding: 0 16px 48px; }
+  .v-type-row { grid-template-columns: 1fr; gap: 4px; }
+}
+</style>
+<style>/* Starter component library. Token-driven only: no literal colors, sizes come from --space/--size/--radius.
+   Copy into src/ and restyle to the chosen option's character; keep class names so screens stay consistent.
+   Showcase states with .is-hover / .is-focus / .is-pressed / .is-loading / .is-error next to the real pseudo-classes. */
+
+.app { font: var(--type-body); letter-spacing: var(--type-body-tracking); background: var(--color-background); color: var(--color-on-background); min-height: 100%; display: flex; flex-direction: column; }
+.app :focus-visible, .is-focus { outline: 2px solid var(--color-focus-ring); outline-offset: 2px; }
+.app *, .app *::before, .app *::after { box-sizing: border-box; }
+.num { font-variant-numeric: tabular-nums; }
+.truncate { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.muted { color: var(--color-on-surface-variant); }
+.stack { display: flex; flex-direction: column; gap: var(--space-3); }
+.row { display: flex; align-items: center; gap: var(--space-2); min-width: 0; }
+.content { padding: var(--space-4); flex: 1; }
+
+/* Buttons */
+.btn { --btn-bg: var(--color-primary); --btn-fg: var(--color-on-primary); display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2);
+  min-height: var(--size-control); min-width: var(--size-touch); padding: 0 var(--space-5); border: 0; border-radius: var(--radius-full);
+  background: var(--btn-bg); color: var(--btn-fg); font: var(--type-label); letter-spacing: var(--type-label-tracking); cursor: pointer; text-decoration: none; position: relative; }
+.btn:hover, .btn.is-hover { background: color-mix(in srgb, var(--btn-fg) 8%, var(--btn-bg)); }
+.btn:active, .btn.is-pressed { background: color-mix(in srgb, var(--btn-fg) 14%, var(--btn-bg)); }
+.btn.secondary { --btn-bg: var(--color-primary-container); --btn-fg: var(--color-on-primary-container); }
+.btn.outline { --btn-bg: transparent; --btn-fg: var(--color-primary); box-shadow: inset 0 0 0 1px var(--color-outline); }
+.btn.text { --btn-bg: transparent; --btn-fg: var(--color-primary); padding: 0 var(--space-3); }
+.btn.outline:hover, .btn.text:hover, .btn.outline.is-hover, .btn.text.is-hover { background: color-mix(in srgb, var(--color-primary) 8%, transparent); }
+.btn.danger { --btn-bg: var(--color-error); --btn-fg: var(--color-on-error); }
+.btn.danger-text { --btn-bg: transparent; --btn-fg: var(--color-error); }
+.btn[disabled], .btn.is-disabled { background: color-mix(in srgb, var(--color-on-surface) 12%, transparent); color: color-mix(in srgb, var(--color-on-surface) 38%, transparent); box-shadow: none; cursor: not-allowed; }
+.btn.is-loading { color: transparent; pointer-events: none; }
+.btn.is-loading::after { content: ""; position: absolute; width: 18px; height: 18px; border-radius: 50%; border: 2px solid var(--btn-fg); border-right-color: transparent; animation: spin .8s linear infinite; }
+.btn.block { width: 100%; }
+.icon-btn { display: inline-grid; place-items: center; width: var(--size-touch); height: var(--size-touch); border: 0; border-radius: var(--radius-full); background: transparent; color: var(--color-on-surface-variant); cursor: pointer; }
+.icon-btn:hover, .icon-btn.is-hover { background: color-mix(in srgb, var(--color-on-surface) 8%, transparent); }
+.fab { position: absolute; right: var(--space-4); bottom: var(--space-4); height: 56px; min-width: 56px; padding: 0 var(--space-4); border: 0; border-radius: var(--radius-lg); background: var(--color-primary-container); color: var(--color-on-primary-container); box-shadow: var(--elevation-3); display: inline-flex; align-items: center; gap: var(--space-2); font: var(--type-label); cursor: pointer; }
+
+/* Text fields */
+.field { display: grid; gap: var(--space-1); min-width: 0; }
+.field > label { font: var(--type-label); color: var(--color-on-surface); }
+.field .control { display: flex; align-items: center; gap: var(--space-2); min-height: var(--size-control); padding: 0 var(--space-3); border-radius: var(--radius-md);
+  background: var(--color-surface); box-shadow: inset 0 0 0 1px var(--color-outline); color: var(--color-on-surface); }
+.field .control:focus-within, .field.is-focus .control { box-shadow: inset 0 0 0 2px var(--color-primary); }
+.field input, .field textarea, .field select { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; color: inherit; font: var(--type-body); padding: var(--space-3) 0; }
+.field input::placeholder, .field textarea::placeholder { color: var(--color-on-surface-variant); }
+.field .help { font: var(--type-caption); color: var(--color-on-surface-variant); display: flex; gap: var(--space-1); align-items: flex-start; }
+.field .help .count { margin-left: auto; font-variant-numeric: tabular-nums; }
+.field.is-error .control { box-shadow: inset 0 0 0 2px var(--color-error); }
+.field.is-error .help { color: var(--color-error); }
+.field.is-disabled .control { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--color-on-surface) 12%, transparent); color: color-mix(in srgb, var(--color-on-surface) 38%, transparent); }
+.field.is-disabled > label { color: color-mix(in srgb, var(--color-on-surface) 38%, transparent); }
+
+/* Selection controls: real inputs, so they keep native semantics */
+.check { display: inline-flex; align-items: center; gap: var(--space-3); min-height: var(--size-touch); cursor: pointer; }
+.check input { width: 20px; height: 20px; margin: 0; accent-color: var(--color-primary); }
+.switch { position: relative; display: inline-flex; align-items: center; gap: var(--space-3); min-height: var(--size-touch); cursor: pointer; }
+.switch input { appearance: none; width: 52px; height: 32px; margin: 0; border-radius: var(--radius-full); background: var(--color-surface-container-high); box-shadow: inset 0 0 0 2px var(--color-outline); cursor: pointer; position: relative; }
+.switch input::after { content: ""; position: absolute; top: 8px; left: 8px; width: 16px; height: 16px; border-radius: 50%; background: var(--color-outline); transition: transform .15s; }
+.switch input:checked { background: var(--color-primary); box-shadow: none; }
+.switch input:checked::after { transform: translateX(20px); width: 24px; height: 24px; top: 4px; left: 4px; background: var(--color-on-primary); }
+.chip { display: inline-flex; align-items: center; gap: var(--space-1); min-height: 32px; padding: 0 var(--space-3); border-radius: var(--radius-sm); border: 0; box-shadow: inset 0 0 0 1px var(--color-outline); background: transparent; color: var(--color-on-surface-variant); font: var(--type-label); cursor: pointer; }
+.chip[aria-pressed="true"], .chip.is-selected { background: var(--color-primary-container); color: var(--color-on-primary-container); box-shadow: none; }
+.segmented { display: inline-flex; border-radius: var(--radius-full); box-shadow: inset 0 0 0 1px var(--color-outline); overflow: hidden; }
+.segmented button { min-height: 40px; padding: 0 var(--space-4); border: 0; background: transparent; color: var(--color-on-surface); font: var(--type-label); cursor: pointer; }
+.segmented button[aria-pressed="true"] { background: var(--color-primary-container); color: var(--color-on-primary-container); }
+
+/* Surfaces and lists */
+.card { background: var(--color-surface-container); color: var(--color-on-surface); border-radius: var(--radius-lg); padding: var(--space-4); min-width: 0; }
+.card.elevated { background: var(--color-surface); box-shadow: var(--elevation-1); }
+.list { list-style: none; margin: 0; padding: 0; }
+.list-item { display: flex; align-items: center; gap: var(--space-3); min-height: 56px; padding: var(--space-2) var(--space-4); color: var(--color-on-surface); text-decoration: none; }
+.list-item + .list-item { border-top: 1px solid var(--color-outline-variant); }
+.list-item .text { flex: 1; min-width: 0; }
+.list-item .text > :first-child { font: var(--type-body); }
+.list-item .text > :nth-child(2) { font: var(--type-body-sm); color: var(--color-on-surface-variant); }
+.list-item:hover, .list-item.is-hover { background: color-mix(in srgb, var(--color-on-surface) 6%, transparent); }
+.list-header { position: sticky; top: 0; z-index: 1; padding: var(--space-2) var(--space-4); font: var(--type-label); color: var(--color-on-surface-variant); background: var(--color-background); }
+.avatar { flex: none; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; overflow: hidden; background: var(--color-primary-container); color: var(--color-on-primary-container); font: var(--type-label); }
+.avatar img { width: 100%; height: 100%; object-fit: cover; }
+.badge { display: inline-grid; place-items: center; min-width: 20px; height: 20px; padding: 0 6px; border-radius: var(--radius-full); background: var(--color-error); color: var(--color-on-error); font: var(--type-caption); font-variant-numeric: tabular-nums; }
+.tag { display: inline-flex; align-items: center; gap: var(--space-1); padding: 2px var(--space-2); border-radius: var(--radius-sm); font: var(--type-caption); background: var(--color-surface-container-high); color: var(--color-on-surface); }
+.divider { border: 0; border-top: 1px solid var(--color-outline-variant); margin: 0; }
+
+/* App chrome */
+.topbar { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: var(--space-2); min-height: 64px; padding: 0 var(--space-2); background: var(--color-surface); color: var(--color-on-surface); }
+.topbar .title { flex: 1; min-width: 0; padding-left: var(--space-2); font: var(--type-title); letter-spacing: var(--type-title-tracking); }
+.bottom-nav { position: sticky; bottom: 0; z-index: 5; display: flex; background: var(--color-surface-container); margin-top: auto; }
+.bottom-nav a { flex: 1; display: grid; justify-items: center; gap: 2px; padding: var(--space-2) 0 var(--space-3); min-height: 64px; color: var(--color-on-surface-variant); text-decoration: none; font: var(--type-caption); }
+.bottom-nav a[aria-current="page"] { color: var(--color-on-surface); }
+.bottom-nav a[aria-current="page"] .ind { background: var(--color-primary-container); color: var(--color-on-primary-container); }
+.bottom-nav .ind { display: grid; place-items: center; width: 56px; height: 32px; border-radius: var(--radius-full); }
+.sidebar { width: 260px; flex: none; padding: var(--space-3); background: var(--color-surface-container); display: flex; flex-direction: column; gap: 2px; }
+.sidebar a { display: flex; align-items: center; gap: var(--space-3); min-height: 44px; padding: 0 var(--space-3); border-radius: var(--radius-full); color: var(--color-on-surface-variant); text-decoration: none; font: var(--type-label); }
+.sidebar a[aria-current="page"] { background: var(--color-primary-container); color: var(--color-on-primary-container); }
+
+/* Feedback: the error framework tiers (see references/error-framework.md) */
+.callout { display: flex; gap: var(--space-3); align-items: flex-start; padding: var(--space-3) var(--space-4); border-radius: var(--radius-md); font: var(--type-body-sm); }
+.callout .body { flex: 1; min-width: 0; }
+.callout .body > strong { display: block; font: var(--type-label); }
+.callout.info { background: var(--color-info-container); color: var(--color-on-info-container); }
+.callout.warning { background: var(--color-warning-container); color: var(--color-on-warning-container); }
+.callout.error { background: var(--color-error-container); color: var(--color-on-error-container); }
+.callout.success { background: var(--color-success-container); color: var(--color-on-success-container); }
+.callout .btn.text { --btn-fg: currentColor; min-height: 36px; }
+.snackbar-host { position: absolute; left: var(--space-4); right: var(--space-4); bottom: var(--space-4); z-index: 30; display: flex; justify-content: center; pointer-events: none; }
+.snackbar { pointer-events: auto; display: flex; align-items: center; gap: var(--space-3); width: min(100%, 560px); min-height: 48px; padding: var(--space-2) var(--space-2) var(--space-2) var(--space-4); border-radius: var(--radius-sm);
+  background: var(--color-inverse-surface); color: var(--color-on-inverse-surface); box-shadow: var(--elevation-3); font: var(--type-body-sm); }
+.snackbar .msg { flex: 1; min-width: 0; }
+.snackbar .btn.text { --btn-fg: var(--color-inverse-primary); min-height: 40px; }
+.overlay { position: absolute; inset: 0; z-index: 40; display: grid; place-items: center; padding: var(--space-6); background: color-mix(in srgb, var(--color-scrim) 40%, transparent); }
+.dialog { width: min(100%, 400px); max-height: 100%; overflow: auto; padding: var(--space-6); border-radius: var(--radius-xl, var(--radius-lg)); background: var(--color-surface-container-high); color: var(--color-on-surface); box-shadow: var(--elevation-3); display: grid; gap: var(--space-4); }
+.dialog h2 { margin: 0; font: var(--type-headline); letter-spacing: var(--type-headline-tracking); }
+.dialog p { margin: 0; color: var(--color-on-surface-variant); }
+.dialog .actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: var(--space-2); }
+.sheet-overlay { align-items: end; padding: 0; }
+.sheet { width: 100%; max-height: 90%; overflow: auto; padding: var(--space-3) var(--space-4) var(--space-6); border-radius: var(--radius-xl, var(--radius-lg)) var(--radius-xl, var(--radius-lg)) 0 0; background: var(--color-surface-container-high); color: var(--color-on-surface); }
+.sheet::before { content: ""; display: block; width: 32px; height: 4px; margin: 0 auto var(--space-4); border-radius: 2px; background: var(--color-outline); }
+.form-summary { scroll-margin-top: 80px; }
+.form-summary ul { margin: var(--space-1) 0 0; padding-left: var(--space-5); }
+.form-summary a { color: inherit; }
+
+/* Loading */
+.progress { height: 4px; background: var(--color-surface-container-high); overflow: hidden; }
+.progress::after { content: ""; display: block; height: 100%; width: 40%; background: var(--color-primary); animation: indeterminate 1.4s ease-in-out infinite; }
+.spinner { width: 32px; height: 32px; border-radius: 50%; border: 3px solid var(--color-primary); border-right-color: transparent; animation: spin .8s linear infinite; }
+.skeleton { border-radius: var(--radius-sm); background: var(--color-surface-container-high); position: relative; overflow: hidden; }
+.skeleton::after { content: ""; position: absolute; inset: 0; transform: translateX(-100%); background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--color-surface) 60%, transparent), transparent); animation: shimmer 1.4s infinite; }
+.skeleton.line { height: 12px; }
+.skeleton.circle { border-radius: 50%; }
+
+/* Whole-area states */
+.empty, .screen-error { flex: 1; display: grid; place-content: center; justify-items: center; gap: var(--space-3); padding: var(--space-8) var(--space-6); text-align: center; }
+.empty h2, .screen-error h2 { margin: 0; font: var(--type-title); letter-spacing: var(--type-title-tracking); color: var(--color-on-surface); }
+.empty p, .screen-error p { margin: 0; max-width: 36ch; color: var(--color-on-surface-variant); }
+.empty .art, .screen-error .art { width: 160px; height: 120px; color: var(--color-primary); }
+
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes indeterminate { from { transform: translateX(-100%); } to { transform: translateX(250%); } }
+@keyframes shimmer { to { transform: translateX(100%); } }
+@media (prefers-reduced-motion: reduce) { .app *, .app *::before, .app *::after { animation-duration: 0s !important; animation-iteration-count: 1 !important; transition: none !important; } }
+</style>
+<style>/* 공통 구조 */
+.home { position: relative; }
+.home .topbar { background: transparent; }
+.home .topbar .title { text-align: center; padding: 0; }
+.topbar-gap { width: var(--size-touch); }
+.home-main { display: flex; flex-direction: column; flex: 1; padding: 0 var(--space-4) var(--space-4); gap: var(--space-4); }
+.hero { position: relative; min-width: 0; }
+.hero-fill { display: none; }
+.hero-day { margin: 0; font: var(--type-body-sm); color: var(--color-on-surface-variant); }
+.hero-row, .goal { display: flex; align-items: center; justify-content: space-between; gap: var(--space-2); }
+.steps { display: flex; align-items: center; min-width: 0; }
+.steps .n { font: var(--type-display); letter-spacing: var(--type-display-tracking); font-variant-numeric: tabular-nums; }
+.goal { font: var(--type-body); }
+.goal > span:first-child { color: var(--color-on-surface-variant); }
+.goal strong { font: var(--type-title-sm); }
+.report { display: inline-flex; align-items: center; min-height: var(--size-touch); margin-left: auto; font: var(--type-label); color: var(--color-primary); text-decoration: none; }
+.pause { display: grid; place-items: center; flex: none; width: 56px; height: 56px; border: 0; border-radius: var(--radius-full); background: var(--color-primary); color: var(--color-on-primary); font-size: 22px; cursor: pointer; }
+.bar { height: 16px; border-radius: var(--radius-full); background: var(--color-progress-track); }
+.bar > b { display: block; width: var(--p); height: 100%; border-radius: inherit; background: var(--color-progress); }
+.bar > b > * { display: none; }
+.bar.mini { height: 8px; margin-top: var(--space-2); }
+.metrics { display: grid; grid-template-columns: repeat(3, 1fr); }
+.metrics > div { display: grid; grid-template-columns: auto 1fr; align-items: baseline; column-gap: var(--space-1); }
+.metrics [class^="material-symbols-"] { grid-column: 1 / -1; font-size: 22px; color: var(--color-progress); margin-bottom: var(--space-1); }
+.metrics .v { font: var(--type-metric); letter-spacing: var(--type-metric-tracking); font-variant-numeric: tabular-nums; }
+.metrics .k { font: var(--type-body-sm); color: var(--color-on-surface-variant); }
+.week h2 { margin: 0 0 var(--space-3); font: var(--type-title-sm); }
+.week h2 b { font: var(--type-title); font-family: var(--font-display); }
+.week ol { display: flex; justify-content: space-between; list-style: none; margin: 0; padding: 0; }
+.week li { display: grid; justify-items: center; gap: 6px; font: var(--type-caption); color: var(--color-on-surface-variant); }
+.week .today { color: var(--color-on-surface); font-weight: 700; }
+.ring { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: conic-gradient(var(--color-progress) var(--d), var(--color-progress-track) 0); position: relative; font-size: 16px; }
+.ring::before { content: ""; position: absolute; inset: 5px; border-radius: 50%; background: var(--ring-bg, var(--color-background)); }
+.full .ring::before { display: none; }
+.full .ring { color: var(--ring-check, var(--color-surface)); }
+.insight { display: flex; align-items: center; gap: var(--space-3); margin-top: auto; padding: var(--space-3) var(--space-1) var(--space-3) var(--space-4); border-radius: var(--radius-lg); background: var(--color-surface-container); }
+.insight p { flex: 1; margin: 0; font: var(--type-body-sm); word-break: keep-all; }
+.insight .ai { color: var(--color-primary); font-size: 22px; display: grid; }
+.parts figure { align-content: start; gap: var(--space-3); }
+.parts { flex-direction: row; }
+.parts .w { width: 320px; justify-items: stretch; }
+.wrap { flex-wrap: wrap; }
+.box { border-radius: var(--radius-md); background: var(--color-surface); overflow: hidden; }
+.parts .segmented { justify-self: start; }
+.day .day-v { margin-left: auto; font: var(--type-metric); letter-spacing: var(--type-metric-tracking); }
+.day small { font: var(--type-body-sm); margin-left: 3px; letter-spacing: 0; color: var(--color-on-surface-variant); }
+.wheel { display: grid; justify-items: center; font: var(--type-metric); color: var(--color-on-surface-variant); }
+.wheel span { width: 100%; text-align: center; padding: var(--space-2); }
+.wheel .on { color: var(--color-on-primary-container); background: var(--color-primary-container); border-radius: var(--radius-md); }
+
+/* A 아침 공원: 카드 없이 여백으로 나누고, 걷는 사람이 진행률 끝을 따라간다 */
+.opt-a .home-main { padding: var(--space-3) var(--space-6) var(--space-6); gap: var(--space-8); }
+.opt-a .steps .n { color: var(--color-primary); }
+.opt-a .hero .bar { height: 32px; margin-top: var(--space-3); }
+.opt-a .hero .bar > b { display: flex; justify-content: flex-end; align-items: center; }
+.opt-a .hero .bar > b > * { display: grid; place-items: center; width: 44px; height: 44px; flex: none; margin-right: -8px; border-radius: 50%; background: var(--color-primary-container); color: var(--color-on-primary-container); box-shadow: 0 0 0 4px var(--color-background); font-size: 24px; }
+
+/* B 레이스 빕: 코발트 필드 위에 번호표 한 장. 숫자와 막대가 같은 각도로 기운다 */
+.opt-b .home::before { content: ""; position: absolute; inset: 0 0 auto; height: 408px; background: var(--color-field); }
+.opt-b .home > * { position: relative; }
+.opt-b .home .topbar, .opt-b .home .topbar .icon-btn { color: var(--color-on-field); }
+.opt-b .hero { margin-bottom: calc(-1 * var(--space-4)); padding: var(--space-5) var(--space-5) var(--space-5); background: var(--color-surface); border-radius: var(--radius-lg) var(--radius-lg) 0 0; }
+.opt-b .hero::before, .opt-b .hero::after { content: ""; position: absolute; top: 12px; width: 10px; height: 10px; border-radius: 50%; background: var(--color-field); }
+.opt-b .hero::before { left: 12px; } .opt-b .hero::after { right: 12px; }
+.opt-b .hero-day { text-align: center; font-weight: 600; }
+.opt-b .steps .n { font-style: italic; padding-right: 6px; }
+.opt-b .hero-row { margin-top: var(--space-3); }
+.opt-b .pause { border-radius: var(--radius-md); }
+.opt-b .metrics { padding: var(--space-4) var(--space-5); background: var(--color-surface); border-radius: 0 0 var(--radius-lg) var(--radius-lg); border-top: 2px dashed var(--color-outline-variant); box-shadow: var(--elevation-2); }
+.opt-b .bar { border-radius: 0; background: var(--color-progress-track); height: 20px; -webkit-mask-image: repeating-linear-gradient(102deg, black 0 11px, transparent 11px 15px); mask-image: repeating-linear-gradient(102deg, black 0 11px, transparent 11px 15px); }
+.opt-b .bar.mini { height: 10px; }
+.opt-b .metrics .v, .opt-b .day-v, .opt-b .week h2 b { font-style: italic; }
+.opt-b .week h2 b { font: var(--type-metric); font-style: italic; }
+.opt-b .week { margin-top: var(--space-4); }
+.opt-b .insight { background: var(--color-primary-container); color: var(--color-on-primary-container); }
+.opt-b .insight .ai, .opt-b .insight .icon-btn { color: var(--color-on-primary-container); }
+.opt-b .btn, .opt-b .segmented { border-radius: var(--radius-md); }
+
+/* C 육상 트랙: 블록 전체가 진행률이다. 경계에 결승선 같은 선을 세운다 */
+.opt-c .hero { overflow: hidden; padding: var(--space-5) var(--space-4) var(--space-4) var(--space-5); border-radius: var(--radius-lg); background: var(--color-hero-rest); color: var(--color-on-hero); min-height: 296px; display: flex; flex-direction: column; }
+.opt-c .hero > * { position: relative; }
+.opt-c .hero > .hero-fill { display: block; position: absolute; inset: 0 auto 0 0; width: var(--p); background: var(--color-hero-fill); border-right: 3px solid var(--color-on-hero); }
+.opt-c .hero-day, .opt-c .goal > span:first-child, .opt-c .report, .opt-c .hero .icon-btn { color: var(--color-on-hero); }
+.opt-c .hero-day { font-weight: 600; }
+.opt-c .hero-row { margin-top: auto; }
+.opt-c .steps .n { font-stretch: 118%; }
+.opt-c .metrics .v, .opt-c .day-v { font-stretch: 112%; }
+.opt-c .pause { background: var(--color-on-hero); color: var(--color-hero-fill); }
+.opt-c .hero .bar { display: none; }
+.opt-c .metrics { padding: var(--space-1) 0 var(--space-4); border-bottom: 1px solid var(--color-outline-variant); }
+.opt-c .metrics > div + div { border-left: 1px solid var(--color-outline-variant); padding-left: var(--space-4); }
+.opt-c .insight { background: transparent; padding: var(--space-3) 0 0; border-radius: 0; border-top: 1px solid var(--color-outline-variant); }
+.opt-c .insight .ai { color: var(--color-progress); }
+.opt-c .home .topbar .title { font-weight: 800; }
+
+/* 자체 검토 후 수정 */
+.pause [class^="material-symbols-"] { font-variation-settings: "FILL" 1; font-size: 28px; }
+.parts .field.is-focus { outline: none; }
+.insight { margin-top: 0; }
+.ring { width: 40px; height: 40px; font-size: 18px; }
+.opt-a .home-main { gap: var(--space-10); padding-top: var(--space-6); }
+.opt-a .hero .bar { margin-top: var(--space-4); }
+/* B: 숫자가 한 줄을 다 쓰고, 일시정지는 지표 줄의 네 번째 칸에 앉는다 */
+.opt-b .home::before { height: 452px; }
+.opt-b .home-main { gap: var(--space-5); }
+.opt-b .hero { margin-bottom: calc(-1 * var(--space-5)); padding-top: var(--space-6); padding-bottom: var(--space-6); z-index: 1; }
+.opt-b .hero-row { margin: var(--space-6) 0 var(--space-3); justify-content: center; }
+.opt-b .steps .edit { margin-right: -12px; }
+.opt-b .pause { position: absolute; right: var(--space-5); bottom: -82px; }
+.opt-b .metrics { padding: var(--space-5) 88px var(--space-5) var(--space-5); }
+.opt-b .week { margin-top: var(--space-5); }
+.opt-b .insight { margin-top: var(--space-2); }
+/* C: 경계선은 글자가 없는 위쪽 빈 구간에만 세워 어떤 진행률에서도 숫자를 가리지 않는다 */
+.opt-c .hero { min-height: 372px; }
+.opt-c .hero > .hero-fill { border-right: 0; }
+.opt-c .hero-fill::after { content: ""; position: absolute; right: 0; top: 56px; height: 168px; width: 3px; background: var(--color-on-hero); }
+.opt-c .home-main { gap: var(--space-5); }
+.opt-c .insight { margin-top: var(--space-1); padding-top: var(--space-4); }
+.opt-b .metrics { grid-template-columns: repeat(3, auto); justify-content: space-between; padding-right: 96px; }
+/* C: 다섯 자리 숫자도 들어가도록 일시정지를 블록 오른쪽 위로 올린다 */
+.opt-c .hero > .hero-row { position: static; }
+.opt-c .hero .steps { position: relative; }
+.opt-c .hero .pause { position: absolute; top: var(--space-4); right: var(--space-4); z-index: 1; }
+.opt-c .hero-fill::after { top: 88px; height: 144px; }
+</style>
+<script>window.DESIGN = { app: "Smart Step · 방향 라운드 1", mode: "options", themes: ["light", "dark"] };</script>
+<div class="v-options">
+<section class="v-option opt-a" data-tokens="opt-a" id="opt-a">
+<header><h2>A · 아침 공원</h2><p>매일 여러 번 흘끗 보는 앱이라 여백을 넓게 두고, 채도 높은 초록으로 활기를 줬어요. 걷는 사람이 진행률 막대 끝을 따라가요. 가장 안전한 선택이에요.</p><p class="v-label">분위기: 산뜻함, 여유, 다정함 · 글꼴: Lexend / Noto Sans KR</p></header>
+<div class="v-section"><h2>대표 화면: 홈</h2><div class="v-pair"><div class="v-frame" data-viewport="phone" data-theme-panel="light"><div class="app home" style="--p:78.5%">
+  <header class="topbar"><button class="icon-btn" aria-label="메뉴 열기"><i data-icon="menu"></i></button><div class="title">Smart Step</div><span class="topbar-gap"></span></header>
+  <div class="home-main">
+    <section class="hero" aria-label="오늘 걸음 수"><div class="hero-fill"></div>
+      <p class="hero-day">오늘, 12월 22일 화요일</p>
+      <div class="hero-row">
+        <div class="steps"><span class="n">4,712</span><button class="icon-btn edit" aria-label="걸음 수 편집"><i data-icon="edit"></i></button></div>
+        <button class="pause" aria-label="측정 일시정지"><i data-icon="pause"></i></button>
+      </div>
+      <div class="goal"><span>/ 6,000걸음</span><strong class="num">78%</strong><a class="report" href="#">리포트<i data-icon="chevron_right"></i></a></div>
+      <div class="bar" role="progressbar" aria-valuenow="4712" aria-valuemin="0" aria-valuemax="6000" aria-label="하루 목표 진행률"><b><i data-icon="directions_walk"></i></b></div>
+    </section>
+    <section class="metrics" aria-label="오늘 지표">
+      <div><i data-icon="route"></i><span class="v">3.3</span><span class="k">km</span></div>
+      <div><i data-icon="local_fire_department"></i><span class="v">188</span><span class="k">kcal</span></div>
+      <div><i data-icon="timer"></i><span class="v">47</span><span class="k">분</span></div>
+    </section>
+    <section class="week">
+      <h2>일일 평균: <b>5,125</b> 걸음</h2>
+      <ol>
+        <li class="full"><span class="ring" style="--d:100%"><i data-icon="check"></i></span>수</li>
+        <li><span class="ring" style="--d:52%"></span>목</li>
+        <li><span class="ring" style="--d:91%"></span>금</li>
+        <li class="full"><span class="ring" style="--d:100%"><i data-icon="check"></i></span>토</li>
+        <li><span class="ring" style="--d:50%"></span>일</li>
+        <li class="full"><span class="ring" style="--d:100%"><i data-icon="check"></i></span>월</li>
+        <li class="today"><span class="ring" style="--d:78%"></span>오늘</li>
+      </ol>
+    </section>
+    <section class="insight"><span class="ai"><i data-icon="auto_awesome"></i></span><p>목표까지 1,288걸음 남았어요. 20분쯤 걸으면 돼요.</p><button class="icon-btn" aria-label="AI 코치 열기"><i data-icon="chevron_right"></i></button></section>
+  </div>
+</div>
+</div><div class="v-frame" data-viewport="phone" data-theme-panel="dark"><div class="app home" style="--p:78.5%">
+  <header class="topbar"><button class="icon-btn" aria-label="메뉴 열기"><i data-icon="menu"></i></button><div class="title">Smart Step</div><span class="topbar-gap"></span></header>
+  <div class="home-main">
+    <section class="hero" aria-label="오늘 걸음 수"><div class="hero-fill"></div>
+      <p class="hero-day">오늘, 12월 22일 화요일</p>
+      <div class="hero-row">
+        <div class="steps"><span class="n">4,712</span><button class="icon-btn edit" aria-label="걸음 수 편집"><i data-icon="edit"></i></button></div>
+        <button class="pause" aria-label="측정 일시정지"><i data-icon="pause"></i></button>
+      </div>
+      <div class="goal"><span>/ 6,000걸음</span><strong class="num">78%</strong><a class="report" href="#">리포트<i data-icon="chevron_right"></i></a></div>
+      <div class="bar" role="progressbar" aria-valuenow="4712" aria-valuemin="0" aria-valuemax="6000" aria-label="하루 목표 진행률"><b><i data-icon="directions_walk"></i></b></div>
+    </section>
+    <section class="metrics" aria-label="오늘 지표">
+      <div><i data-icon="route"></i><span class="v">3.3</span><span class="k">km</span></div>
+      <div><i data-icon="local_fire_department"></i><span class="v">188</span><span class="k">kcal</span></div>
+      <div><i data-icon="timer"></i><span class="v">47</span><span class="k">분</span></div>
+    </section>
+    <section class="week">
+      <h2>일일 평균: <b>5,125</b> 걸음</h2>
+      <ol>
+        <li class="full"><span class="ring" style="--d:100%"><i data-icon="check"></i></span>수</li>
+        <li><span class="ring" style="--d:52%"></span>목</li>
+        <li><span class="ring" style="--d:91%"></span>금</li>
+        <li class="full"><span class="ring" style="--d:100%"><i data-icon="check"></i></span>토</li>
+        <li><span class="ring" style="--d:50%"></span>일</li>
+        <li class="full"><span class="ring" style="--d:100%"><i data-icon="check"></i></span>월</li>
+        <li class="today"><span class="ring" style="--d:78%"></span>오늘</li>
+      </ol>
+    </section>
+    <section class="insight"><span class="ai"><i data-icon="auto_awesome"></i></span><p>목표까지 1,288걸음 남았어요. 20분쯤 걸으면 돼요.</p><button class="icon-btn" aria-label="AI 코치 열기"><i data-icon="chevron_right"></i></button></section>
+  </div>
+</div>
+</div></div></div>
+<div class="v-section"><h2>핵심 컴포넌트</h2><div class="v-specimen app parts">
+  <figure><div class="row wrap"><button class="btn">저장</button><button class="btn secondary">접근 허용</button><button class="btn outline">설정 열기</button><button class="btn text">취소</button><button class="btn danger">초기화</button></div>
+    <div class="row wrap"><button class="btn is-focus">포커스</button><button class="btn is-pressed">누름</button><button class="btn is-loading">저장</button><button class="btn" disabled>비활성</button></div><figcaption>버튼: 종류와 상태</figcaption></figure>
+  <figure class="w"><div class="field"><label>걸음 수</label><div class="control"><input value="4,712" aria-label="걸음 수"></div></div>
+    <div class="field is-focus"><label>걸음 수</label><div class="control"><input value="4,7" aria-label="걸음 수, 입력 중"></div></div>
+    <div class="field is-error"><label>걸음 수</label><div class="control"><input value="" placeholder="예: 6000" aria-label="걸음 수, 오류" aria-invalid="true"></div><div class="help">걸음 수를 숫자로 입력해 주세요.</div></div><figcaption>입력: 기본, 포커스, 오류</figcaption></figure>
+  <figure><div class="row wrap"><button class="chip is-selected" aria-pressed="true">걸음 수</button><button class="chip" aria-pressed="false">칼로리</button><button class="chip" aria-pressed="false">시간</button><button class="chip" aria-pressed="false">거리</button></div>
+    <div class="segmented"><button aria-pressed="true">cm</button><button aria-pressed="false">ft/in</button></div>
+    <label class="switch"><input type="checkbox" checked>켜짐</label><figcaption>지표 칩, 단위 전환, 스위치</figcaption></figure>
+  <figure class="w"><ul class="list box"><li class="list-item"><i data-icon="flag"></i><div class="text"><div>걸음 목표</div><div>6,000걸음</div></div><i data-icon="chevron_right"></i></li><li class="list-item"><i data-icon="person"></i><div class="text"><div>개인 설정</div><div>170cm, 60kg</div></div><i data-icon="chevron_right"></i></li></ul><figcaption>목록 항목</figcaption></figure>
+  <figure class="w"><div class="card day"><div class="row"><strong>수</strong><span class="muted">18일</span><span class="day-v">6,240<small>걸음</small></span></div><div class="bar mini" style="--p:100%"><b></b></div></div>
+    <div class="card day"><div class="row"><strong>목</strong><span class="muted">19일</span><span class="day-v">3,120<small>걸음</small></span></div><div class="bar mini" style="--p:52%"><b></b></div></div><figcaption>리포트 요일 카드</figcaption></figure>
+  <figure class="w"><div class="callout warning"><i data-icon="pause"></i><div class="body"><strong>측정이 일시정지됐어요</strong>지금 걷는 걸음은 기록되지 않아요.</div></div>
+    <div class="snackbar"><span class="msg">오늘 기록을 초기화했어요.</span><button class="btn text">실행 취소</button></div><figcaption>안내와 스낵바</figcaption></figure>
+  <figure class="w"><div class="dialog"><h2>몸무게</h2><p>칼로리를 계산하는 데 써요.</p><div class="segmented"><button aria-pressed="true">kg</button><button aria-pressed="false">lbs</button></div>
+    <div class="wheel"><span>59</span><span class="on">60</span><span>61</span></div><div class="actions"><button class="btn text">취소</button><button class="btn">확인</button></div></div><figcaption>선택 다이얼로그</figcaption></figure>
+</div>
+</div>
+<div class="v-section"><h2>글꼴</h2><div class="v-card" data-render="type" data-sample="오늘 4,712걸음"></div></div>
+<div class="v-section"><h2>색상</h2><div data-render="primitives"></div><div data-render="roles"></div></div>
+<div class="v-section"><h2>형태, 높이, 아이콘</h2><div data-render="radius"></div><div data-render="elevation"></div><div data-render="icons" data-names="menu,edit,pause,play_arrow,route,local_fire_department,timer,flag,person,auto_awesome,send,directions_walk"></div></div>
+<div class="v-section"><h2>대비 (WCAG 2.2 AA)</h2><details><summary>전체 표 보기</summary><div data-render="contrast"></div></details></div>
+</section>
+<section class="v-option opt-b" data-tokens="opt-b" id="opt-b">
+<header><h2>B · 레이스 빕</h2><p>마라톤 번호표처럼 숫자가 먼저 달려 나와요. 기울어진 좁은 숫자와 같은 각도의 막대로 속도감을 줘서 '스포티'에 가장 가까워요.</p><p class="v-label">분위기: 속도, 경쾌함, 또렷함 · 글꼴: Barlow Condensed Italic / IBM Plex Sans KR</p></header>
+<div class="v-section"><h2>대표 화면: 홈</h2><div class="v-pair"><div class="v-frame" data-viewport="phone" data-theme-panel="light"><div class="app home" style="--p:78.5%">
+  <header class="topbar"><button class="icon-btn" aria-label="메뉴 열기"><i data-icon="menu"></i></button><div class="title">Smart Step</div><span class="topbar-gap"></span></header>
+  <div class="home-main">
+    <section class="hero" aria-label="오늘 걸음 수"><div class="hero-fill"></div>
+      <p class="hero-day">오늘, 12월 22일 화요일</p>
+      <div class="hero-row">
+        <div class="steps"><span class="n">4,712</span><button class="icon-btn edit" aria-label="걸음 수 편집"><i data-icon="edit"></i></button></div>
+        <button class="pause" aria-label="측정 일시정지"><i data-icon="pause"></i></button>
+      </div>
+      <div class="goal"><span>/ 6,000걸음</span><strong class="num">78%</strong><a class="report" href="#">리포트<i data-icon="chevron_right"></i></a></div>
+      <div class="bar" role="progressbar" aria-valuenow="4712" aria-valuemin="0" aria-valuemax="6000" aria-label="하루 목표 진행률"><b><i data-icon="directions_walk"></i></b></div>
+    </section>
+    <section class="metrics" aria-label="오늘 지표">
+      <div><i data-icon="route"></i><span class="v">3.3</span><span class="k">km</span></div>
+      <div><i data-icon="local_fire_department"></i><span class="v">188</span><span class="k">kcal</span></div>
+      <div><i data-icon="timer"></i><span class="v">47</span><span class="k">분</span></div>
+    </section>
+    <section class="week">
+      <h2>일일 평균: <b>5,125</b> 걸음</h2>
+      <ol>
+        <li class="full"><span class="ring" style="--d:100%"><i data-icon="check"></i></span>수</li>
+        <li><span class="ring" style="--d:52%"></span>목</li>
+        <li><span class="ring" style="--d:91%"></span>금</li>
+        <li class="full"><span class="ring" style="--d:100%"><i data-icon="check"></i></span>토</li>
+        <li><span class="ring" style="--d:50%"></span>일</li>
+        <li class="full"><span class="ring" style="--d:100%"><i data-icon="check"></i></span>월</li>
+        <li class="today"><span class="ring" style="--d:78%"></span>오늘</li>
+      </ol>
+    </section>
+    <section class="insight"><span class="ai"><i data-icon="auto_awesome"></i></span><p>목표까지 1,288걸음 남았어요. 20분쯤 걸으면 돼요.</p><button class="icon-btn" aria-label="AI 코치 열기"><i data-icon="chevron_right"></i></button></section>
+  </div>
+</div>
+</div><div class="v-frame" data-viewport="phone" data-theme-panel="dark"><div class="app home" style="--p:78.5%">
+  <header class="topbar"><button class="icon-btn" aria-label="메뉴 열기"><i data-icon="menu"></i></button><div class="title">Smart Step</div><span class="topbar-gap"></span></header>
+  <div class="home-main">
+    <section class="hero" aria-label="오늘 걸음 수"><div class="hero-fill"></div>
+      <p class="hero-day">오늘, 12월 22일 화요일</p>
+      <div class="hero-row">
+        <div class="steps"><span class="n">4,712</span><button class="icon-btn edit" aria-label="걸음 수 편집"><i data-icon="edit"></i></button></div>
+        <button class="pause" aria-label="측정 일시정지"><i data-icon="pause"></i></button>
+      </div>
+      <div class="goal"><span>/ 6,000걸음</span><strong class="num">78%</strong><a class="report" href="#">리포트<i data-icon="chevron_right"></i></a></div>
+      <div class="bar" role="progressbar" aria-valuenow="4712" aria-valuemin="0" aria-valuemax="6000" aria-label="하루 목표 진행률"><b><i data-icon="directions_walk"></i></b></div>
+    </section>
+    <section class="metrics" aria-label="오늘 지표">
+      <div><i data-icon="route"></i><span class="v">3.3</span><span class="k">km</span></div>
+      <div><i data-icon="local_fire_department"></i><span class="v">188</span><span class="k">kcal</span></div>
+      <div><i data-icon="timer"></i><span class="v">47</span><span class="k">분</span></div>
+    </section>
+    <section class="week">
+      <h2>일일 평균: <b>5,125</b> 걸음</h2>
+      <ol>
+        <li class="full"><span class="ring" style="--d:100%"><i data-icon="check"></i></span>수</li>
+        <li><span class="ring" style="--d:52%"></span>목</li>
+        <li><span class="ring" style="--d:91%"></span>금</li>
+        <li class="full"><span class="ring" style="--d:100%"><i data-icon="check"></i></span>토</li>
+        <li><span class="ring" style="--d:50%"></span>일</li>
+        <li class="full"><span class="ring" style="--d:100%"><i data-icon="check"></i></span>월</li>
+        <li class="today"><span class="ring" style="--d:78%"></span>오늘</li>
+      </ol>
+    </section>
+    <section class="insight"><span class="ai"><i data-icon="auto_awesome"></i></span><p>목표까지 1,288걸음 남았어요. 20분쯤 걸으면 돼요.</p><button class="icon-btn" aria-label="AI 코치 열기"><i data-icon="chevron_right"></i></button></section>
+  </div>
+</div>
+</div></div></div>
+<div class="v-section"><h2>핵심 컴포넌트</h2><div class="v-specimen app parts">
+  <figure><div class="row wrap"><button class="btn">저장</button><button class="btn secondary">접근 허용</button><button class="btn outline">설정 열기</button><button class="btn text">취소</button><button class="btn danger">초기화</button></div>
+    <div class="row wrap"><button class="btn is-focus">포커스</button><button class="btn is-pressed">누름</button><button class="btn is-loading">저장</button><button class="btn" disabled>비활성</button></div><figcaption>버튼: 종류와 상태</figcaption></figure>
+  <figure class="w"><div class="field"><label>걸음 수</label><div class="control"><input value="4,712" aria-label="걸음 수"></div></div>
+    <div class="field is-focus"><label>걸음 수</label><div class="control"><input value="4,7" aria-label="걸음 수, 입력 중"></div></div>
+    <div class="field is-error"><label>걸음 수</label><div class="control"><input value="" placeholder="예: 6000" aria-label="걸음 수, 오류" aria-invalid="true"></div><div class="help">걸음 수를 숫자로 입력해 주세요.</div></div><figcaption>입력: 기본, 포커스, 오류</figcaption></figure>
+  <figure><div class="row wrap"><button class="chip is-selected" aria-pressed="true">걸음 수</button><button class="chip" aria-pressed="false">칼로리</button><button class="chip" aria-pressed="false">시간</button><button class="chip" aria-pressed="false">거리</button></div>
+    <div class="segmented"><button aria-pressed="true">cm</button><button aria-pressed="false">ft/in</button></div>
+    <label class="switch"><input type="checkbox" checked>켜짐</label><figcaption>지표 칩, 단위 전환, 스위치</figcaption></figure>
+  <figure class="w"><ul class="list box"><li class="list-item"><i data-icon="flag"></i><div class="text"><div>걸음 목표</div><div>6,000걸음</div></div><i data-icon="chevron_right"></i></li><li class="list-item"><i data-icon="person"></i><div class="text"><div>개인 설정</div><div>170cm, 60kg</div></div><i data-icon="chevron_right"></i></li></ul><figcaption>목록 항목</figcaption></figure>
+  <figure class="w"><div class="card day"><div class="row"><strong>수</strong><span class="muted">18일</span><span class="day-v">6,240<small>걸음</small></span></div><div class="bar mini" style="--p:100%"><b></b></div></div>
+    <div class="card day"><div class="row"><strong>목</strong><span class="muted">19일</span><span class="day-v">3,120<small>걸음</small></span></div><div class="bar mini" style="--p:52%"><b></b></div></div><figcaption>리포트 요일 카드</figcaption></figure>
+  <figure class="w"><div class="callout warning"><i data-icon="pause"></i><div class="body"><strong>측정이 일시정지됐어요</strong>지금 걷는 걸음은 기록되지 않아요.</div></div>
+    <div class="snackbar"><span class="msg">오늘 기록을 초기화했어요.</span><button class="btn text">실행 취소</button></div><figcaption>안내와 스낵바</figcaption></figure>
+  <figure class="w"><div class="dialog"><h2>몸무게</h2><p>칼로리를 계산하는 데 써요.</p><div class="segmented"><button aria-pressed="true">kg</button><button aria-pressed="false">lbs</button></div>
+    <div class="wheel"><span>59</span><span class="on">60</span><span>61</span></div><div class="actions"><button class="btn text">취소</button><button class="btn">확인</button></div></div><figcaption>선택 다이얼로그</figcaption></figure>
+</div>
+</div>
+<div class="v-section"><h2>글꼴</h2><div class="v-card" data-render="type" data-sample="오늘 4,712걸음"></div></div>
+<div class="v-section"><h2>색상</h2><div data-render="primitives"></div><div data-render="roles"></div></div>
+<div class="v-section"><h2>형태, 높이, 아이콘</h2><div data-render="radius"></div><div data-render="elevation"></div><div data-render="icons" data-names="menu,edit,pause,play_arrow,route,local_fire_department,timer,flag,person,auto_awesome,send,directions_walk"></div></div>
+<div class="v-section"><h2>대비 (WCAG 2.2 AA)</h2><details><summary>전체 표 보기</summary><div data-render="contrast"></div></details></div>
+</section>
+<section class="v-option opt-c" data-tokens="opt-c" id="opt-c">
+<header><h2>C · 육상 트랙</h2><p>무채색 위에 트랙의 주황 하나만 써요. 홈 상단 블록 전체가 트랙이 되어 걸은 만큼 채워져요. 가장 과감한 선택이에요.</p><p class="v-label">분위기: 대담함, 집중, 단순함 · 글꼴: Archivo Expanded / Gothic A1</p></header>
+<div class="v-section"><h2>대표 화면: 홈</h2><div class="v-pair"><div class="v-frame" data-viewport="phone" data-theme-panel="light"><div class="app home" style="--p:78.5%">
+  <header class="topbar"><button class="icon-btn" aria-label="메뉴 열기"><i data-icon="menu"></i></button><div class="title">Smart Step</div><span class="topbar-gap"></span></header>
+  <div class="home-main">
+    <section class="hero" aria-label="오늘 걸음 수"><div class="hero-fill"></div>
+      <p class="hero-day">오늘, 12월 22일 화요일</p>
+      <div class="hero-row">
+        <div class="steps"><span class="n">4,712</span><button class="icon-btn edit" aria-label="걸음 수 편집"><i data-icon="edit"></i></button></div>
+        <button class="pause" aria-label="측정 일시정지"><i data-icon="pause"></i></button>
+      </div>
+      <div class="goal"><span>/ 6,000걸음</span><strong class="num">78%</strong><a class="report" href="#">리포트<i data-icon="chevron_right"></i></a></div>
+      <div class="bar" role="progressbar" aria-valuenow="4712" aria-valuemin="0" aria-valuemax="6000" aria-label="하루 목표 진행률"><b><i data-icon="directions_walk"></i></b></div>
+    </section>
+    <section class="metrics" aria-label="오늘 지표">
+      <div><i data-icon="route"></i><span class="v">3.3</span><span class="k">km</span></div>
+      <div><i data-icon="local_fire_department"></i><span class="v">188</span><span class="k">kcal</span></div>
+      <div><i data-icon="timer"></i><span class="v">47</span><span class="k">분</span></div>
+    </section>
+    <section class="week">
+      <h2>일일 평균: <b>5,125</b> 걸음</h2>
+      <ol>
+        <li class="full"><span class="ring" style="--d:100%"><i data-icon="check"></i></span>수</li>
+        <li><span class="ring" style="--d:52%"></span>목</li>
+        <li><span class="ring" style="--d:91%"></span>금</li>
+        <li class="full"><span class="ring" style="--d:100%"><i data-icon="check"></i></span>토</li>
+        <li><span class="ring" style="--d:50%"></span>일</li>
+        <li class="full"><span class="ring" style="--d:100%"><i data-icon="check"></i></span>월</li>
+        <li class="today"><span class="ring" style="--d:78%"></span>오늘</li>
+      </ol>
+    </section>
+    <section class="insight"><span class="ai"><i data-icon="auto_awesome"></i></span><p>목표까지 1,288걸음 남았어요. 20분쯤 걸으면 돼요.</p><button class="icon-btn" aria-label="AI 코치 열기"><i data-icon="chevron_right"></i></button></section>
+  </div>
+</div>
+</div><div class="v-frame" data-viewport="phone" data-theme-panel="dark"><div class="app home" style="--p:78.5%">
+  <header class="topbar"><button class="icon-btn" aria-label="메뉴 열기"><i data-icon="menu"></i></button><div class="title">Smart Step</div><span class="topbar-gap"></span></header>
+  <div class="home-main">
+    <section class="hero" aria-label="오늘 걸음 수"><div class="hero-fill"></div>
+      <p class="hero-day">오늘, 12월 22일 화요일</p>
+      <div class="hero-row">
+        <div class="steps"><span class="n">4,712</span><button class="icon-btn edit" aria-label="걸음 수 편집"><i data-icon="edit"></i></button></div>
+        <button class="pause" aria-label="측정 일시정지"><i data-icon="pause"></i></button>
+      </div>
+      <div class="goal"><span>/ 6,000걸음</span><strong class="num">78%</strong><a class="report" href="#">리포트<i data-icon="chevron_right"></i></a></div>
+      <div class="bar" role="progressbar" aria-valuenow="4712" aria-valuemin="0" aria-valuemax="6000" aria-label="하루 목표 진행률"><b><i data-icon="directions_walk"></i></b></div>
+    </section>
+    <section class="metrics" aria-label="오늘 지표">
+      <div><i data-icon="route"></i><span class="v">3.3</span><span class="k">km</span></div>
+      <div><i data-icon="local_fire_department"></i><span class="v">188</span><span class="k">kcal</span></div>
+      <div><i data-icon="timer"></i><span class="v">47</span><span class="k">분</span></div>
+    </section>
+    <section class="week">
+      <h2>일일 평균: <b>5,125</b> 걸음</h2>
+      <ol>
+        <li class="full"><span class="ring" style="--d:100%"><i data-icon="check"></i></span>수</li>
+        <li><span class="ring" style="--d:52%"></span>목</li>
+        <li><span class="ring" style="--d:91%"></span>금</li>
+        <li class="full"><span class="ring" style="--d:100%"><i data-icon="check"></i></span>토</li>
+        <li><span class="ring" style="--d:50%"></span>일</li>
+        <li class="full"><span class="ring" style="--d:100%"><i data-icon="check"></i></span>월</li>
+        <li class="today"><span class="ring" style="--d:78%"></span>오늘</li>
+      </ol>
+    </section>
+    <section class="insight"><span class="ai"><i data-icon="auto_awesome"></i></span><p>목표까지 1,288걸음 남았어요. 20분쯤 걸으면 돼요.</p><button class="icon-btn" aria-label="AI 코치 열기"><i data-icon="chevron_right"></i></button></section>
+  </div>
+</div>
+</div></div></div>
+<div class="v-section"><h2>핵심 컴포넌트</h2><div class="v-specimen app parts">
+  <figure><div class="row wrap"><button class="btn">저장</button><button class="btn secondary">접근 허용</button><button class="btn outline">설정 열기</button><button class="btn text">취소</button><button class="btn danger">초기화</button></div>
+    <div class="row wrap"><button class="btn is-focus">포커스</button><button class="btn is-pressed">누름</button><button class="btn is-loading">저장</button><button class="btn" disabled>비활성</button></div><figcaption>버튼: 종류와 상태</figcaption></figure>
+  <figure class="w"><div class="field"><label>걸음 수</label><div class="control"><input value="4,712" aria-label="걸음 수"></div></div>
+    <div class="field is-focus"><label>걸음 수</label><div class="control"><input value="4,7" aria-label="걸음 수, 입력 중"></div></div>
+    <div class="field is-error"><label>걸음 수</label><div class="control"><input value="" placeholder="예: 6000" aria-label="걸음 수, 오류" aria-invalid="true"></div><div class="help">걸음 수를 숫자로 입력해 주세요.</div></div><figcaption>입력: 기본, 포커스, 오류</figcaption></figure>
+  <figure><div class="row wrap"><button class="chip is-selected" aria-pressed="true">걸음 수</button><button class="chip" aria-pressed="false">칼로리</button><button class="chip" aria-pressed="false">시간</button><button class="chip" aria-pressed="false">거리</button></div>
+    <div class="segmented"><button aria-pressed="true">cm</button><button aria-pressed="false">ft/in</button></div>
+    <label class="switch"><input type="checkbox" checked>켜짐</label><figcaption>지표 칩, 단위 전환, 스위치</figcaption></figure>
+  <figure class="w"><ul class="list box"><li class="list-item"><i data-icon="flag"></i><div class="text"><div>걸음 목표</div><div>6,000걸음</div></div><i data-icon="chevron_right"></i></li><li class="list-item"><i data-icon="person"></i><div class="text"><div>개인 설정</div><div>170cm, 60kg</div></div><i data-icon="chevron_right"></i></li></ul><figcaption>목록 항목</figcaption></figure>
+  <figure class="w"><div class="card day"><div class="row"><strong>수</strong><span class="muted">18일</span><span class="day-v">6,240<small>걸음</small></span></div><div class="bar mini" style="--p:100%"><b></b></div></div>
+    <div class="card day"><div class="row"><strong>목</strong><span class="muted">19일</span><span class="day-v">3,120<small>걸음</small></span></div><div class="bar mini" style="--p:52%"><b></b></div></div><figcaption>리포트 요일 카드</figcaption></figure>
+  <figure class="w"><div class="callout warning"><i data-icon="pause"></i><div class="body"><strong>측정이 일시정지됐어요</strong>지금 걷는 걸음은 기록되지 않아요.</div></div>
+    <div class="snackbar"><span class="msg">오늘 기록을 초기화했어요.</span><button class="btn text">실행 취소</button></div><figcaption>안내와 스낵바</figcaption></figure>
+  <figure class="w"><div class="dialog"><h2>몸무게</h2><p>칼로리를 계산하는 데 써요.</p><div class="segmented"><button aria-pressed="true">kg</button><button aria-pressed="false">lbs</button></div>
+    <div class="wheel"><span>59</span><span class="on">60</span><span>61</span></div><div class="actions"><button class="btn text">취소</button><button class="btn">확인</button></div></div><figcaption>선택 다이얼로그</figcaption></figure>
+</div>
+</div>
+<div class="v-section"><h2>글꼴</h2><div class="v-card" data-render="type" data-sample="오늘 4,712걸음"></div></div>
+<div class="v-section"><h2>색상</h2><div data-render="primitives"></div><div data-render="roles"></div></div>
+<div class="v-section"><h2>형태, 높이, 아이콘</h2><div data-render="radius"></div><div data-render="elevation"></div><div data-render="icons" data-names="menu,edit,pause,play_arrow,route,local_fire_department,timer,flag,person,auto_awesome,send,directions_walk"></div></div>
+<div class="v-section"><h2>대비 (WCAG 2.2 AA)</h2><details><summary>전체 표 보기</summary><div data-render="contrast"></div></details></div>
+</section>
+<section class="v-section" id="compare"><h2>나란히 비교</h2><p>위쪽 Theme 버튼으로 라이트와 다크를 바꿔 보세요.</p><div class="v-pair"><div class="opt-a" data-tokens="opt-a"><p class="v-label">A · 아침 공원</p><div class="v-frame" data-viewport="phone"><div class="app home" style="--p:78.5%">
+  <header class="topbar"><button class="icon-btn" aria-label="메뉴 열기"><i data-icon="menu"></i></button><div class="title">Smart Step</div><span class="topbar-gap"></span></header>
+  <div class="home-main">
+    <section class="hero" aria-label="오늘 걸음 수"><div class="hero-fill"></div>
+      <p class="hero-day">오늘, 12월 22일 화요일</p>
+      <div class="hero-row">
+        <div class="steps"><span class="n">4,712</span><button class="icon-btn edit" aria-label="걸음 수 편집"><i data-icon="edit"></i></button></div>
+        <button class="pause" aria-label="측정 일시정지"><i data-icon="pause"></i></button>
+      </div>
+      <div class="goal"><span>/ 6,000걸음</span><strong class="num">78%</strong><a class="report" href="#">리포트<i data-icon="chevron_right"></i></a></div>
+      <div class="bar" role="progressbar" aria-valuenow="4712" aria-valuemin="0" aria-valuemax="6000" aria-label="하루 목표 진행률"><b><i data-icon="directions_walk"></i></b></div>
+    </section>
+    <section class="metrics" aria-label="오늘 지표">
+      <div><i data-icon="route"></i><span class="v">3.3</span><span class="k">km</span></div>
+      <div><i data-icon="local_fire_department"></i><span class="v">188</span><span class="k">kcal</span></div>
+      <div><i data-icon="timer"></i><span class="v">47</span><span class="k">분</span></div>
+    </section>
+    <section class="week">
+      <h2>일일 평균: <b>5,125</b> 걸음</h2>
+      <ol>
+        <li class="full"><span class="ring" style="--d:100%"><i data-icon="check"></i></span>수</li>
+        <li><span class="ring" style="--d:52%"></span>목</li>
+        <li><span class="ring" style="--d:91%"></span>금</li>
+        <li class="full"><span class="ring" style="--d:100%"><i data-icon="check"></i></span>토</li>
+        <li><span class="ring" style="--d:50%"></span>일</li>
+        <li class="full"><span class="ring" style="--d:100%"><i data-icon="check"></i></span>월</li>
+        <li class="today"><span class="ring" style="--d:78%"></span>오늘</li>
+      </ol>
+    </section>
+    <section class="insight"><span class="ai"><i data-icon="auto_awesome"></i></span><p>목표까지 1,288걸음 남았어요. 20분쯤 걸으면 돼요.</p><button class="icon-btn" aria-label="AI 코치 열기"><i data-icon="chevron_right"></i></button></section>
+  </div>
+</div>
+</div></div><div class="opt-b" data-tokens="opt-b"><p class="v-label">B · 레이스 빕</p><div class="v-frame" data-viewport="phone"><div class="app home" style="--p:78.5%">
+  <header class="topbar"><button class="icon-btn" aria-label="메뉴 열기"><i data-icon="menu"></i></button><div class="title">Smart Step</div><span class="topbar-gap"></span></header>
+  <div class="home-main">
+    <section class="hero" aria-label="오늘 걸음 수"><div class="hero-fill"></div>
+      <p class="hero-day">오늘, 12월 22일 화요일</p>
+      <div class="hero-row">
+        <div class="steps"><span class="n">4,712</span><button class="icon-btn edit" aria-label="걸음 수 편집"><i data-icon="edit"></i></button></div>
+        <button class="pause" aria-label="측정 일시정지"><i data-icon="pause"></i></button>
+      </div>
+      <div class="goal"><span>/ 6,000걸음</span><strong class="num">78%</strong><a class="report" href="#">리포트<i data-icon="chevron_right"></i></a></div>
+      <div class="bar" role="progressbar" aria-valuenow="4712" aria-valuemin="0" aria-valuemax="6000" aria-label="하루 목표 진행률"><b><i data-icon="directions_walk"></i></b></div>
+    </section>
+    <section class="metrics" aria-label="오늘 지표">
+      <div><i data-icon="route"></i><span class="v">3.3</span><span class="k">km</span></div>
+      <div><i data-icon="local_fire_department"></i><span class="v">188</span><span class="k">kcal</span></div>
+      <div><i data-icon="timer"></i><span class="v">47</span><span class="k">분</span></div>
+    </section>
+    <section class="week">
+      <h2>일일 평균: <b>5,125</b> 걸음</h2>
+      <ol>
+        <li class="full"><span class="ring" style="--d:100%"><i data-icon="check"></i></span>수</li>
+        <li><span class="ring" style="--d:52%"></span>목</li>
+        <li><span class="ring" style="--d:91%"></span>금</li>
+        <li class="full"><span class="ring" style="--d:100%"><i data-icon="check"></i></span>토</li>
+        <li><span class="ring" style="--d:50%"></span>일</li>
+        <li class="full"><span class="ring" style="--d:100%"><i data-icon="check"></i></span>월</li>
+        <li class="today"><span class="ring" style="--d:78%"></span>오늘</li>
+      </ol>
+    </section>
+    <section class="insight"><span class="ai"><i data-icon="auto_awesome"></i></span><p>목표까지 1,288걸음 남았어요. 20분쯤 걸으면 돼요.</p><button class="icon-btn" aria-label="AI 코치 열기"><i data-icon="chevron_right"></i></button></section>
+  </div>
+</div>
+</div></div><div class="opt-c" data-tokens="opt-c"><p class="v-label">C · 육상 트랙</p><div class="v-frame" data-viewport="phone"><div class="app home" style="--p:78.5%">
+  <header class="topbar"><button class="icon-btn" aria-label="메뉴 열기"><i data-icon="menu"></i></button><div class="title">Smart Step</div><span class="topbar-gap"></span></header>
+  <div class="home-main">
+    <section class="hero" aria-label="오늘 걸음 수"><div class="hero-fill"></div>
+      <p class="hero-day">오늘, 12월 22일 화요일</p>
+      <div class="hero-row">
+        <div class="steps"><span class="n">4,712</span><button class="icon-btn edit" aria-label="걸음 수 편집"><i data-icon="edit"></i></button></div>
+        <button class="pause" aria-label="측정 일시정지"><i data-icon="pause"></i></button>
+      </div>
+      <div class="goal"><span>/ 6,000걸음</span><strong class="num">78%</strong><a class="report" href="#">리포트<i data-icon="chevron_right"></i></a></div>
+      <div class="bar" role="progressbar" aria-valuenow="4712" aria-valuemin="0" aria-valuemax="6000" aria-label="하루 목표 진행률"><b><i data-icon="directions_walk"></i></b></div>
+    </section>
+    <section class="metrics" aria-label="오늘 지표">
+      <div><i data-icon="route"></i><span class="v">3.3</span><span class="k">km</span></div>
+      <div><i data-icon="local_fire_department"></i><span class="v">188</span><span class="k">kcal</span></div>
+      <div><i data-icon="timer"></i><span class="v">47</span><span class="k">분</span></div>
+    </section>
+    <section class="week">
+      <h2>일일 평균: <b>5,125</b> 걸음</h2>
+      <ol>
+        <li class="full"><span class="ring" style="--d:100%"><i data-icon="check"></i></span>수</li>
+        <li><span class="ring" style="--d:52%"></span>목</li>
+        <li><span class="ring" style="--d:91%"></span>금</li>
+        <li class="full"><span class="ring" style="--d:100%"><i data-icon="check"></i></span>토</li>
+        <li><span class="ring" style="--d:50%"></span>일</li>
+        <li class="full"><span class="ring" style="--d:100%"><i data-icon="check"></i></span>월</li>
+        <li class="today"><span class="ring" style="--d:78%"></span>오늘</li>
+      </ol>
+    </section>
+    <section class="insight"><span class="ai"><i data-icon="auto_awesome"></i></span><p>목표까지 1,288걸음 남았어요. 20분쯤 걸으면 돼요.</p><button class="icon-btn" aria-label="AI 코치 열기"><i data-icon="chevron_right"></i></button></section>
+  </div>
+</div>
+</div></div></div></section>
+</div>
+<script>// Viewer runtime for /design output. Config comes from window.DESIGN:
+// { app: "Name", mode: "design" | "options", themes: ["light","dark"], viewports: ["phone","desktop"] }
+(function () {
+  const cfg = Object.assign({ app: "Design", mode: "design", themes: ["light"], viewports: ["phone"] }, window.DESIGN || {});
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+  const el = (tag, attrs = {}, html = "") => { const e = document.createElement(tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (html) e.innerHTML = html; return e; };
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const tokensById = {};
+  $$('script[type="application/json"]').forEach((s) => { try { tokensById[s.id] = JSON.parse(s.textContent); } catch (e) {} });
+  const tokensFor = (node) => tokensById[(node.closest("[data-tokens]") || {}).dataset?.tokens || "tokens"] || Object.values(tokensById)[0];
+
+  const SIZES = { small: 0.5, medium: 0.75, large: 1 };
+  const state = { theme: null, viewport: cfg.viewports[0], size: "medium" };
+
+  function parseHash() {
+    const [path, query] = location.hash.replace(/^#\/?/, "").split("?");
+    const params = new URLSearchParams(query || "");
+    const [page, screen, st] = (path || "").split("/");
+    return { page, screen, state: st, params };
+  }
+  function writeHash(page, screen, st) {
+    const q = new URLSearchParams();
+    if (state.theme) q.set("theme", state.theme);
+    if (cfg.viewports.length > 1) q.set("viewport", state.viewport);
+    if (cfg.mode === "design" && state.size !== "medium") q.set("size", state.size);
+    const path = [page, screen, st].filter(Boolean).join("/");
+    history.replaceState(null, "", "#" + path + (q.toString() ? "?" + q : ""));
+  }
+
+  function setTheme(t) {
+    state.theme = t;
+    if (t) document.documentElement.dataset.theme = t;
+    $$(".v-theme button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.value === t)));
+  }
+  function setViewport(v) {
+    state.viewport = v;
+    $$(".v-screen .v-frame:not([data-fixed])").forEach((f) => (f.dataset.viewport = v));
+    $$("[data-only]").forEach((n) => (n.hidden = !n.dataset.only.split(/\s+/).includes(v)));
+    $$(".v-viewport button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.value === v)));
+    fitFrames();
+  }
+  function setSize(v) {
+    state.size = v;
+    $$(".v-size button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.value === v)));
+    fitFrames();
+  }
+  function seg(cls, label, values, onPick) {
+    const g = el("div", { class: "v-seg " + cls, role: "group", "aria-label": label });
+    values.forEach((v) => {
+      const b = el("button", { type: "button", "data-value": v }, esc(v[0].toUpperCase() + v.slice(1)));
+      b.addEventListener("click", () => { onPick(v); const r = parseHash(); writeHash(r.page, r.screen, r.state); });
+      g.append(b);
+    });
+    return g;
+  }
+
+  function buildToolbar(host) {
+    const bar = el("header", { class: "v-toolbar" });
+    bar.append(el("span", { class: "v-title" }, esc(cfg.app)));
+    if (cfg.themes.length > 1) bar.append(seg("v-theme", "Theme", cfg.themes, setTheme));
+    if (cfg.mode === "design" && cfg.viewports.length > 1) bar.append(seg("v-viewport", "Viewport", cfg.viewports, setViewport));
+    if (cfg.mode === "design") bar.append(seg("v-size", "Frame size", Object.keys(SIZES), setSize));
+    host.prepend(bar);
+  }
+
+  function buildNav() {
+    const nav = $(".v-nav");
+    if (!nav) return;
+    nav.innerHTML = `<h1>${esc(cfg.app)}</h1>`;
+    let group = null;
+    $$(".v-page").forEach((p) => {
+      const g = p.dataset.group || "";
+      if (g !== group) { group = g; if (g) nav.append(el("div", { class: "v-group" }, esc(g))); }
+      nav.append(el("a", { href: "#" + p.dataset.page, "data-page": p.dataset.page }, esc(p.dataset.title || p.dataset.page)));
+    });
+  }
+
+  function showPage(id) {
+    const pages = $$(".v-page");
+    const target = pages.find((p) => p.dataset.page === id) || pages[0];
+    if (!target) return null;
+    pages.forEach((p) => (p.hidden = p !== target));
+    $$(".v-nav a").forEach((a) => (a.dataset.page === target.dataset.page ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
+    return target;
+  }
+
+  // Every state renders in its own frame, side by side, so the whole screen can be reviewed without clicking.
+  function cellFor(screen, name) {
+    const cells = $$(":scope > .v-states > .v-cell", screen);
+    return cells.find((c) => c.dataset.state === name) || null;
+  }
+  function showState(screen, name, opts = {}) {
+    const cell = cellFor(screen, name);
+    if (!cell) return null;
+    $$("[data-overlay]", cell).forEach((o) => { if (!o.hasAttribute("data-static")) o.hidden = true; });
+    $(".v-frame", cell).scrollTop = 0;
+    if (opts.scroll !== false) cell.scrollIntoView({ block: "center", inline: "nearest", behavior: opts.smooth ? "smooth" : "auto" });
+    $$(".v-cell.is-target").forEach((c) => c.classList.remove("is-target"));
+    cell.classList.add("is-target");
+    clearTimeout(cell._flash);
+    cell._flash = setTimeout(() => cell.classList.remove("is-target"), 2400);
+    return cell.dataset.state;
+  }
+
+  function buildScreens() {
+    $$(".v-screen").forEach((screen) => {
+      const states = $$(":scope > .v-state", screen);
+      const head = el("h2", {}, esc(screen.dataset.title || screen.dataset.screen));
+      const purpose = el("p", { class: "v-purpose" }, esc(screen.dataset.purpose || ""));
+      const grid = el("div", { class: "v-states" });
+      states.forEach((s) => {
+        const t = s.dataset;
+        const cell = el("figure", { class: "v-cell", "data-state": t.state });
+        const frame = el("div", { class: "v-frame", "data-viewport": t.viewport || state.viewport });
+        if (t.viewport) frame.dataset.fixed = "";
+        frame.append(s);
+        const cap = el("figcaption", {}, `<strong>${esc(t.label || t.state)}</strong>${t.trigger ? "<br><em>Trigger:</em> " + esc(t.trigger) : ""}${t.note ? "<br>" + esc(t.note) : ""}`);
+        cell.append(frame, cap);
+        grid.append(cell);
+      });
+      screen.prepend(head, purpose, grid);
+    });
+  }
+
+  function go(page, screen, st) {
+    const p = showPage(page);
+    if (!p) return;
+    let target = null;
+    if (screen) {
+      target = $$(".v-screen", p).find((s) => s.dataset.screen === screen);
+      if (target) { if (!st || !showState(target, st)) target.scrollIntoView({ block: "start" }); }
+    } else window.scrollTo(0, 0);
+    writeHash(p.dataset.page, screen, st);
+  }
+
+  // Prototype interactions: data-goto, data-state-to, data-open, data-close, data-snackbar
+  function wireFlows() {
+    document.addEventListener("click", (e) => {
+      const t = e.target.closest("[data-goto],[data-state-to],[data-open],[data-close],[data-snackbar]");
+      if (!t) return;
+      const frame = t.closest(".v-frame") || document;
+      if (t.dataset.goto) { e.preventDefault(); const [p, s, st] = t.dataset.goto.split("/"); go(p, s, st); return; }
+      if (t.dataset.stateTo) {
+        e.preventDefault();
+        const screen = t.closest(".v-screen");
+        $$("[data-overlay]", t.closest(".v-cell") || screen).forEach((o) => { if (!o.hasAttribute("data-static")) o.hidden = true; });
+        const st = showState(screen, t.dataset.stateTo, { smooth: true });
+        writeHash(screen.closest(".v-page").dataset.page, screen.dataset.screen, st);
+        return;
+      }
+      if (t.dataset.open) { e.preventDefault(); const o = $(t.dataset.open, frame); if (o) { o.hidden = false; const f = o.querySelector("[autofocus],button,input,a"); if (f) f.focus(); } return; }
+      if (t.dataset.close !== undefined) { e.preventDefault(); const o = t.closest("[data-overlay]"); if (o) o.hidden = true; return; }
+      if (t.dataset.snackbar) {
+        e.preventDefault();
+        const s = $(t.dataset.snackbar, frame);
+        if (!s) return;
+        s.hidden = false;
+        clearTimeout(s._timer);
+        s._timer = setTimeout(() => (s.hidden = true), Number(s.dataset.duration || 5000));
+      }
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key !== "Escape") return;
+      $$("[data-overlay]:not([hidden]):not([data-static])").filter((o) => o.dataset.dismissible !== "false").forEach((o) => (o.hidden = true));
+    });
+  }
+
+  // Foundation renderers: <div data-render="primitives|roles|contrast|type|space|radius|elevation|icons">
+  const R = {
+    primitives(t) {
+      return Object.entries(t.primitives).map(([name, ramp]) =>
+        `<div class="v-ramp"><span>${esc(name)}</span>${Object.entries(ramp).map(([k, v]) =>
+          `<div class="v-sw" style="background:${v};color:${lum(v) > 0.4 ? "#000" : "#fff"}">${esc(k)}<br>${esc(v)}</div>`).join("")}</div>`).join("");
+    },
+    roles(t) {
+      return t.themes.map((theme) => {
+        const res = t.resolved[theme], refs = t.roles[theme];
+        const cards = Object.keys(res).filter((r) => !r.startsWith("on-")).map((r) => {
+          const on = res["on-" + r] ? "on-" + r : null;
+          const fg = on ? res[on] : (lum(res[r]) > 0.4 ? "#000" : "#fff");
+          return `<div class="v-role"><div style="background:${res[r]};color:${fg}">${on ? "Aa " : ""}${esc(r)}</div>
+            <div>${esc(r)} ${esc(res[r])} <span style="opacity:.7">${esc(refs[r])}</span>${on ? `<br>${esc(on)} ${esc(res[on])} <span style="opacity:.7">${esc(refs[on])}</span>` : ""}</div></div>`;
+        }).join("");
+        return `<h3>${esc(theme)}</h3><div class="v-roles">${cards}</div>`;
+      }).join("");
+    },
+    contrast(t) {
+      const rows = t.contrast.map((c) => `<tr><td>${esc(c.theme)}</td><td><span class="v-sample" style="background:${c.bgHex};color:${c.fgHex};${c.use === "ui" ? `box-shadow:inset 0 0 0 2px ${c.fgHex};color:${c.fgHex}` : ""}">${c.use === "ui" ? "▢ UI" : "Aa"}</span></td>
+        <td>${esc(c.fg)}</td><td>${esc(c.bg)}</td><td>${esc(c.use)}</td><td><strong>${c.ratio}:1</strong></td><td>${c.required}:1</td>
+        <td><span class="v-badge ${c.pass ? "pass" : "fail"}">${c.pass ? "AA pass" : "Fail"}</span></td></tr>`).join("");
+      return `<div class="v-stage"><table class="v-table"><thead><tr><th>Theme</th><th>Sample</th><th>Foreground</th><th>Background</th><th>Use</th><th>Ratio</th><th>Needs</th><th></th></tr></thead><tbody>${rows}</tbody></table></div>`;
+    },
+    type(t, node) {
+      const sample = node.dataset.sample || "The quick brown fox jumps over the lazy dog 0123456789";
+      return Object.entries(t.type).map(([name, s]) => `<div class="v-type-row"><div class="v-label">${esc(name)}<br>${s.size}/${s.line} · ${s.weight || 400} · ${esc((t.font[s.font || "body"] || {}).family || "")}${s.tracking ? " · " + s.tracking + "px" : ""}</div>
+        <div class="t-${esc(name)}">${esc(s.sample || sample)}</div></div>`).join("");
+    },
+    space(t) {
+      return Object.entries(t.space).map(([k, v]) => `<div class="v-type-row"><div class="v-label">space-${esc(k)} · ${v}px</div><div><div class="v-bar" style="width:${v}px"></div></div></div>`).join("");
+    },
+    radius(t) {
+      return `<div class="v-specimen">${Object.entries(t.radius).map(([k, v]) => `<figure><div class="v-box" style="border-radius:var(--radius-${esc(k)})"></div><figcaption>radius-${esc(k)} · ${v}px</figcaption></figure>`).join("")}</div>`;
+    },
+    elevation(t) {
+      const levels = Object.keys(t.elevation[t.themes[0]] || {});
+      return `<div class="v-specimen">${levels.map((k) => `<figure><div class="v-elev" style="box-shadow:var(--elevation-${esc(k)})">Level ${esc(k)}</div><figcaption>elevation-${esc(k)}</figcaption></figure>`).join("")}</div>`;
+    },
+    icons(t, node) {
+      const names = (node.dataset.names || "").split(",").map((s) => s.trim()).filter(Boolean);
+      return `<p class="v-label">${esc(t.icons.set || "")} ${esc(t.icons.version || "")}${t.icons.stroke ? " · stroke " + t.icons.stroke : ""}</p><div class="v-icons">${names.map((n) => `<div><i data-icon="${esc(n)}"></i>${esc(n)}</div>`).join("")}</div>`;
+    },
+  };
+  function lum(hex) {
+    const h = hex.replace("#", "").slice(0, 6);
+    const c = [0, 2, 4].map((i) => { const v = parseInt(h.slice(i, i + 2), 16) / 255; return v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; });
+    return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2];
+  }
+  function renderFoundations() {
+    $$("[data-render]").forEach((n) => { const t = tokensFor(n); const fn = R[n.dataset.render]; if (t && fn) n.innerHTML = fn(t, n); });
+  }
+
+  function renderIcons() {
+    $$("i[data-icon]").forEach((i) => {
+      const set = (tokensFor(i).icons || {}).set || "lucide";
+      if (set === "lucide") { i.setAttribute("data-lucide", i.dataset.icon); return; }
+      const span = el("span", { class: set + " " + (i.className || ""), "aria-hidden": "true" }, esc(i.dataset.icon));
+      i.replaceWith(span);
+    });
+    if (window.lucide) window.lucide.createIcons({ attrs: { "aria-hidden": "true" } });
+  }
+
+  function fitFrames() {
+    const scale = SIZES[state.size] || 1;
+    $$(".v-states").forEach((grid) => {
+      const avail = grid.clientWidth;
+      $$(":scope > .v-cell > .v-frame", grid).forEach((f) => {
+        f.style.zoom = "";
+        const w = f.offsetWidth;
+        const z = Math.max(0.25, Math.min(scale, avail && w ? avail / w : scale));
+        if (z !== 1) f.style.zoom = String(z);
+      });
+    });
+    $$(".v-stage").forEach((stage) => {
+      const f = $(":scope > .v-frame", stage);
+      if (!f) return;
+      f.style.zoom = "";
+      const avail = stage.clientWidth;
+      if (avail && f.offsetWidth > avail) f.style.zoom = String(Math.max(0.4, avail / f.offsetWidth));
+    });
+  }
+
+  function init() {
+    const route = parseHash();
+    const host = $(".v-main") || $(".v-options") || document.body;
+    buildToolbar(host);
+    buildNav();
+    renderFoundations();
+    buildScreens();
+    renderIcons();
+    wireFlows();
+    const preset = route.params.get("theme") || document.documentElement.dataset.theme || null;
+    if (cfg.themes.length > 1) setTheme(preset && cfg.themes.includes(preset) ? preset : (matchMedia("(prefers-color-scheme: dark)").matches && cfg.themes.includes("dark") ? "dark" : cfg.themes[0]));
+    else setTheme(cfg.themes[0]);
+    const vp = route.params.get("viewport");
+    const sz = route.params.get("size");
+    if (cfg.mode === "design") setSize(sz && SIZES[sz] ? sz : "medium");
+    setViewport(vp && cfg.viewports.includes(vp) ? vp : cfg.viewports[0]);
+    if (cfg.mode === "design") go(route.page, route.screen, route.state);
+    fitFrames();
+    addEventListener("resize", fitFrames);
+    addEventListener("hashchange", () => { const r = parseHash(); if (r.params.get("theme")) setTheme(r.params.get("theme")); go(r.page, r.screen, r.state); });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init); else init();
+})();
+</script>
+</html>

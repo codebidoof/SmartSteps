@@ -1,0 +1,275 @@
+{
+  "meta": {
+    "name": "육상 트랙",
+    "rationale": "무채색 위에 육상 트랙의 주황 하나만 쓴다. 홈 상단 블록 전체가 트랙이 되어 걸은 만큼 채워진다.",
+    "themes": [
+      "light",
+      "dark"
+    ]
+  },
+  "primitives": {
+    "color": {
+      "neutral": {
+        "0": "#ffffff",
+        "50": "#f8f6f3",
+        "100": "#eeeae4",
+        "200": "#dcd5cc",
+        "300": "#c4bcb1",
+        "400": "#978e82",
+        "500": "#6f665b",
+        "600": "#544d44",
+        "700": "#413b34",
+        "800": "#2b2722",
+        "850": "#221f1b",
+        "900": "#1a1714",
+        "950": "#12100e"
+      },
+      "tartan": {
+        "100": "#ffe3d6",
+        "200": "#ffc9b1",
+        "300": "#ff9d75",
+        "500": "#ff6f38",
+        "550": "#c9673f",
+        "600": "#b83a0b",
+        "700": "#9c300a",
+        "800": "#6b2409",
+        "900": "#421403"
+      },
+      "crimson": {
+        "100": "#ffe0e6",
+        "300": "#ff9db0",
+        "600": "#b3123f",
+        "800": "#7a0c2b",
+        "900": "#4d071b"
+      },
+      "amber": {
+        "100": "#fdf0d0",
+        "300": "#f2c46b",
+        "800": "#6b4a07",
+        "900": "#3d2a04"
+      },
+      "green": {
+        "100": "#d6f5e0",
+        "300": "#86d19c",
+        "800": "#1d5631",
+        "900": "#10331c"
+      },
+      "sky": {
+        "100": "#dcebfb",
+        "300": "#93b8ef",
+        "800": "#1b3f73",
+        "900": "#0f2645"
+      }
+    }
+  },
+  "color": {
+    "light": {
+      "background": "{neutral.50}",
+      "on-background": "{neutral.900}",
+      "surface": "{neutral.0}",
+      "on-surface": "{neutral.900}",
+      "on-surface-variant": "{neutral.600}",
+      "surface-container": "{neutral.100}",
+      "surface-container-high": "{neutral.0}",
+      "outline": "{neutral.500}",
+      "outline-variant": "{neutral.200}",
+      "error": "{crimson.600}",
+      "on-error": "{neutral.0}",
+      "error-container": "{crimson.100}",
+      "on-error-container": "{crimson.900}",
+      "inverse-surface": "{neutral.800}",
+      "on-inverse-surface": "{neutral.50}",
+      "scrim": "{neutral.950}",
+      "warning-container": "{amber.100}",
+      "on-warning-container": "{amber.900}",
+      "success-container": "{green.100}",
+      "on-success-container": "{green.900}",
+      "info-container": "{sky.100}",
+      "on-info-container": "{sky.900}",
+      "primary": "{neutral.900}",
+      "on-primary": "{neutral.50}",
+      "primary-container": "{tartan.100}",
+      "on-primary-container": "{tartan.900}",
+      "inverse-primary": "{tartan.300}",
+      "focus-ring": "{tartan.600}",
+      "progress": "{tartan.600}",
+      "progress-track": "{neutral.200}",
+      "hero-fill": "{tartan.500}",
+      "hero-rest": "{tartan.200}",
+      "on-hero": "{neutral.950}"
+    },
+    "dark": {
+      "background": "{neutral.950}",
+      "on-background": "{neutral.100}",
+      "surface": "{neutral.900}",
+      "on-surface": "{neutral.100}",
+      "on-surface-variant": "{neutral.300}",
+      "surface-container": "{neutral.850}",
+      "surface-container-high": "{neutral.800}",
+      "outline": "{neutral.400}",
+      "outline-variant": "{neutral.700}",
+      "error": "{crimson.300}",
+      "on-error": "{crimson.900}",
+      "error-container": "{crimson.800}",
+      "on-error-container": "{crimson.100}",
+      "inverse-surface": "{neutral.100}",
+      "on-inverse-surface": "{neutral.900}",
+      "scrim": "{neutral.950}",
+      "warning-container": "{amber.800}",
+      "on-warning-container": "{amber.100}",
+      "success-container": "{green.800}",
+      "on-success-container": "{green.100}",
+      "info-container": "{sky.800}",
+      "on-info-container": "{sky.100}",
+      "primary": "{neutral.100}",
+      "on-primary": "{neutral.900}",
+      "primary-container": "{tartan.800}",
+      "on-primary-container": "{tartan.100}",
+      "inverse-primary": "{tartan.600}",
+      "focus-ring": "{tartan.300}",
+      "progress": "{tartan.500}",
+      "progress-track": "{neutral.700}",
+      "hero-fill": "{tartan.500}",
+      "hero-rest": "{tartan.550}",
+      "on-hero": "{neutral.950}"
+    }
+  },
+  "contrast": [
+    {
+      "fg": "on-hero",
+      "bg": [
+        "hero-fill",
+        "hero-rest"
+      ],
+      "use": "text"
+    },
+    {
+      "fg": "progress",
+      "bg": [
+        "progress-track",
+        "surface",
+        "surface-container"
+      ],
+      "use": "ui"
+    },
+    {
+      "fg": "on-surface-variant",
+      "bg": "surface-container-high",
+      "use": "text"
+    }
+  ],
+  "font": {
+    "display": {
+      "family": "Archivo",
+      "fallback": "'Gothic A1', sans-serif",
+      "google": "Archivo:wdth,wght@100..125,500..900"
+    },
+    "body": {
+      "family": "Gothic A1",
+      "fallback": "system-ui, sans-serif",
+      "google": "Gothic A1:wght@400;500;600;700;800"
+    }
+  },
+  "type": {
+    "display": {
+      "font": "display",
+      "size": 72,
+      "line": 72,
+      "weight": 800,
+      "tracking": -3.5
+    },
+    "metric": {
+      "font": "display",
+      "size": 22,
+      "line": 28,
+      "weight": 700,
+      "tracking": -0.6
+    },
+    "headline": {
+      "font": "body",
+      "size": 24,
+      "line": 32,
+      "weight": 800,
+      "tracking": -0.4
+    },
+    "title": {
+      "font": "body",
+      "size": 18,
+      "line": 26,
+      "weight": 800,
+      "tracking": -0.2
+    },
+    "title-sm": {
+      "font": "body",
+      "size": 16,
+      "line": 24,
+      "weight": 800,
+      "tracking": -0.2
+    },
+    "body": {
+      "font": "body",
+      "size": 16,
+      "line": 25,
+      "weight": 400,
+      "tracking": -0.1
+    },
+    "body-sm": {
+      "font": "body",
+      "size": 14,
+      "line": 21,
+      "weight": 400,
+      "tracking": -0.1
+    },
+    "label": {
+      "font": "body",
+      "size": 14,
+      "line": 20,
+      "weight": 600,
+      "tracking": 0
+    },
+    "caption": {
+      "font": "body",
+      "size": 12,
+      "line": 17,
+      "weight": 500,
+      "tracking": 0
+    }
+  },
+  "space": {
+    "1": 4,
+    "2": 8,
+    "3": 12,
+    "4": 16,
+    "5": 20,
+    "6": 24,
+    "8": 32,
+    "10": 40,
+    "12": 48
+  },
+  "radius": {
+    "sm": 8,
+    "md": 12,
+    "lg": 20,
+    "xl": 28,
+    "full": 9999
+  },
+  "size": {
+    "control": 48,
+    "touch": 48
+  },
+  "elevation": {
+    "light": {
+      "1": "0 1px 2px rgba(60,40,20,.08)",
+      "2": "0 4px 14px rgba(60,40,20,.10)",
+      "3": "0 12px 32px rgba(60,40,20,.18)"
+    },
+    "dark": {
+      "1": "0 1px 2px rgba(0,0,0,.5)",
+      "2": "0 4px 14px rgba(0,0,0,.5)",
+      "3": "0 12px 32px rgba(0,0,0,.6)"
+    }
+  },
+  "icons": {
+    "set": "material-symbols-outlined"
+  }
+}

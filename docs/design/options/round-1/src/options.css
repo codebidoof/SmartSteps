@@ -1,0 +1,124 @@
+/* 공통 구조 */
+.home { position: relative; }
+.home .topbar { background: transparent; }
+.home .topbar .title { text-align: center; padding: 0; }
+.topbar-gap { width: var(--size-touch); }
+.home-main { display: flex; flex-direction: column; flex: 1; padding: 0 var(--space-4) var(--space-4); gap: var(--space-4); }
+.hero { position: relative; min-width: 0; }
+.hero-fill { display: none; }
+.hero-day { margin: 0; font: var(--type-body-sm); color: var(--color-on-surface-variant); }
+.hero-row, .goal { display: flex; align-items: center; justify-content: space-between; gap: var(--space-2); }
+.steps { display: flex; align-items: center; min-width: 0; }
+.steps .n { font: var(--type-display); letter-spacing: var(--type-display-tracking); font-variant-numeric: tabular-nums; }
+.goal { font: var(--type-body); }
+.goal > span:first-child { color: var(--color-on-surface-variant); }
+.goal strong { font: var(--type-title-sm); }
+.report { display: inline-flex; align-items: center; min-height: var(--size-touch); margin-left: auto; font: var(--type-label); color: var(--color-primary); text-decoration: none; }
+.pause { display: grid; place-items: center; flex: none; width: 56px; height: 56px; border: 0; border-radius: var(--radius-full); background: var(--color-primary); color: var(--color-on-primary); font-size: 22px; cursor: pointer; }
+.bar { height: 16px; border-radius: var(--radius-full); background: var(--color-progress-track); }
+.bar > b { display: block; width: var(--p); height: 100%; border-radius: inherit; background: var(--color-progress); }
+.bar > b > * { display: none; }
+.bar.mini { height: 8px; margin-top: var(--space-2); }
+.metrics { display: grid; grid-template-columns: repeat(3, 1fr); }
+.metrics > div { display: grid; grid-template-columns: auto 1fr; align-items: baseline; column-gap: var(--space-1); }
+.metrics [class^="material-symbols-"] { grid-column: 1 / -1; font-size: 22px; color: var(--color-progress); margin-bottom: var(--space-1); }
+.metrics .v { font: var(--type-metric); letter-spacing: var(--type-metric-tracking); font-variant-numeric: tabular-nums; }
+.metrics .k { font: var(--type-body-sm); color: var(--color-on-surface-variant); }
+.week h2 { margin: 0 0 var(--space-3); font: var(--type-title-sm); }
+.week h2 b { font: var(--type-title); font-family: var(--font-display); }
+.week ol { display: flex; justify-content: space-between; list-style: none; margin: 0; padding: 0; }
+.week li { display: grid; justify-items: center; gap: 6px; font: var(--type-caption); color: var(--color-on-surface-variant); }
+.week .today { color: var(--color-on-surface); font-weight: 700; }
+.ring { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: conic-gradient(var(--color-progress) var(--d), var(--color-progress-track) 0); position: relative; font-size: 16px; }
+.ring::before { content: ""; position: absolute; inset: 5px; border-radius: 50%; background: var(--ring-bg, var(--color-background)); }
+.full .ring::before { display: none; }
+.full .ring { color: var(--ring-check, var(--color-surface)); }
+.insight { display: flex; align-items: center; gap: var(--space-3); margin-top: auto; padding: var(--space-3) var(--space-1) var(--space-3) var(--space-4); border-radius: var(--radius-lg); background: var(--color-surface-container); }
+.insight p { flex: 1; margin: 0; font: var(--type-body-sm); word-break: keep-all; }
+.insight .ai { color: var(--color-primary); font-size: 22px; display: grid; }
+.parts figure { align-content: start; gap: var(--space-3); }
+.parts { flex-direction: row; }
+.parts .w { width: 320px; justify-items: stretch; }
+.wrap { flex-wrap: wrap; }
+.box { border-radius: var(--radius-md); background: var(--color-surface); overflow: hidden; }
+.parts .segmented { justify-self: start; }
+.day .day-v { margin-left: auto; font: var(--type-metric); letter-spacing: var(--type-metric-tracking); }
+.day small { font: var(--type-body-sm); margin-left: 3px; letter-spacing: 0; color: var(--color-on-surface-variant); }
+.wheel { display: grid; justify-items: center; font: var(--type-metric); color: var(--color-on-surface-variant); }
+.wheel span { width: 100%; text-align: center; padding: var(--space-2); }
+.wheel .on { color: var(--color-on-primary-container); background: var(--color-primary-container); border-radius: var(--radius-md); }
+
+/* A 아침 공원: 카드 없이 여백으로 나누고, 걷는 사람이 진행률 끝을 따라간다 */
+.opt-a .home-main { padding: var(--space-3) var(--space-6) var(--space-6); gap: var(--space-8); }
+.opt-a .steps .n { color: var(--color-primary); }
+.opt-a .hero .bar { height: 32px; margin-top: var(--space-3); }
+.opt-a .hero .bar > b { display: flex; justify-content: flex-end; align-items: center; }
+.opt-a .hero .bar > b > * { display: grid; place-items: center; width: 44px; height: 44px; flex: none; margin-right: -8px; border-radius: 50%; background: var(--color-primary-container); color: var(--color-on-primary-container); box-shadow: 0 0 0 4px var(--color-background); font-size: 24px; }
+
+/* B 레이스 빕: 코발트 필드 위에 번호표 한 장. 숫자와 막대가 같은 각도로 기운다 */
+.opt-b .home::before { content: ""; position: absolute; inset: 0 0 auto; height: 408px; background: var(--color-field); }
+.opt-b .home > * { position: relative; }
+.opt-b .home .topbar, .opt-b .home .topbar .icon-btn { color: var(--color-on-field); }
+.opt-b .hero { margin-bottom: calc(-1 * var(--space-4)); padding: var(--space-5) var(--space-5) var(--space-5); background: var(--color-surface); border-radius: var(--radius-lg) var(--radius-lg) 0 0; }
+.opt-b .hero::before, .opt-b .hero::after { content: ""; position: absolute; top: 12px; width: 10px; height: 10px; border-radius: 50%; background: var(--color-field); }
+.opt-b .hero::before { left: 12px; } .opt-b .hero::after { right: 12px; }
+.opt-b .hero-day { text-align: center; font-weight: 600; }
+.opt-b .steps .n { font-style: italic; padding-right: 6px; }
+.opt-b .hero-row { margin-top: var(--space-3); }
+.opt-b .pause { border-radius: var(--radius-md); }
+.opt-b .metrics { padding: var(--space-4) var(--space-5); background: var(--color-surface); border-radius: 0 0 var(--radius-lg) var(--radius-lg); border-top: 2px dashed var(--color-outline-variant); box-shadow: var(--elevation-2); }
+.opt-b .bar { border-radius: 0; background: var(--color-progress-track); height: 20px; -webkit-mask-image: repeating-linear-gradient(102deg, black 0 11px, transparent 11px 15px); mask-image: repeating-linear-gradient(102deg, black 0 11px, transparent 11px 15px); }
+.opt-b .bar.mini { height: 10px; }
+.opt-b .metrics .v, .opt-b .day-v, .opt-b .week h2 b { font-style: italic; }
+.opt-b .week h2 b { font: var(--type-metric); font-style: italic; }
+.opt-b .week { margin-top: var(--space-4); }
+.opt-b .insight { background: var(--color-primary-container); color: var(--color-on-primary-container); }
+.opt-b .insight .ai, .opt-b .insight .icon-btn { color: var(--color-on-primary-container); }
+.opt-b .btn, .opt-b .segmented { border-radius: var(--radius-md); }
+
+/* C 육상 트랙: 블록 전체가 진행률이다. 경계에 결승선 같은 선을 세운다 */
+.opt-c .hero { overflow: hidden; padding: var(--space-5) var(--space-4) var(--space-4) var(--space-5); border-radius: var(--radius-lg); background: var(--color-hero-rest); color: var(--color-on-hero); min-height: 296px; display: flex; flex-direction: column; }
+.opt-c .hero > * { position: relative; }
+.opt-c .hero > .hero-fill { display: block; position: absolute; inset: 0 auto 0 0; width: var(--p); background: var(--color-hero-fill); border-right: 3px solid var(--color-on-hero); }
+.opt-c .hero-day, .opt-c .goal > span:first-child, .opt-c .report, .opt-c .hero .icon-btn { color: var(--color-on-hero); }
+.opt-c .hero-day { font-weight: 600; }
+.opt-c .hero-row { margin-top: auto; }
+.opt-c .steps .n { font-stretch: 118%; }
+.opt-c .metrics .v, .opt-c .day-v { font-stretch: 112%; }
+.opt-c .pause { background: var(--color-on-hero); color: var(--color-hero-fill); }
+.opt-c .hero .bar { display: none; }
+.opt-c .metrics { padding: var(--space-1) 0 var(--space-4); border-bottom: 1px solid var(--color-outline-variant); }
+.opt-c .metrics > div + div { border-left: 1px solid var(--color-outline-variant); padding-left: var(--space-4); }
+.opt-c .insight { background: transparent; padding: var(--space-3) 0 0; border-radius: 0; border-top: 1px solid var(--color-outline-variant); }
+.opt-c .insight .ai { color: var(--color-progress); }
+.opt-c .home .topbar .title { font-weight: 800; }
+
+/* 자체 검토 후 수정 */
+.pause [class^="material-symbols-"] { font-variation-settings: "FILL" 1; font-size: 28px; }
+.parts .field.is-focus { outline: none; }
+.insight { margin-top: 0; }
+.ring { width: 40px; height: 40px; font-size: 18px; }
+.opt-a .home-main { gap: var(--space-10); padding-top: var(--space-6); }
+.opt-a .hero .bar { margin-top: var(--space-4); }
+/* B: 숫자가 한 줄을 다 쓰고, 일시정지는 지표 줄의 네 번째 칸에 앉는다 */
+.opt-b .home::before { height: 452px; }
+.opt-b .home-main { gap: var(--space-5); }
+.opt-b .hero { margin-bottom: calc(-1 * var(--space-5)); padding-top: var(--space-6); padding-bottom: var(--space-6); z-index: 1; }
+.opt-b .hero-row { margin: var(--space-6) 0 var(--space-3); justify-content: center; }
+.opt-b .steps .edit { margin-right: -12px; }
+.opt-b .pause { position: absolute; right: var(--space-5); bottom: -82px; }
+.opt-b .metrics { padding: var(--space-5) 88px var(--space-5) var(--space-5); }
+.opt-b .week { margin-top: var(--space-5); }
+.opt-b .insight { margin-top: var(--space-2); }
+/* C: 경계선은 글자가 없는 위쪽 빈 구간에만 세워 어떤 진행률에서도 숫자를 가리지 않는다 */
+.opt-c .hero { min-height: 372px; }
+.opt-c .hero > .hero-fill { border-right: 0; }
+.opt-c .hero-fill::after { content: ""; position: absolute; right: 0; top: 56px; height: 168px; width: 3px; background: var(--color-on-hero); }
+.opt-c .home-main { gap: var(--space-5); }
+.opt-c .insight { margin-top: var(--space-1); padding-top: var(--space-4); }
+.opt-b .metrics { grid-template-columns: repeat(3, auto); justify-content: space-between; padding-right: 96px; }
+/* C: 다섯 자리 숫자도 들어가도록 일시정지를 블록 오른쪽 위로 올린다 */
+.opt-c .hero > .hero-row { position: static; }
+.opt-c .hero .steps { position: relative; }
+.opt-c .hero .pause { position: absolute; top: var(--space-4); right: var(--space-4); z-index: 1; }
+.opt-c .hero-fill::after { top: 88px; height: 144px; }
