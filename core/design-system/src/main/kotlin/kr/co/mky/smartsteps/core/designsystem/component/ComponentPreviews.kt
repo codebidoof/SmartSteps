@@ -2,16 +2,22 @@ package kr.co.mky.smartsteps.core.designsystem.component
 
 import android.content.res.Configuration.UI_MODE_NIGHT_YES
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.foundation.layout.BoxWithConstraintsScope
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.Surface
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import kr.co.mky.smartsteps.core.designsystem.theme.SmartStepsTheme
@@ -23,6 +29,13 @@ import java.util.Locale
 @Preview(name = "다크", widthDp = 360, uiMode = UI_MODE_NIGHT_YES)
 @Preview(name = "200%", widthDp = 360, fontScale = 2f)
 internal annotation class ComponentPreviews
+
+/** 화면 전체를 쓰는 다이얼로그와 시트용. 폰과 넓은 화면(820dp)을 함께 보여 준다. */
+@Preview(name = "라이트", widthDp = 390, heightDp = 720)
+@Preview(name = "다크", widthDp = 390, heightDp = 720, uiMode = UI_MODE_NIGHT_YES)
+@Preview(name = "200%", widthDp = 360, heightDp = 720, fontScale = 2f)
+@Preview(name = "넓은 화면", widthDp = 820, heightDp = 720)
+internal annotation class ModalPreviews
 
 @Composable
 internal fun PreviewColumn(content: @Composable () -> Unit) {
@@ -38,6 +51,32 @@ internal fun PreviewColumn(content: @Composable () -> Unit) {
             }
         }
     }
+}
+
+/** 창 안쪽의 배치만 보여 준다. 프리뷰는 새 창을 그리지 못한다. */
+@Composable
+internal fun PreviewScreen(
+    modifier: Modifier = Modifier,
+    content: @Composable BoxWithConstraintsScope.() -> Unit,
+) {
+    SmartStepsTheme {
+        Surface(color = MaterialTheme.colorScheme.background) {
+            BoxWithConstraints(
+                modifier = modifier.fillMaxSize(),
+                contentAlignment = Alignment.BottomCenter,
+                content = content,
+            )
+        }
+    }
+}
+
+internal const val DISK_FULL_MESSAGE = "저장 공간이 부족해요. 공간을 비운 뒤 다시 시도해 주세요."
+
+@Composable
+internal fun snackbarHostStateShowing(message: String): SnackbarHostState {
+    val state = remember { SnackbarHostState() }
+    LaunchedEffect(state) { state.showSnackbar(message) }
+    return state
 }
 
 @Composable
