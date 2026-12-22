@@ -3,6 +3,7 @@ skillsScope: project
 
 context: |
   모든 문서는 한국어로 쓴다. 단, OpenSpec 구조 제목과 SHALL/MUST는 영어로 둔다.
+  동작 규칙(범위, 측정, 계산, 저장, 권한, AI)은 docs/decisions.md를 기준으로 하고, 시안과 다르면 이 문서를 따른다.
   UI를 다루는 변경은 docs/design/brief.md(화면, 상태, 결정 로그)와
   docs/design/tokens.json(디자인 토큰)을 기준으로 한다.
   모든 화면은 라이트/다크, 폰 세로와 넓은 화면(600dp 초과), WCAG 2.2 AA를 지원한다.
