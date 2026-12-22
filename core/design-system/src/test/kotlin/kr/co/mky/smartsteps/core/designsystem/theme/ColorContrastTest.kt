@@ -56,6 +56,9 @@ class ColorContrastTest {
         listOf(
             ColorPair("progress / progress-track", extra.progress, extra.progressTrack),
             ColorPair("focus-ring / primary-container", extra.focusRing, primaryContainer),
+            // 콜아웃 안의 버튼이 받는 포커스 테두리
+            ColorPair("focus-ring / warning-container", extra.focusRing, extra.warningContainer),
+            ColorPair("focus-ring / info-container", extra.focusRing, extra.infoContainer),
             ColorPair("on-field / field", extra.onField, extra.field),
         ) + surfaces().flatMap { (name, surface) ->
             listOf(
