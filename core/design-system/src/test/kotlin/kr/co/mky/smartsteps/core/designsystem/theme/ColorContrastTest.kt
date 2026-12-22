@@ -59,6 +59,8 @@ class ColorContrastTest {
             // 콜아웃 안의 버튼이 받는 포커스 테두리
             ColorPair("focus-ring / warning-container", extra.focusRing, extra.warningContainer),
             ColorPair("focus-ring / info-container", extra.focusRing, extra.infoContainer),
+            // 일시정지한 진행률 막대
+            ColorPair("outline / progress-track", outline, extra.progressTrack),
             ColorPair("on-field / field", extra.onField, extra.field),
         ) + surfaces().flatMap { (name, surface) ->
             listOf(
