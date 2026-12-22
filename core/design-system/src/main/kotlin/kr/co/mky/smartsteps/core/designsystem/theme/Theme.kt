@@ -1,4 +1,4 @@
-package kr.co.mky.smartsteps.ui.theme
+package kr.co.mky.smartsteps.core.designsystem.theme
 
 import android.app.Activity
 import android.os.Build

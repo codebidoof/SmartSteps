@@ -1,4 +1,4 @@
-package kr.co.mky.smartsteps.ui.theme
+package kr.co.mky.smartsteps.core.designsystem.theme
 
 import androidx.compose.ui.graphics.Color
 
